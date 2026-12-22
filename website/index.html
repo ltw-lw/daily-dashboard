@@ -36,7 +36,7 @@
     }
 
     .container {
-      max-width: 1200px;
+      max-width: 1280px;
       margin: 22px auto 36px;
       padding: 0 18px;
     }
@@ -45,20 +45,27 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 12px 16px;
+      padding: 10px 14px;
       display: flex;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       margin-bottom: 14px;
     }
 
     .toolbar-left, .toolbar-mid, .toolbar-right {
       display: flex;
       align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+      gap: 7px;
+      flex-wrap: nowrap;
+      min-width: 0;
+    }
+
+    @media (max-width: 1080px) {
+      .toolbar, .toolbar-left, .toolbar-right {
+        flex-wrap: wrap;
+      }
     }
 
     .tabs {
@@ -132,12 +139,13 @@
       color: var(--text-muted);
       font-size: 12.5px;
       font-weight: 500;
-      padding: 5px 11px;
+      padding: 4px 10px;
       border-radius: 99px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 5px;
+      white-space: nowrap;
       transition: all 0.15s ease;
     }
 
@@ -161,9 +169,9 @@
     .search-box {
       border: 1px solid var(--border);
       border-radius: 7px;
-      padding: 5px 10px;
+      padding: 5px 9px;
       font-size: 12.5px;
-      width: 128px;
+      width: 118px;
       color: var(--text);
       outline: none;
       transition: border-color 0.15s;
@@ -191,6 +199,7 @@
       font-size: 12px;
       color: var(--text-muted);
       font-variant-numeric: tabular-nums;
+      white-space: nowrap;
     }
 
     .error-pill {
@@ -209,12 +218,15 @@
       color: #ffffff;
       font-size: 12.5px;
       font-weight: 600;
-      padding: 6px 14px;
+      padding: 6px 12px;
       border-radius: 7px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
       transition: background 0.15s;
     }
     .refresh-btn:hover:not(:disabled) {
@@ -1691,7 +1703,7 @@
         'Content-Type': 'application/json',
       };
 
-      setCloudBtn(true, '正在触发云端...');
+      setCloudBtn(true, '触发中...');
       try {
         const res = await fetch(
           `https://api.github.com/repos/${cfg.repo}/actions/workflows/scan.yml/dispatches`,
@@ -1711,7 +1723,7 @@
         }
 
         showToast('已触发云端全量扫描，预计约 1–2 分钟完成');
-        setCloudBtn(true, '云端排队中...');
+        setCloudBtn(true, '排队中...');
 
         // 轮询 GitHub Actions 运行状态
         let runCompleted = false;
@@ -1735,12 +1747,12 @@
                   runConclusion = match.conclusion;
                   break;
                 } else if (match.status === 'in_progress') {
-                  setCloudBtn(true, `云端扫描中 ${elapsed}s`);
+                  setCloudBtn(true, `扫描 ${elapsed}s`);
                 } else {
-                  setCloudBtn(true, `云端排队中 ${elapsed}s`);
+                  setCloudBtn(true, `排队 ${elapsed}s`);
                 }
               } else {
-                setCloudBtn(true, `云端启动中 ${elapsed}s`);
+                setCloudBtn(true, `排队 ${elapsed}s`);
               }
             }
           } catch (e) {}
@@ -1756,7 +1768,7 @@
         }
 
         // 等待 GitHub Pages 静态部署生效（约 15-40 秒）
-        setCloudBtn(true, '等待网页同步...');
+        setCloudBtn(true, '同步中...');
         const deployStart = Date.now();
         let updated = false;
         while (Date.now() - deployStart < 120000) {
