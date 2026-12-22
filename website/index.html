@@ -1,43 +1,1916 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f6f8">
-<title>Willow's Daily Dashboard</title>
-<link rel="stylesheet" href="assets/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>每日看板</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --border: #e5e7eb;
+      --border-soft: #f0f1f4;
+      --text: #111827;
+      --text-muted: #6b7280;
+      --text-faint: #9ca3af;
+      --accent: #111827;
+      --accent-hover: #1f2937;
+      --long-active: #047857;
+      --long-bg: #ecfdf5;
+      --short-active: #b91c1c;
+      --short-bg: #fef2f2;
+      --up: #059669;
+      --down: #dc2626;
+      --pill-bg: #f3f4f6;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 22px auto 36px;
+      padding: 0 18px;
+    }
+
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .toolbar-left, .toolbar-mid, .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: var(--pill-bg);
+      padding: 3px;
+      border-radius: 8px;
+      gap: 2px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn .badge {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 99px;
+      background: rgba(0, 0, 0, 0.06);
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tab-btn.active-long {
+      background: var(--surface);
+      color: var(--long-active);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    }
+    .tab-btn.active-long .badge {
+      background: var(--long-bg);
+      color: var(--long-active);
+    }
+
+    .tab-btn.active-short {
+      background: var(--surface);
+      color: var(--short-active);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    }
+    .tab-btn.active-short .badge {
+      background: var(--short-bg);
+      color: var(--short-active);
+    }
+
+    .divider {
+      width: 1px;
+      height: 20px;
+      background: var(--border);
+      margin: 0 2px;
+    }
+
+    .pills {
+      display: inline-flex;
+      gap: 4px;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 99px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: #cbd5e1;
+      color: var(--text);
+    }
+
+    .pill-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .pill-btn .cnt {
+      font-size: 11px;
+      opacity: 0.78;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .search-box {
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      width: 128px;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-box:focus {
+      border-color: #6b7280;
+    }
+
+    .scope-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+      padding: 4px 6px;
+    }
+    .scope-toggle input {
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .meta-time {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .error-pill {
+      font-size: 11.5px;
+      color: #b45309;
+      background: #fef3c7;
+      border: 1px solid #fde68a;
+      border-radius: 99px;
+      padding: 3px 9px;
+      cursor: pointer;
+    }
+
+    .refresh-btn {
+      border: none;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+    .refresh-btn:hover:not(:disabled) {
+      background: var(--accent-hover);
+    }
+    .refresh-btn:disabled {
+      opacity: 0.65;
+      cursor: wait;
+    }
+
+    .spinner {
+      width: 13px;
+      height: 13px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #ffffff;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      display: none;
+    }
+    .refresh-btn.loading .spinner {
+      display: inline-block;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      width: 31px;
+      height: 31px;
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      transition: all 0.15s;
+    }
+    .icon-btn:hover {
+      color: var(--text);
+      border-color: #cbd5e1;
+      background: #f3f4f6;
+    }
+
+    .modal-mask {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: rgba(15, 23, 42, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-mask.open {
+      display: flex;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 400px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 20px 44px rgba(15, 23, 42, 0.22);
+      padding: 18px 20px;
+    }
+    .modal-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .modal-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .modal-field {
+      margin-bottom: 11px;
+    }
+    .modal-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .modal-field input {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 13px;
+      outline: none;
+      background: #fafafa;
+      color: var(--text);
+    }
+    .modal-field input:focus {
+      border-color: #6b7280;
+      background: #ffffff;
+    }
+    .modal-err {
+      font-size: 12px;
+      color: #b91c1c;
+      margin-bottom: 10px;
+      display: none;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .modal-actions-right {
+      display: inline-flex;
+      gap: 8px;
+    }
+    .btn-ghost {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .btn-ghost:hover {
+      color: var(--text);
+      background: #f3f4f6;
+    }
+    .btn-link {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12px;
+      cursor: pointer;
+      padding: 4px 2px;
+      text-decoration: underline;
+    }
+    .btn-link:hover {
+      color: var(--text);
+    }
+
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 10001;
+      background: #111827;
+      color: #ffffff;
+      font-size: 12.5px;
+      padding: 9px 14px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.18s, transform 0.18s;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    @media (max-width: 640px) {
+      .container { margin: 10px auto 24px; padding: 0 10px; }
+      .toolbar { padding: 10px 12px; gap: 8px; }
+      tbody td, thead th { padding: 9px 10px; }
+      .search-box { width: 115px; }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    thead th {
+      text-align: left;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: #fafafa;
+      border-bottom: 1px solid var(--border);
+      padding: 11px 14px;
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+      transition: color 0.12s, background 0.12s;
+    }
+
+    thead th:hover {
+      color: var(--text);
+      background: #f3f4f6;
+    }
+
+    thead th.num { text-align: right; }
+    thead th.center { text-align: center; }
+
+    .sort-arrow {
+      display: inline-block;
+      margin-left: 4px;
+      font-size: 10px;
+      color: var(--text-faint);
+      width: 10px;
+    }
+    thead th.sorted .sort-arrow {
+      color: var(--text);
+    }
+
+    tbody tr {
+      border-bottom: 1px solid var(--border-soft);
+      transition: background 0.1s;
+    }
+    tbody tr:last-child { border-bottom: none; }
+    tbody tr:hover { background: #f9fafb; }
+
+    tbody td {
+      padding: 11px 14px;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+
+    td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    td.center { text-align: center; }
+
+    .ticker-cell {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .ticker-link {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.01em;
+    }
+    .ticker-link:hover {
+      color: #2563eb;
+      text-decoration: underline;
+    }
+
+    .mkt-tag {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: #f3f4f6;
+      color: #6b7280;
+    }
+
+    .sub-name {
+      font-size: 11.5px;
+      color: var(--text-faint);
+      max-width: 110px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sector-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: #f3f4f6;
+      color: #4b5563;
+    }
+
+    .sig-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 20px;
+    }
+
+    .sig-tri {
+      width: 15px;
+      height: 15px;
+      display: inline-block;
+      cursor: help;
+    }
+
+    .sig-none {
+      color: var(--text-faint);
+      font-size: 12.5px;
+    }
+
+    .fresh-pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-right: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .fresh-t0-long { background: #dcfce7; color: #166534; }
+    .fresh-t0-short { background: #fee2e2; color: #991b1b; }
+    .fresh-t1 { background: #f3f4f6; color: #374151; }
+    .fresh-t2 { background: #f9fafb; color: #6b7280; border: 1px solid #e5e7eb; }
+
+    .sig-date {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .win-val {
+      font-weight: 700;
+      cursor: help;
+    }
+    .win-high { color: #047857; }
+    .win-mid { color: #374151; }
+    .win-low { color: #b91c1c; }
+    .win-na { color: var(--text-faint); font-weight: 400; }
+
+    .bull-yes {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 99px;
+      background: #e5e7eb;
+      color: #1f2937;
+    }
+    .bull-no {
+      color: var(--text-faint);
+      font-size: 12px;
+    }
+
+    .wk-cell {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: help;
+    }
+    .wk-pill {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+      line-height: 1.4;
+    }
+    .wk-live {
+      background: #fffbeb;
+      color: #b45309;
+      border: 1px dashed #f59e0b;
+    }
+    .wk-closed-long {
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+    }
+    .wk-closed-short {
+      background: #fef2f2;
+      color: #b91c1c;
+      border: 1px solid #fecaca;
+    }
+
+    .price-main {
+      font-weight: 600;
+      color: var(--text);
+    }
+    .chg-up { color: var(--up); font-size: 12px; margin-left: 5px; }
+    .chg-down { color: var(--down); font-size: 12px; margin-left: 5px; }
+    .stop-sub {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      cursor: help;
+    }
+    .stop-broken {
+      color: #b91c1c;
+      font-weight: 600;
+    }
+
+    .analyst-cell {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3px;
+      cursor: help;
+    }
+    .risk-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .risk-chip {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.01em;
+    }
+    .risk-ok {
+      background: #f3f4f6;
+      color: #6b7280;
+    }
+    .risk-warn {
+      background: #fffbeb;
+      color: #b45309;
+      border: 1px solid #fde68a;
+    }
+    .risk-high {
+      background: #fee2e2;
+      color: #b91c1c;
+      border: 1px solid #fecaca;
+    }
+    .earn-sub {
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.35;
+    }
+    .earn-urgent {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-weight: 700;
+      padding: 0 6px;
+      border-radius: 4px;
+    }
+    .earn-soon {
+      color: #b45309;
+      font-weight: 600;
+    }
+    .earn-calm {
+      color: var(--text-muted);
+    }
+
+    .risk-popover {
+      position: fixed;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.12s ease;
+      width: 288px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.06);
+      padding: 11px 13px;
+      text-align: left;
+      color: var(--text);
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: normal;
+    }
+    .risk-popover.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .pop-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 7px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .pop-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .pop-sub {
+      font-size: 11px;
+      color: var(--text-faint);
+    }
+    .pop-sec {
+      margin-bottom: 8px;
+    }
+    .pop-sec:last-child {
+      margin-bottom: 0;
+    }
+    .pop-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+    .pop-label strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .pop-bar {
+      display: flex;
+      height: 6px;
+      border-radius: 99px;
+      overflow: hidden;
+      background: #f3f4f6;
+      margin: 4px 0 5px;
+    }
+    .pop-bar-sb { background: #16a34a; }
+    .pop-bar-b  { background: #4ade80; }
+    .pop-bar-h  { background: #d1d5db; }
+    .pop-bar-s  { background: #fb923c; }
+    .pop-bar-ss { background: #ef4444; }
+    .pop-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .pop-dg-list {
+      margin-top: 4px;
+      padding-left: 0;
+      list-style: none;
+      font-size: 11px;
+      color: #991b1b;
+    }
+    .pop-dg-list li {
+      padding: 1px 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .pop-val-warn { color: #b45309; font-weight: 600; }
+    .pop-val-high { color: #b91c1c; font-weight: 700; }
+    .pop-val-up { color: var(--up); font-weight: 600; }
+    .pop-val-down { color: var(--down); font-weight: 600; }
+
+    .empty-state {
+      text-align: center;
+      padding: 52px 20px;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+
+    .footer {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding: 0 4px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .error-drawer {
+      margin-top: 12px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 12px;
+      color: #92400e;
+      display: none;
+    }
+    .error-drawer.open { display: block; }
+
+    .pagination {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      background: #fafafa;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .page-info {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .page-size-sel {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 3px 6px;
+      font-size: 12px;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .page-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .page-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 500;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+      transition: all 0.12s;
+    }
+
+    .page-btn:hover:not(:disabled):not(.active) {
+      border-color: #cbd5e1;
+      color: var(--text);
+      background: #f3f4f6;
+    }
+
+    .page-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .page-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .page-ellipsis {
+      padding: 0 4px;
+      color: var(--text-faint);
+    }
+  </style>
 </head>
 <body>
-<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><defs>
-<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c-3-5-2-11 5-14 3-1 5-1 9-1 0 5-1 9-4 12-3 3-6 3-10 3Zm0 0L16 8"/></symbol>
-<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></symbol>
-<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
-<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
-<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 3v17h17M7 14l4-5 4 3 5-7"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-</defs></svg>
-<header class="header"><div class="header-inner"><div class="brand"><div class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></div><h1>Willow's Daily Dashboard</h1></div><div class="header-tools"><div class="run-time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><label for="snapshot-select">运行时间</label><select id="snapshot-select" aria-label="选择运行时间"><option>读取中</option></select><span class="timezone">北京时间</span></div></div></div></header>
-<main id="dashboard" aria-busy="true">
-<div id="load-message" class="load-message" role="status"><span id="load-text">正在读取数据…</span><button id="retry-load" hidden>重新读取</button></div>
-<div class="toolbar"><div class="market-tabs" role="group" aria-label="按市场筛选"><button class="market-tab" data-market="CN" aria-pressed="true">A股</button><button class="market-tab" data-market="US" aria-pressed="false">美股</button><button class="market-tab" data-market="HK" aria-pressed="false">港股</button><button class="market-tab" data-market="KR" aria-pressed="false">韩股</button><button class="market-tab" data-market="JP" aria-pressed="false">日股</button></div><label class="search-box"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="asset-search" type="search" placeholder="搜索代码或名称" aria-label="搜索代码或名称" autocomplete="off"><button class="clear" id="clear-search" type="button" aria-label="清除搜索" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></label></div>
-<div class="legend-strip">
-<div class="legend-group" aria-label="交易状态图例"><span class="legend-title">交易状态</span><span class="legend-item"><i class="session regular"></i>交易中</span><span class="legend-item"><i class="session pre"></i>盘前</span><span class="legend-item"><i class="session post"></i>盘后</span><span class="legend-item"><i class="session closed"></i>收盘 / 休市</span><span class="legend-item"><i class="session break"></i>午休</span></div>
+  <div class="container">
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <div class="tabs">
+          <button id="tab-long" class="tab-btn active-long" onclick="setTab('long')">
+            做多信号 <span id="cnt-long" class="badge">0</span>
+          </button>
+          <button id="tab-short" class="tab-btn" onclick="setTab('short')">
+            做空信号 <span id="cnt-short" class="badge">0</span>
+          </button>
+        </div>
+        <span class="divider"></span>
+        <div class="pills">
+          <button id="reg-all" class="pill-btn active" onclick="setRegion('all')">全部 <span id="reg-cnt-all" class="cnt">0</span></button>
+          <button id="reg-US" class="pill-btn" onclick="setRegion('US')">美股 <span id="reg-cnt-US" class="cnt">0</span></button>
+          <button id="reg-CN" class="pill-btn" onclick="setRegion('CN')">A股 <span id="reg-cnt-CN" class="cnt">0</span></button>
+          <button id="reg-HK" class="pill-btn" onclick="setRegion('HK')">港股 <span id="reg-cnt-HK" class="cnt">0</span></button>
+          <button id="reg-APAC" class="pill-btn" onclick="setRegion('APAC')" title="日本、韩国、台湾、印度">亚太 <span id="reg-cnt-APAC" class="cnt">0</span></button>
+          <button id="reg-CRYPTO" class="pill-btn" onclick="setRegion('CRYPTO')">加密 <span id="reg-cnt-CRYPTO" class="cnt">0</span></button>
+        </div>
+      </div>
 
-</div>
-<div class="top-grid">
-<section class="panel" id="macro" aria-labelledby="macro-title"><div class="panel-heading"><h2 class="panel-title" id="macro-title"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>市场宏观</h2></div><div class="table-wrap"><div class="table-scroll"><table aria-label="市场宏观"><colgroup><col class="asset-col"><col class="price-col"><col class="change-col"><col class="signal-col"></colgroup><thead><tr><th>标的</th><th class="numeric">最新价</th><th class="numeric" title="涨跌幅口径可在数值上悬停查看">涨跌幅</th><th class="col-signal">信号</th></tr></thead><tbody id="macro-rows"></tbody></table></div><div class="empty-state" hidden>暂无匹配标的</div></div></section>
-<section class="panel" id="sectors" aria-labelledby="sector-title"><div class="panel-heading"><h2 class="panel-title" id="sector-title"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>行业与主题ETF</h2></div><div class="table-wrap"><div class="table-scroll"><table aria-label="行业与主题ETF"><colgroup><col class="asset-col"><col class="price-col"><col class="change-col"><col class="signal-col"></colgroup><thead><tr><th>标的</th><th class="numeric">最新价</th><th class="numeric" title="涨跌幅口径可在数值上悬停查看">涨跌幅</th><th class="col-signal">信号</th></tr></thead><tbody id="sector-rows"></tbody></table></div><div class="empty-state" hidden>暂无匹配标的</div><div class="pagination" id="sector-pagination"><span id="sector-range" aria-live="polite"></span><div class="page-controls"><label for="sector-page-size">每页</label><select id="sector-page-size" aria-label="每页ETF数量"><option value="12">12</option><option value="24">24</option><option value="all">全部</option></select><button id="sector-previous-page" aria-label="ETF上一页">‹</button><span id="sector-page-number" class="mono"></span><button id="sector-next-page" aria-label="ETF下一页">›</button></div></div></div></section>
-</div>
-<section class="panel stock-panel" id="stocks" aria-labelledby="stock-title"><div class="panel-heading"><h2 class="panel-title" id="stock-title"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>个股信号</h2></div><div class="table-wrap"><div class="table-scroll"><table class="stock-table" aria-label="个股信号"><colgroup><col class="asset-col"><col class="price-col"><col class="change-col"><col class="signal-col"><col class="earnings-col"></colgroup><thead><tr><th>标的</th><th class="numeric">最新价</th><th class="numeric" title="涨跌幅口径可在数值上悬停查看">涨跌幅</th><th class="col-signal">信号</th><th class="earnings" title="标的当地财报日期">下一次财报日</th></tr></thead><tbody id="stock-rows"></tbody></table></div><div class="empty-state" hidden>暂无匹配标的</div>
-<div class="pagination" id="stock-pagination"><span id="stock-range" aria-live="polite"></span><div class="page-controls"><label for="page-size">每页</label><select id="page-size" aria-label="每页标的数量"><option value="12">12</option><option value="24">24</option><option value="all">全部</option></select><button id="previous-page" aria-label="上一页">‹</button><span id="page-number" class="mono"></span><button id="next-page" aria-label="下一页">›</button></div></div></div></section>
-<div class="exit-grid" id="exit-panels">
-<section class="panel profit-panel" id="take-profit" aria-labelledby="profit-title"><div class="panel-heading"><h2 class="panel-title" id="profit-title"><span class="profit-marker"></span>止盈提醒</h2></div><div class="table-wrap"><div class="table-scroll"><table class="exit-table" aria-label="止盈提醒"><colgroup><col class="asset-col"><col class="price-col"><col class="change-col"><col class="rule-col"></colgroup><thead><tr><th>标的</th><th class="numeric">最新价</th><th class="numeric">涨跌幅</th><th class="rule-cell">触发逻辑</th></tr></thead><tbody id="profit-rows"></tbody></table></div><div class="empty-state" hidden>暂无已确认提醒</div></div></section>
-<section class="panel stop-panel" id="stop-loss" aria-labelledby="stop-title"><div class="panel-heading"><h2 class="panel-title" id="stop-title"><span class="stop-marker"></span>止损提醒</h2></div><div class="table-wrap"><div class="table-scroll"><table class="exit-table" aria-label="止损提醒"><colgroup><col class="asset-col"><col class="price-col"><col class="change-col"><col class="rule-col"></colgroup><thead><tr><th>标的</th><th class="numeric">最新价</th><th class="numeric">涨跌幅</th><th class="rule-cell">触发逻辑</th></tr></thead><tbody id="stop-rows"></tbody></table></div><div class="empty-state" hidden>暂无已确认提醒</div></div></section>
-</div>
+      <div class="toolbar-right">
+        <input id="search-input" class="search-box" type="text" placeholder="搜索代码/行业..." oninput="onSearchInput()" />
+        <span id="error-pill" class="error-pill" style="display:none" onclick="toggleErrors()"></span>
+        <span id="meta-time" class="meta-time">加载中...</span>
+        <button id="refresh-btn" class="refresh-btn" onclick="triggerRefresh()">
+          <span class="spinner"></span>
+          <span id="refresh-label">手动刷新</span>
+        </button>
+        <button id="cloud-cfg-btn" class="icon-btn" style="display:none" onclick="openCloudModal()" title="配置云端刷新仓库与 Token">⚙</button>
+      </div>
+    </div>
 
-<noscript>请开启浏览器的JavaScript以查看行情表格。</noscript>
-</main>
-<script src="assets/app.js" defer></script>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-col="ticker" onclick="setSort('ticker')">标的<span class="sort-arrow"></span></th>
+              <th data-col="sector" onclick="setSort('sector')">行业<span class="sort-arrow"></span></th>
+              <th data-col="signal" onclick="setSort('signal')">信号<span class="sort-arrow"></span></th>
+              <th data-col="win" class="num" onclick="setSort('win')">胜率 (Win%)<span class="sort-arrow"></span></th>
+              <th data-col="bull" class="center" onclick="setSort('bull')">多头排列<span class="sort-arrow"></span></th>
+              <th data-col="weekly" onclick="setSort('weekly')">周线<span class="sort-arrow"></span></th>
+              <th data-col="chg" class="num" onclick="setSort('chg')">收盘 / 止损幅度<span class="sort-arrow"></span></th>
+              <th data-col="analyst" class="num" onclick="setSort('analyst')" title="卖方 Sell 占比 / 近90天下调占比 / 距下一财报日（点击按风险排序）">基本面<span class="sort-arrow"></span></th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <tr><td colspan="8" class="empty-state">正在加载信号数据...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="pagination" class="pagination" style="display:none"></div>
+    </div>
+
+    <div id="error-drawer" class="error-drawer"></div>
+
+    <div class="footer">
+      <div id="legend" class="legend"></div>
+      <div id="schedule-note">胜率窗口: 近3年 · 自动刷新: 每日 09:00 / 16:30</div>
+    </div>
+  </div>
+  <div id="risk-popover" class="risk-popover"></div>
+  <div id="cloud-modal" class="modal-mask" onclick="if(event.target===this) closeCloudModal()">
+    <div class="modal-box">
+      <div class="modal-title">云端扫描刷新配置</div>
+      <div class="modal-desc">仅保存在当前浏览器本地（localStorage），不写入网页源码。配置后点击「云端刷新」即可触发私有仓库 GitHub Actions 重扫。</div>
+      <div class="modal-field">
+        <label for="cfg-repo">私有策略仓库（owner/repo）</label>
+        <input id="cfg-repo" type="text" placeholder="例如 owner/repo" autocomplete="off" />
+      </div>
+      <div class="modal-field">
+        <label for="cfg-token">GitHub Token（仅需 Actions 读写权限）</label>
+        <input id="cfg-token" type="password" placeholder="github_pat_..." autocomplete="off" />
+      </div>
+      <div id="cfg-err" class="modal-err"></div>
+      <div class="modal-actions">
+        <button class="btn-link" onclick="reloadStaticOnly()">仅重载当前数据</button>
+        <div class="modal-actions-right">
+          <button class="btn-ghost" onclick="clearCloudConfig()">清除</button>
+          <button class="btn-ghost" onclick="closeCloudModal()">取消</button>
+          <button class="refresh-btn" onclick="saveAndTriggerCloud()">保存并刷新</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const SIGNAL_META = {
+      support:  { color: '#00BCD4', longTitle: '支撑反弹 / Spring假跌破 / 突破回踩', shortTitle: '倒数支撑反弹（阻力受阻转弱）' },
+      trend:    { color: '#FF9800', longTitle: '趋势启动（收复均线/金叉转强）',     shortTitle: '倒数趋势启动（均线转空）' },
+      breakout: { color: '#009650', longTitle: '放量突破 / 明确前高突破',           shortTitle: '倒数放量突破（破位下行）' },
+      pullback: { color: '#9C27B0', longTitle: '多头排列均线回踩',                 shortTitle: '倒数空头回踩' },
+      early:    { color: '#F44336', longTitle: '',                                 shortTitle: '高乖离冲顶或首次实质转弱提示' }
+    };
+
+    let payload = null;
+    let isStaticMode = false;
+    let activeTab = 'long';
+    let activeRegion = 'all';
+    let sortCol = 'win';
+    let sortDir = 'desc';
+    let currentPage = 1;
+    let pageSize = 30;
+    let pollTimer = null;
+    let itemMapByTicker = new Map();
+
+    function escHtml(s) {
+      return String(s ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function fmtPctShort(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      return Number.isInteger(v) ? `${v}%` : `${v.toFixed(1)}%`;
+    }
+
+    function getDaysToEarnings(an) {
+      if (!an) return null;
+      if (an.next_earnings_date) {
+        const parts = an.next_earnings_date.split('-').map(Number);
+        if (parts.length === 3) {
+          const target = new Date(parts[0], parts[1] - 1, parts[2]);
+          const now = new Date();
+          const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+          const diff = Math.round((target - today) / 86400000);
+          return diff >= 0 ? diff : null;
+        }
+      }
+      return (an.days_to_earnings !== null && an.days_to_earnings !== undefined && an.days_to_earnings >= 0)
+        ? an.days_to_earnings
+        : null;
+    }
+
+    function analystRiskScore(an) {
+      if (!an) return null;
+      const hasSell = an.sell_pct !== null && an.sell_pct !== undefined;
+      const hasDown = an.downgrade_90d_pct !== null && an.downgrade_90d_pct !== undefined;
+      const dEarn = getDaysToEarnings(an);
+      if (!hasSell && !hasDown && dEarn === null) return null;
+      const sVal = hasSell ? an.sell_pct : 0;
+      const dVal = hasDown ? an.downgrade_90d_pct : 0;
+      // 综合风险分：Sell占比 + 近90天下调占比；分歧相同则财报越近越靠前
+      const earnTie = dEarn !== null ? Math.max(0, 1000 - dEarn) * 0.0001 : 0;
+      return sVal + dVal + earnTie;
+    }
+
+    function buildRiskPopoverHtml(item) {
+      const an = item.analyst;
+      if (!an) return '';
+      const dEarn = getDaysToEarnings(an);
+      const parts = [];
+      parts.push(`<div class="pop-head"><span class="pop-title">${escHtml(item.ticker)}</span><span class="pop-sub">基本面与财报</span></div>`);
+
+      // 1. 评级分布
+      if (an.rating_breakdown && an.rating_breakdown.total > 0) {
+        const b = an.rating_breakdown;
+        const tot = b.total;
+        const w = n => (n * 100 / tot).toFixed(1);
+        const sCls = an.sell_pct >= 10 ? 'pop-val-high' : (an.sell_pct > 0 ? 'pop-val-warn' : '');
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>Sell 占比（${an.sell_count}/${tot} 位）</span>
+              <strong class="${sCls}">${fmtPctShort(an.sell_pct)}</strong>
+            </div>
+            <div class="pop-bar">
+              <div class="pop-bar-sb" style="width:${w(b.strong_buy)}%"></div>
+              <div class="pop-bar-b"  style="width:${w(b.buy)}%"></div>
+              <div class="pop-bar-h"  style="width:${w(b.hold)}%"></div>
+              <div class="pop-bar-s"  style="width:${w(b.sell)}%"></div>
+              <div class="pop-bar-ss" style="width:${w(b.strong_sell)}%"></div>
+            </div>
+            <div class="pop-meta">强买 ${b.strong_buy} · 买 ${b.buy} · 持有 ${b.hold} · 卖 ${b.sell} · 强卖 ${b.strong_sell}</div>
+          </div>
+        `);
+      }
+
+      // 2. 近 90 天评级变动
+      if (an.actions_90d && an.actions_90d.total > 0) {
+        const a = an.actions_90d;
+        const dCls = an.downgrade_90d_pct >= 15 ? 'pop-val-high' : (an.downgrade_90d_pct > 0 ? 'pop-val-warn' : '');
+        let dgHtml = '';
+        if (an.recent_downgrades && an.recent_downgrades.length) {
+          dgHtml = '<ul class="pop-dg-list">' + an.recent_downgrades.map(g => {
+            const grade = g.from && g.to ? `${g.from} → ${g.to}` : (g.to || '下调');
+            return `<li>• ${escHtml(g.date.slice(5))} ${escHtml(g.firm || '机构')}: ${escHtml(grade)}</li>`;
+          }).join('') + '</ul>';
+        }
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>近90天下调占比（${a.down}/${a.total} 次）</span>
+              <strong class="${dCls}">${fmtPctShort(an.downgrade_90d_pct)}</strong>
+            </div>
+            <div class="pop-meta">上调 ${a.up} · 下调 ${a.down} · 维持/其他 ${a.other}</div>
+            ${dgHtml}
+          </div>
+        `);
+      } else {
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label"><span>近90天机构变动</span><span class="pop-sub">暂无记录</span></div>
+          </div>
+        `);
+      }
+
+      // 3. 下一个财报日
+      if (dEarn !== null && an.next_earnings_date) {
+        const eCls = dEarn <= 7 ? 'pop-val-high' : (dEarn <= 14 ? 'pop-val-warn' : '');
+        const estTxt = an.earnings_is_estimate ? '预计' : '已确认';
+        const dayTxt = dEarn === 0 ? '今日发布' : `距今 ${dEarn} 天`;
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>下一财报日（${estTxt}）</span>
+              <strong class="${eCls}">${escHtml(an.next_earnings_date)} · ${dayTxt}</strong>
+            </div>
+          </div>
+        `);
+      }
+
+      // 4. 目标价补充
+      if (an.target_mean !== null && an.target_mean !== undefined) {
+        const upStr = (an.upside_pct !== null && an.upside_pct !== undefined)
+          ? `<span class="${an.upside_pct >= 0 ? 'pop-val-up' : 'pop-val-down'}">${an.upside_pct >= 0 ? '+' : ''}${an.upside_pct.toFixed(1)}%</span>`
+          : '';
+        const rng = (an.target_low !== null && an.target_high !== null)
+          ? `<div class="pop-meta">区间 ${fmtPrice(an.target_low)} – ${fmtPrice(an.target_high)}</div>`
+          : '';
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>1年一致目标价</span>
+              <strong>${fmtPrice(an.target_mean)} ${upStr}</strong>
+            </div>
+            ${rng}
+          </div>
+        `);
+      }
+      return parts.join('');
+    }
+
+    function showRiskPopover(el, ticker) {
+      const item = itemMapByTicker.get(ticker);
+      const pop = document.getElementById('risk-popover');
+      if (!item || !item.analyst || !pop) return;
+      const html = buildRiskPopoverHtml(item);
+      if (!html) return;
+      pop.innerHTML = html;
+      pop.classList.add('show');
+
+      const rect = el.getBoundingClientRect();
+      const popW = pop.offsetWidth || 288;
+      const popH = pop.offsetHeight || 180;
+      const margin = 10;
+
+      let left = rect.left - popW - 10;
+      if (left < margin) {
+        left = Math.min(window.innerWidth - popW - margin, rect.right + 10);
+      }
+      let top = rect.top + rect.height / 2 - popH / 2;
+      if (top < margin) top = margin;
+      if (top + popH > window.innerHeight - margin) {
+        top = Math.max(margin, window.innerHeight - popH - margin);
+      }
+      pop.style.left = `${Math.round(left)}px`;
+      pop.style.top = `${Math.round(top)}px`;
+    }
+
+    function hideRiskPopover() {
+      const pop = document.getElementById('risk-popover');
+      if (pop) pop.classList.remove('show');
+    }
+
+    window.addEventListener('scroll', hideRiskPopover, { passive: true });
+
+    const APAC_MARKETS = new Set(['JP', 'KR', 'TW', 'IN']);
+    const REGION_KEYS = ['all', 'US', 'CN', 'HK', 'APAC', 'CRYPTO'];
+
+    function matchRegion(item, region) {
+      if (region === 'all') return true;
+      if (region === 'APAC') return APAC_MARKETS.has(item.market);
+      return item.market === region;
+    }
+
+    function renderLegend() {
+      const el = document.getElementById('legend');
+      if (activeTab === 'long') {
+        el.innerHTML = [
+          `<span class="legend-item">${triSvg('support', 'long')}支撑/Spring/回踩</span>`,
+          `<span class="legend-item">${triSvg('trend', 'long')}趋势启动</span>`,
+          `<span class="legend-item">${triSvg('breakout', 'long')}放量/前高突破</span>`,
+          `<span class="legend-item">${triSvg('pullback', 'long')}多头回踩</span>`
+        ].join('');
+      } else {
+        el.innerHTML = [
+          `<span class="legend-item">${triSvg('support', 'short')}倒数支撑/阻力受阻</span>`,
+          `<span class="legend-item">${triSvg('trend', 'short')}倒数趋势转空</span>`,
+          `<span class="legend-item">${triSvg('breakout', 'short')}倒数放量破位</span>`,
+          `<span class="legend-item">${triSvg('pullback', 'short')}倒数空头回踩</span>`,
+          `<span class="legend-item">${triSvg('early', 'short')}高位转弱预警</span>`
+        ].join('');
+      }
+    }
+
+    function triSvg(tag, dir) {
+      const meta = SIGNAL_META[tag];
+      if (!meta) return '';
+      const pts = dir === 'long' ? '8,2 15,14 1,14' : '8,14 15,2 1,2';
+      const title = dir === 'long' ? meta.longTitle : meta.shortTitle;
+      return `<svg class="sig-tri" viewBox="0 0 16 16"><title>${title}</title><polygon points="${pts}" fill="${meta.color}"/></svg>`;
+    }
+
+    function tvUrl(tvSym) {
+      return `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(tvSym)}`;
+    }
+
+    function fmtPrice(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      if (Math.abs(v) >= 1000) return v.toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+      if (Math.abs(v) >= 10) return v.toFixed(2);
+      return v.toFixed(3);
+    }
+
+    function getSignalObj(item, tab) {
+      return tab === 'long' ? item.long_recent : item.short_recent;
+    }
+
+    function getWinObj(item, tab) {
+      return tab === 'long' ? item.long_win : item.short_win;
+    }
+
+    function getWeeklyObj(item, tab) {
+      if (!item.weekly) return null;
+      return tab === 'long' ? item.weekly.long : item.weekly.short;
+    }
+
+    function weeklyRank(w) {
+      if (!w) return 0;
+      if (w.label === '本周') return w.is_live ? 2 : 3;
+      return 1;
+    }
+
+    function setTab(tab) {
+      activeTab = tab;
+      currentPage = 1;
+      document.getElementById('tab-long').className = 'tab-btn' + (tab === 'long' ? ' active-long' : '');
+      document.getElementById('tab-short').className = 'tab-btn' + (tab === 'short' ? ' active-short' : '');
+      render();
+    }
+
+    function setRegion(reg) {
+      activeRegion = reg;
+      currentPage = 1;
+      for (const r of REGION_KEYS) {
+        document.getElementById('reg-' + r).className = 'pill-btn' + (reg === r ? ' active' : '');
+      }
+      render();
+    }
+
+    function setSort(col) {
+      if (sortCol === col) {
+        sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+      } else {
+        sortCol = col;
+        // 默认直觉方向：代码和行业升序，其余列降序
+        sortDir = (col === 'ticker' || col === 'sector') ? 'asc' : 'desc';
+      }
+      currentPage = 1;
+      render();
+    }
+
+    function onSearchInput() {
+      currentPage = 1;
+      render();
+    }
+
+    function goPage(p) {
+      currentPage = p;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setPageSize(val) {
+      pageSize = Number(val);
+      currentPage = 1;
+      render();
+    }
+
+    function renderPagination(totalRows) {
+      const el = document.getElementById('pagination');
+      if (totalRows === 0) {
+        el.style.display = 'none';
+        el.innerHTML = '';
+        return;
+      }
+      const effSize = pageSize === 0 ? totalRows : pageSize;
+      const totalPages = Math.max(1, Math.ceil(totalRows / effSize));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const startIdx = (currentPage - 1) * effSize;
+      const endIdx = Math.min(totalRows, startIdx + effSize);
+
+      const pageNums = [];
+      for (let i = 1; i <= totalPages; i++) {
+        if (i === 1 || i === totalPages || Math.abs(i - currentPage) <= 2) {
+          pageNums.push(i);
+        } else if (pageNums[pageNums.length - 1] !== '...') {
+          pageNums.push('...');
+        }
+      }
+
+      const btnsHtml = totalPages <= 1 ? '' : [
+        `<button class="page-btn" ${currentPage <= 1 ? 'disabled' : ''} onclick="goPage(${currentPage - 1})">上一页</button>`,
+        ...pageNums.map(n => n === '...'
+          ? `<span class="page-ellipsis">...</span>`
+          : `<button class="page-btn ${n === currentPage ? 'active' : ''}" onclick="goPage(${n})">${n}</button>`
+        ),
+        `<button class="page-btn" ${currentPage >= totalPages ? 'disabled' : ''} onclick="goPage(${currentPage + 1})">下一页</button>`
+      ].join('');
+
+      el.style.display = 'flex';
+      el.innerHTML = `
+        <div class="page-info">
+          <span>显示第 ${startIdx + 1}–${endIdx} 条，共 ${totalRows} 条</span>
+          <label>每页
+            <select class="page-size-sel" onchange="setPageSize(this.value)">
+              <option value="20" ${pageSize === 20 ? 'selected' : ''}>20</option>
+              <option value="30" ${pageSize === 30 ? 'selected' : ''}>30</option>
+              <option value="50" ${pageSize === 50 ? 'selected' : ''}>50</option>
+              <option value="100" ${pageSize === 100 ? 'selected' : ''}>100</option>
+              <option value="0" ${pageSize === 0 ? 'selected' : ''}>全部</option>
+            </select>
+          条</label>
+        </div>
+        <div class="page-controls">${btnsHtml}</div>
+      `;
+    }
+
+    function toggleErrors() {
+      document.getElementById('error-drawer').classList.toggle('open');
+    }
+
+    function updateHeaderIndicators() {
+      document.querySelectorAll('thead th').forEach(th => {
+        const col = th.dataset.col;
+        const arrow = th.querySelector('.sort-arrow');
+        if (col === sortCol) {
+          th.classList.add('sorted');
+          arrow.textContent = sortDir === 'asc' ? '▲' : '▼';
+        } else {
+          th.classList.remove('sorted');
+          arrow.textContent = '';
+        }
+      });
+    }
+
+    function compareItems(a, b) {
+      const mul = sortDir === 'asc' ? 1 : -1;
+      const sa = getSignalObj(a, activeTab);
+      const sb = getSignalObj(b, activeTab);
+      const wa = getWinObj(a, activeTab);
+      const wb = getWinObj(b, activeTab);
+
+      let cmp = 0;
+      if (sortCol === 'ticker') {
+        cmp = a.ticker.localeCompare(b.ticker);
+      } else if (sortCol === 'sector') {
+        cmp = (a.sector || '').localeCompare(b.sector || '', 'zh-CN');
+        if (cmp === 0) {
+          return (wb.win_pct ?? -1) - (wa.win_pct ?? -1);
+        }
+      } else if (sortCol === 'signal') {
+        cmp = (sa ? sa.count : 0) - (sb ? sb.count : 0);
+        if (cmp === 0) {
+          return (wb.win_pct ?? -1) - (wa.win_pct ?? -1);
+        }
+      } else if (sortCol === 'win') {
+        const aNull = wa.win_pct === null || wa.win_pct === undefined;
+        const bNull = wb.win_pct === null || wb.win_pct === undefined;
+        if (aNull && bNull) return a.ticker.localeCompare(b.ticker);
+        if (aNull) return 1;
+        if (bNull) return -1;
+        cmp = wa.win_pct - wb.win_pct;
+        if (cmp === 0) {
+          const cDiff = (sb ? sb.count : 0) - (sa ? sa.count : 0);
+          if (cDiff !== 0) return cDiff;
+        }
+      } else if (sortCol === 'bull') {
+        cmp = (a.bull_stack ? 1 : 0) - (b.bull_stack ? 1 : 0);
+      } else if (sortCol === 'weekly') {
+        const wka = getWeeklyObj(a, activeTab);
+        const wkb = getWeeklyObj(b, activeTab);
+        cmp = weeklyRank(wka) - weeklyRank(wkb);
+        if (cmp === 0) {
+          cmp = (wka ? wka.count : 0) - (wkb ? wkb.count : 0);
+        }
+        if (cmp === 0) {
+          return (wb.win_pct ?? -1) - (wa.win_pct ?? -1);
+        }
+      } else if (sortCol === 'chg') {
+        cmp = (a.chg_pct ?? -999) - (b.chg_pct ?? -999);
+      } else if (sortCol === 'analyst') {
+        const ra = analystRiskScore(a.analyst);
+        const rb = analystRiskScore(b.analyst);
+        const aNull = ra === null;
+        const bNull = rb === null;
+        if (aNull && bNull) return a.ticker.localeCompare(b.ticker);
+        if (aNull) return 1;
+        if (bNull) return -1;
+        cmp = ra - rb;
+      }
+
+      if (cmp !== 0) return cmp * mul;
+      return a.ticker.localeCompare(b.ticker);
+    }
+
+    function render() {
+      updateHeaderIndicators();
+      renderLegend();
+      const tbody = document.getElementById('table-body');
+      if (!payload || !payload.items) {
+        tbody.innerHTML = '<tr><td colspan="8" class="empty-state">暂无扫描数据，正在等待首次扫描完成...</td></tr>';
+        renderPagination(0);
+        return;
+      }
+
+      const items = payload.items;
+      itemMapByTicker = new Map(items.map(it => [it.ticker, it]));
+      hideRiskPopover();
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+
+      // 更新顶部计数
+      const longAll = items.filter(it => it.long_recent);
+      const shortAll = items.filter(it => it.short_recent);
+      document.getElementById('cnt-long').textContent = longAll.length;
+      document.getElementById('cnt-short').textContent = shortAll.length;
+
+      const basePool = items.filter(it => Boolean(getSignalObj(it, activeTab)));
+
+      for (const r of REGION_KEYS) {
+        document.getElementById('reg-cnt-' + r).textContent = basePool.filter(it => matchRegion(it, r)).length;
+      }
+
+      let rows = basePool.filter(it => {
+        if (!matchRegion(it, activeRegion)) return false;
+        if (q && !it.ticker.toLowerCase().includes(q) && !(it.name || '').toLowerCase().includes(q) && !(it.sector || '').toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      rows.sort(compareItems);
+
+      if (rows.length === 0) {
+        const msg = q
+          ? '没有匹配的当日信号标的'
+          : `最新交易日暂无${activeTab === 'long' ? '做多' : '做空'}信号`;
+        tbody.innerHTML = `<tr><td colspan="8" class="empty-state">${msg}</td></tr>`;
+        renderPagination(0);
+        return;
+      }
+
+      const effSize = pageSize === 0 ? rows.length : pageSize;
+      const totalPages = Math.max(1, Math.ceil(rows.length / effSize));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const startIdx = (currentPage - 1) * effSize;
+      const pageRows = rows.slice(startIdx, startIdx + effSize);
+
+      renderPagination(rows.length);
+
+      tbody.innerHTML = pageRows.map(item => {
+        const sig = getSignalObj(item, activeTab);
+        const win = getWinObj(item, activeTab);
+        const tris = sig
+          ? `<div class="sig-group" title="触发日期 ${sig.date}">${sig.tags.map(t => triSvg(t, activeTab)).join('')}</div>`
+          : `<span class="sig-none">—</span>`;
+
+        let winHtml = `<span class="win-na">—</span>`;
+        if (win && win.win_pct !== null) {
+          const cls = win.win_pct >= 65 ? 'win-high' : (win.win_pct < 45 ? 'win-low' : 'win-mid');
+          const lookbackLabel = (payload.win_lookback_days || 1095) >= 1000 ? '近3年' : `近${payload.win_lookback_days || 365}天`;
+          const tip = `${lookbackLabel}${activeTab === 'long' ? '做多' : '做空'}样本 ${win.total} 笔，5根内未止损 ${win.wins} 笔（提前止损 ${win.early_stops} 笔）`;
+          winHtml = `<span class="win-val ${cls}" title="${tip}">${win.win_pct.toFixed(1)}%</span>`;
+        }
+
+        const bullHtml = item.bull_stack
+          ? `<span class="bull-yes">多头</span>`
+          : `<span class="bull-no">否</span>`;
+
+        const wk = getWeeklyObj(item, activeTab);
+        let weeklyHtml = `<span class="sig-none">—</span>`;
+        if (wk && wk.tags && wk.tags.length) {
+          const pillCls = wk.is_live
+            ? 'wk-live'
+            : (activeTab === 'long' ? 'wk-closed-long' : 'wk-closed-short');
+          const statusTxt = wk.is_live ? '实时形成中，尚未收盘' : '已收盘确认';
+          const winTxt = (wk.win_pct !== null && wk.win_pct !== undefined)
+            ? ` · 周线近10年胜率 ${wk.win_pct.toFixed(1)}% (${wk.win_wins}/${wk.win_total})`
+            : '';
+          const wkTip = `周线信号（${wk.label} · ${statusTxt}，周起始 ${wk.week_date}，截至 ${wk.last_date}）${winTxt}`;
+          const wkTris = wk.tags.map(t => triSvg(t, activeTab)).join('');
+          weeklyHtml = `<div class="wk-cell" title="${wkTip}"><span class="wk-pill ${pillCls}">${wk.label}</span><div class="sig-group">${wkTris}</div></div>`;
+        }
+
+        const chgStr = item.chg_pct === null || item.chg_pct === undefined
+          ? ''
+          : `<span class="${item.chg_pct >= 0 ? 'chg-up' : 'chg-down'}">${item.chg_pct >= 0 ? '+' : ''}${item.chg_pct.toFixed(2)}%</span>`;
+
+        let stopLine = '';
+        if (sig && sig.stop_price !== null && item.last_close !== null && item.last_close > 0) {
+          const stopPct = (sig.stop_price / item.last_close - 1) * 100;
+          const isLong = activeTab === 'long';
+          const broken = isLong ? (item.last_close < sig.stop_price) : (item.last_close > sig.stop_price);
+          const stopTip = `${isLong ? '3日低止损价' : '3日高止损价'} ${fmtPrice(sig.stop_price)}`;
+          if (broken) {
+            stopLine = `<span class="stop-sub stop-broken" title="当前收盘已突破${stopTip}">已破止损</span>`;
+          } else {
+            const pctStr = `${stopPct >= 0 ? '+' : ''}${stopPct.toFixed(2)}%`;
+            stopLine = `<span class="stop-sub" title="${stopTip}">${pctStr}</span>`;
+          }
+        }
+
+        let analystHtml = `<span class="sig-none">—</span>`;
+        if (item.analyst) {
+          const an = item.analyst;
+          const chips = [];
+          if (an.sell_pct !== null && an.sell_pct !== undefined) {
+            const cls = an.sell_pct >= 10 ? 'risk-high' : (an.sell_pct > 0 ? 'risk-warn' : 'risk-ok');
+            chips.push(`<span class="risk-chip ${cls}">空 ${fmtPctShort(an.sell_pct)}</span>`);
+          }
+          if (an.downgrade_90d_pct !== null && an.downgrade_90d_pct !== undefined) {
+            const cls = an.downgrade_90d_pct >= 15 ? 'risk-high' : (an.downgrade_90d_pct > 0 ? 'risk-warn' : 'risk-ok');
+            chips.push(`<span class="risk-chip ${cls}">降 ${fmtPctShort(an.downgrade_90d_pct)}</span>`);
+          }
+          const topLine = chips.length ? `<div class="risk-row">${chips.join('')}</div>` : '';
+
+          let earnLine = '';
+          const dEarn = getDaysToEarnings(an);
+          if (dEarn !== null) {
+            const eCls = dEarn <= 7 ? 'earn-urgent' : (dEarn <= 14 ? 'earn-soon' : 'earn-calm');
+            const eTxt = dEarn === 0 ? '今日财报' : `财报 ${dEarn}天`;
+            earnLine = `<span class="earn-sub ${eCls}">${eTxt}</span>`;
+          }
+
+          if (topLine || earnLine) {
+            analystHtml = `<div class="analyst-cell" onmouseenter="showRiskPopover(this, '${escHtml(item.ticker)}')" onmouseleave="hideRiskPopover()">${topLine}${earnLine}</div>`;
+          }
+        }
+
+        const showSubName = (item.market !== 'US' || item.category === 'index_etf') && item.name;
+        const subNameHtml = showSubName ? `<span class="sub-name" title="${item.name}">${item.name}</span>` : '';
+
+        const sectorHtml = item.sector
+          ? `<span class="sector-tag">${item.sector}</span>`
+          : `<span class="sig-none">—</span>`;
+
+        return `<tr>
+          <td>
+            <div class="ticker-cell">
+              <a class="ticker-link" href="${tvUrl(item.tv_symbol)}" target="_blank" rel="noopener" title="${item.name || item.ticker} · 数据日期 ${item.last_date}（点击打开TradingView）">${item.ticker}</a>
+              <span class="mkt-tag">${item.market}</span>
+              ${subNameHtml}
+            </div>
+          </td>
+          <td>${sectorHtml}</td>
+          <td>${tris}</td>
+          <td class="num">${winHtml}</td>
+          <td class="center">${bullHtml}</td>
+          <td>${weeklyHtml}</td>
+          <td class="num"><span class="price-main">${fmtPrice(item.last_close)}</span>${chgStr}${stopLine}</td>
+          <td class="num">${analystHtml}</td>
+        </tr>`;
+      }).join('');
+    }
+
+    let cloudRunning = false;
+    let toastTimer = null;
+    const CLOUD_CFG_KEY = 'daily_dashboard_cloud_cfg_v1';
+
+    function showToast(msg, ms = 3200) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), ms);
+    }
+
+    function getCloudConfig() {
+      try {
+        const raw = localStorage.getItem(CLOUD_CFG_KEY);
+        if (!raw) return null;
+        const obj = JSON.parse(raw);
+        if (obj && obj.repo && obj.token) return obj;
+      } catch (e) {}
+      return null;
+    }
+
+    function normalizeRepoInput(raw) {
+      return String(raw || '')
+        .trim()
+        .replace(/^https?:\/\/github\.com\//i, '')
+        .replace(/\.git$/i, '')
+        .replace(/^\/+|\/+$/g, '');
+    }
+
+    function openCloudModal(errMsg) {
+      const modal = document.getElementById('cloud-modal');
+      const repoEl = document.getElementById('cfg-repo');
+      const tokEl = document.getElementById('cfg-token');
+      const errEl = document.getElementById('cfg-err');
+      const cfg = getCloudConfig();
+      repoEl.value = cfg ? cfg.repo : '';
+      tokEl.value = cfg ? cfg.token : '';
+      if (errMsg) {
+        errEl.textContent = errMsg;
+        errEl.style.display = 'block';
+      } else {
+        errEl.textContent = '';
+        errEl.style.display = 'none';
+      }
+      modal.classList.add('open');
+      setTimeout(() => (repoEl.value ? tokEl : repoEl).focus(), 40);
+    }
+
+    function closeCloudModal() {
+      document.getElementById('cloud-modal').classList.remove('open');
+    }
+
+    function clearCloudConfig() {
+      try { localStorage.removeItem(CLOUD_CFG_KEY); } catch (e) {}
+      document.getElementById('cfg-repo').value = '';
+      document.getElementById('cfg-token').value = '';
+      showToast('已清除本浏览器保存的云端配置');
+      closeCloudModal();
+    }
+
+    async function reloadStaticOnly() {
+      closeCloudModal();
+      const btn = document.getElementById('refresh-btn');
+      const lbl = document.getElementById('refresh-label');
+      btn.disabled = true;
+      btn.classList.add('loading');
+      lbl.textContent = '重新加载...';
+      try {
+        await loadStaticData();
+        showToast('已重新加载最新静态数据');
+      } catch (e) {
+        showToast('加载失败，请稍后重试');
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('loading');
+        lbl.textContent = '云端刷新';
+      }
+    }
+
+    async function saveAndTriggerCloud() {
+      const repo = normalizeRepoInput(document.getElementById('cfg-repo').value);
+      const token = document.getElementById('cfg-token').value.trim();
+      const errEl = document.getElementById('cfg-err');
+      if (!repo || !repo.includes('/')) {
+        errEl.textContent = '请填写正确的仓库名，格式为 owner/repo';
+        errEl.style.display = 'block';
+        return;
+      }
+      if (!token) {
+        errEl.textContent = '请粘贴具备 Actions 读写权限的 GitHub Token';
+        errEl.style.display = 'block';
+        return;
+      }
+      try {
+        localStorage.setItem(CLOUD_CFG_KEY, JSON.stringify({ repo, token }));
+      } catch (e) {}
+      closeCloudModal();
+      await runCloudRefresh({ repo, token });
+    }
+
+    function setCloudBtn(loading, text) {
+      const btn = document.getElementById('refresh-btn');
+      const lbl = document.getElementById('refresh-label');
+      btn.disabled = loading;
+      btn.classList.toggle('loading', loading);
+      lbl.textContent = text;
+    }
+
+    async function runCloudRefresh(cfg) {
+      if (cloudRunning) return;
+      cloudRunning = true;
+      const prevUpdated = payload ? payload.updated_at : null;
+      const dispatchTs = Date.now();
+      const headers = {
+        'Authorization': `Bearer ${cfg.token}`,
+        'Accept': 'application/vnd.github+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'Content-Type': 'application/json',
+      };
+
+      setCloudBtn(true, '正在触发云端...');
+      try {
+        const res = await fetch(
+          `https://api.github.com/repos/${cfg.repo}/actions/workflows/scan.yml/dispatches`,
+          { method: 'POST', headers, body: JSON.stringify({ ref: 'main' }) }
+        );
+        if (!res.ok) {
+          cloudRunning = false;
+          setCloudBtn(false, '云端刷新');
+          if (res.status === 401 || res.status === 403) {
+            openCloudModal(`Token 鉴权失败 (HTTP ${res.status})，请确认已开启 Actions: Read and write 权限。`);
+          } else if (res.status === 404) {
+            openCloudModal(`未找到 ${cfg.repo} 或 scan.yml，请检查私有仓库名。`);
+          } else {
+            showToast(`触发云端刷新失败 (HTTP ${res.status})`);
+          }
+          return;
+        }
+
+        showToast('已触发云端全量扫描，预计约 1–2 分钟完成');
+        setCloudBtn(true, '云端排队中...');
+
+        // 轮询 GitHub Actions 运行状态
+        let runCompleted = false;
+        let runConclusion = null;
+        const maxActionWait = 10 * 60 * 1000;
+        while (Date.now() - dispatchTs < maxActionWait) {
+          await new Promise(r => setTimeout(r, 4000));
+          const elapsed = Math.floor((Date.now() - dispatchTs) / 1000);
+          try {
+            const rr = await fetch(
+              `https://api.github.com/repos/${cfg.repo}/actions/workflows/scan.yml/runs?event=workflow_dispatch&per_page=5&t=${Date.now()}`,
+              { headers: { 'Authorization': headers.Authorization, 'Accept': headers.Accept }, cache: 'no-store' }
+            );
+            if (rr.ok) {
+              const rj = await rr.json();
+              const runs = rj.workflow_runs || [];
+              const match = runs.find(r => Date.parse(r.created_at) >= dispatchTs - 20000);
+              if (match) {
+                if (match.status === 'completed') {
+                  runCompleted = true;
+                  runConclusion = match.conclusion;
+                  break;
+                } else if (match.status === 'in_progress') {
+                  setCloudBtn(true, `云端扫描中 ${elapsed}s`);
+                } else {
+                  setCloudBtn(true, `云端排队中 ${elapsed}s`);
+                }
+              } else {
+                setCloudBtn(true, `云端启动中 ${elapsed}s`);
+              }
+            }
+          } catch (e) {}
+        }
+
+        if (!runCompleted) {
+          showToast('云端扫描等待超时，可稍后点击重新加载查看');
+          return;
+        }
+        if (runConclusion !== 'success') {
+          showToast(`云端扫描未成功（状态: ${runConclusion || 'unknown'}），请查看私有仓库 Actions 日志`, 5000);
+          return;
+        }
+
+        // 等待 GitHub Pages 静态部署生效（约 15-40 秒）
+        setCloudBtn(true, '等待网页同步...');
+        const deployStart = Date.now();
+        let updated = false;
+        while (Date.now() - deployStart < 120000) {
+          await new Promise(r => setTimeout(r, 4000));
+          try {
+            const dr = await fetch(`./data/scan_result.json?t=${Date.now()}`, { cache: 'no-store' });
+            if (dr.ok) {
+              const fresh = await dr.json();
+              if (!prevUpdated || fresh.updated_at !== prevUpdated) {
+                payload = fresh;
+                renderMeta();
+                render();
+                updated = true;
+                break;
+              }
+            }
+          } catch (e) {}
+        }
+        if (updated) {
+          showToast(`云端刷新完成（更新于 ${payload.updated_at.slice(5, 16)}）`, 4000);
+        } else {
+          await loadStaticData();
+          showToast('云端扫描已完成，GitHub Pages 缓存可能稍后生效');
+        }
+      } catch (e) {
+        showToast('连接 GitHub API 失败，请检查网络');
+      } finally {
+        cloudRunning = false;
+        setCloudBtn(false, '云端刷新');
+      }
+    }
+
+    function applyStatus(st) {
+      const btn = document.getElementById('refresh-btn');
+      const lbl = document.getElementById('refresh-label');
+      const cfgBtn = document.getElementById('cloud-cfg-btn');
+      if (cfgBtn) cfgBtn.style.display = isStaticMode ? 'inline-flex' : 'none';
+      if (cloudRunning) return;
+      if (st && st.scanning) {
+        btn.disabled = true;
+        btn.classList.add('loading');
+        lbl.textContent = st.total > 0 ? `刷新中 ${st.done}/${st.total}` : '刷新中...';
+        startPolling();
+      } else {
+        btn.disabled = false;
+        btn.classList.remove('loading');
+        lbl.textContent = isStaticMode ? '云端刷新' : '手动刷新';
+      }
+    }
+
+    function renderMeta() {
+      const timeEl = document.getElementById('meta-time');
+      const errPill = document.getElementById('error-pill');
+      const errDrawer = document.getElementById('error-drawer');
+      if (!payload) {
+        timeEl.textContent = '尚未扫描';
+        errPill.style.display = 'none';
+        return;
+      }
+      timeEl.textContent = `更新于 ${payload.updated_at.slice(5, 16)}（${payload.success_count}/${payload.total_watchlist}）`;
+      if (payload.error_count > 0) {
+        errPill.style.display = 'inline-block';
+        errPill.textContent = `${payload.error_count}只拉取异常`;
+        errDrawer.innerHTML = '<strong>未成功拉取数据的标的（可检查代码或网络）：</strong><br>' +
+          payload.errors.map(e => `${e.ticker}${e.name ? ' (' + e.name + ')' : ''}：${e.reason}`).join('<br>');
+      } else {
+        errPill.style.display = 'none';
+        errDrawer.classList.remove('open');
+      }
+    }
+
+    async function loadStaticData() {
+      isStaticMode = true;
+      const res = await fetch(`./data/scan_result.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      payload = await res.json();
+      const winDays = (payload && payload.win_lookback_days) || 1095;
+      const winLbl = winDays >= 1000 ? '近3年' : `近${winDays}天`;
+      document.getElementById('schedule-note').textContent = `胜率窗口: ${winLbl} · 自动更新: 每日 09:00 / 16:30`;
+      renderMeta();
+      render();
+      applyStatus({ scanning: false });
+    }
+
+    async function loadData() {
+      const isLocalHost = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+      if (isLocalHost) {
+        try {
+          const res = await fetch('/api/data', { cache: 'no-store' });
+          if (res.ok) {
+            isStaticMode = false;
+            const json = await res.json();
+            payload = json.data;
+            if (json.schedule && json.schedule.length) {
+              const winDays = (payload && payload.win_lookback_days) || 1095;
+              const winLbl = winDays >= 1000 ? '近3年' : `近${winDays}天`;
+              document.getElementById('schedule-note').textContent = `胜率窗口: ${winLbl} · 自动刷新: 每日 ${json.schedule.join(' / ')}`;
+            }
+            renderMeta();
+            render();
+            applyStatus(json.status);
+            return;
+          }
+        } catch (e) {
+          // 回退静态 JSON 模式
+        }
+      }
+      try {
+        await loadStaticData();
+      } catch (e) {
+        document.getElementById('meta-time').textContent = '加载数据失败';
+      }
+    }
+
+    function startPolling() {
+      if (pollTimer) return;
+      pollTimer = setInterval(async () => {
+        try {
+          const res = await fetch('/api/status');
+          const st = await res.json();
+          applyStatus(st);
+          if (!st.scanning) {
+            clearInterval(pollTimer);
+            pollTimer = null;
+            await loadData();
+          }
+        } catch (e) {
+          clearInterval(pollTimer);
+          pollTimer = null;
+        }
+      }, 600);
+    }
+
+    async function triggerRefresh() {
+      if (isStaticMode) {
+        const cfg = getCloudConfig();
+        if (!cfg) {
+          openCloudModal();
+          return;
+        }
+        await runCloudRefresh(cfg);
+        return;
+      }
+      try {
+        const res = await fetch('/api/refresh', { method: 'POST' });
+        const json = await res.json();
+        applyStatus(json.status);
+        startPolling();
+      } catch (e) {
+        alert('触发刷新失败，请确认本地 server.py 正在运行。');
+      }
+    }
+
+    loadData();
+  </script>
 </body>
 </html>
