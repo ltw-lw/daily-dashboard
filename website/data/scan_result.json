@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-23 21:36:10",
+  "updated_at": "2026-12-23 21:39:19",
   "total_watchlist": 380,
   "success_count": 380,
   "error_count": 0,
@@ -1401,9 +1401,9 @@
       "chg_pct": 0.32,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 80.0,
-        "total": 25,
-        "wins": 20,
+        "win_pct": 79.2,
+        "total": 24,
+        "wins": 19,
         "early_stops": 5
       },
       "short_win": {
