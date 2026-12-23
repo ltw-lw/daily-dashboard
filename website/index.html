@@ -296,7 +296,7 @@
       font-size: 15px;
       font-weight: 700;
       color: var(--text);
-      margin-bottom: 4px;
+      margin-bottom: 14px;
     }
     .modal-desc {
       font-size: 12px;
@@ -327,6 +327,9 @@
     .modal-field input:focus {
       border-color: #6b7280;
       background: #ffffff;
+    }
+    .token-mask {
+      -webkit-text-security: disc;
     }
     .modal-err {
       font-size: 12px;
@@ -923,7 +926,7 @@
       </div>
 
       <div class="toolbar-right">
-        <input id="search-input" class="search-box" type="text" placeholder="搜索代码/行业..." oninput="onSearchInput()" />
+        <input id="search-input" class="search-box" type="search" name="ticker_filter_q" placeholder="搜索代码/行业..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" readonly onfocus="this.removeAttribute('readonly')" onblur="this.setAttribute('readonly','readonly')" oninput="onSearchInput()" />
         <span id="error-pill" class="error-pill" style="display:none" onclick="toggleErrors()"></span>
         <span id="meta-time" class="meta-time">加载中...</span>
         <button id="refresh-btn" class="refresh-btn" onclick="triggerRefresh()">
@@ -968,14 +971,13 @@
   <div id="cloud-modal" class="modal-mask" onclick="if(event.target===this) closeCloudModal()">
     <div class="modal-box">
       <div class="modal-title">云端扫描刷新配置</div>
-      <div class="modal-desc">仅保存在当前浏览器本地（localStorage），不写入网页源码。配置后点击「云端刷新」即可触发私有仓库 GitHub Actions 重扫。</div>
       <div class="modal-field">
         <label for="cfg-repo">私有策略仓库（owner/repo）</label>
-        <input id="cfg-repo" type="text" placeholder="例如 owner/repo" autocomplete="off" />
+        <input id="cfg-repo" type="text" name="gh_engine_repo_cfg" placeholder="例如 owner/repo" autocomplete="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" />
       </div>
       <div class="modal-field">
         <label for="cfg-token">GitHub Token（仅需 Actions 读写权限）</label>
-        <input id="cfg-token" type="password" placeholder="github_pat_..." autocomplete="off" />
+        <input id="cfg-token" class="token-mask" type="text" name="gh_engine_token_cfg" placeholder="github_pat_..." autocomplete="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" />
       </div>
       <div id="cfg-err" class="modal-err"></div>
       <div class="modal-actions">
