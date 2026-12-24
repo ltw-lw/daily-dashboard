@@ -1,51 +1,12 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-24 09:02:43",
+  "updated_at": "2026-12-24 16:33:09",
   "total_watchlist": 380,
   "success_count": 380,
   "error_count": 0,
   "errors": [],
   "items": [
-    {
-      "ticker": "TAIEX",
-      "name": "台湾加权指数",
-      "category": "index_etf",
-      "market": "TW",
-      "sector": "大盘指数",
-      "tv_symbol": "TWSE:TAIEX",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-22",
-      "last_close": 38667.4883,
-      "chg_pct": -2.16,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 66.7,
-        "total": 18,
-        "wins": 12,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 57.1,
-        "total": 28,
-        "wins": 16,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-22",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 38667.4883,
-        "stop_price": 39621.1992
-      }
-    },
     {
       "ticker": "IPO",
       "name": "复兴资本 IPO ETF",
@@ -74,7 +35,7 @@
       },
       "bars": 1000,
       "last_date": "2026-12-23",
-      "last_close": 48.747,
+      "last_close": 48.75,
       "chg_pct": 2.24,
       "bull_stack": false,
       "long_win": {
@@ -98,7 +59,7 @@
           "breakout"
         ],
         "count": 2,
-        "signal_close": 48.747,
+        "signal_close": 48.75,
         "stop_price": 47.16
       },
       "short_recent": null
@@ -124,9 +85,9 @@
         "early_stops": 3
       },
       "short_win": {
-        "win_pct": 61.5,
-        "total": 39,
-        "wins": 24,
+        "win_pct": 62.5,
+        "total": 40,
+        "wins": 25,
         "early_stops": 15
       },
       "long_recent": {
@@ -163,9 +124,9 @@
         "early_stops": 4
       },
       "short_win": {
-        "win_pct": 58.3,
-        "total": 36,
-        "wins": 21,
+        "win_pct": 57.1,
+        "total": 35,
+        "wins": 20,
         "early_stops": 15
       },
       "long_recent": null,
@@ -202,8 +163,8 @@
             "breakout"
           ],
           "count": 3,
-          "win_pct": 89.5,
-          "win_total": 19,
+          "win_pct": 85.0,
+          "win_total": 20,
           "win_wins": 17
         },
         "short": null
@@ -290,46 +251,6 @@
         "count": 1,
         "signal_close": 166.81,
         "stop_price": 163.16
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "512800.SS",
-      "name": "银行ETF",
-      "category": "index_etf",
-      "market": "CN",
-      "sector": "金融",
-      "tv_symbol": "SSE:512800",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-23",
-      "last_close": 0.911,
-      "chg_pct": 1.33,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 80.6,
-        "total": 31,
-        "wins": 25,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 69.7,
-        "total": 33,
-        "wins": 23,
-        "early_stops": 10
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-23",
-        "tags": [
-          "support",
-          "breakout"
-        ],
-        "count": 2,
-        "signal_close": 0.911,
-        "stop_price": 0.883
       },
       "short_recent": null
     },
@@ -688,7 +609,7 @@
         ],
         "count": 1,
         "signal_close": 261.73,
-        "stop_price": 239.4501
+        "stop_price": 239.45
       },
       "short_recent": null
     },
@@ -754,7 +675,7 @@
         ],
         "count": 1,
         "signal_close": 96.99,
-        "stop_price": 90.9036
+        "stop_price": 90.904
       },
       "short_recent": null
     },
@@ -904,6 +825,72 @@
         "count": 1,
         "signal_close": 62.04,
         "stop_price": 60.6
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "JPM",
+      "name": "摩根大通",
+      "category": "stock",
+      "market": "US",
+      "sector": "金融",
+      "tv_symbol": "NYSE:JPM",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 27,
+        "rating_breakdown": {
+          "strong_buy": 5,
+          "buy": 11,
+          "hold": 11,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 27
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 9,
+          "total": 9
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-01-14",
+        "days_to_earnings": 21,
+        "earnings_is_estimate": false,
+        "target_mean": 369.9583,
+        "target_high": 425.0,
+        "target_low": 312.0,
+        "upside_pct": 19.7
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-23",
+      "last_close": 308.99,
+      "chg_pct": 0.48,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 81.2,
+        "total": 16,
+        "wins": 13,
+        "early_stops": 3
+      },
+      "short_win": {
+        "win_pct": 65.8,
+        "total": 38,
+        "wins": 25,
+        "early_stops": 13
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-23",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 308.99,
+        "stop_price": 303.54
       },
       "short_recent": null
     },
