@@ -1,51 +1,12 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-25 09:02:58",
-  "total_watchlist": 394,
-  "success_count": 394,
+  "updated_at": "2026-12-25 16:32:45",
+  "total_watchlist": 395,
+  "success_count": 395,
   "error_count": 0,
   "errors": [],
   "items": [
-    {
-      "ticker": "BTCUSD",
-      "name": "比特币",
-      "category": "index_etf",
-      "market": "CRYPTO",
-      "sector": "加密",
-      "tv_symbol": "BINANCE:BTCUSDT",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-25",
-      "last_close": 49358.5,
-      "chg_pct": 5.02,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 82.2,
-        "total": 45,
-        "wins": 37,
-        "early_stops": 8
-      },
-      "short_win": {
-        "win_pct": 66.7,
-        "total": 42,
-        "wins": 28,
-        "early_stops": 14
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-25",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 49358.5,
-        "stop_price": 44620.375
-      },
-      "short_recent": null
-    },
     {
       "ticker": "USO",
       "name": "美国原油基金",
@@ -162,6 +123,46 @@
         "stop_price": 178.33
       },
       "short_recent": null
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "上证指数",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "大盘指数",
+      "tv_symbol": "SSE:000001",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-25",
+      "last_close": 3557.74,
+      "chg_pct": -0.72,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 71.4,
+        "total": 28,
+        "wins": 20,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 80.0,
+        "total": 20,
+        "wins": 16,
+        "early_stops": 4
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-25",
+        "tags": [
+          "support",
+          "pullback"
+        ],
+        "count": 2,
+        "signal_close": 3557.74,
+        "stop_price": 3606.91
+      }
     },
     {
       "ticker": "ALAB",
@@ -435,15 +436,15 @@
       "chg_pct": 0.51,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 84.6,
-        "total": 26,
-        "wins": 22,
+        "win_pct": 85.2,
+        "total": 27,
+        "wins": 23,
         "early_stops": 4
       },
       "short_win": {
-        "win_pct": 75.7,
-        "total": 37,
-        "wins": 28,
+        "win_pct": 76.3,
+        "total": 38,
+        "wins": 29,
         "early_stops": 9
       },
       "long_recent": {
@@ -497,7 +498,7 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-24",
-      "last_close": 1349.81,
+      "last_close": 1349.8101,
       "chg_pct": 1.55,
       "bull_stack": false,
       "long_win": {
@@ -520,7 +521,7 @@
           "trend"
         ],
         "count": 1,
-        "signal_close": 1349.81,
+        "signal_close": 1349.8101,
         "stop_price": 1312.35
       },
       "short_recent": null
@@ -596,15 +597,15 @@
       "chg_pct": -2.41,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 70.0,
-        "total": 20,
-        "wins": 14,
+        "win_pct": 71.4,
+        "total": 21,
+        "wins": 15,
         "early_stops": 6
       },
       "short_win": {
-        "win_pct": 71.1,
-        "total": 38,
-        "wins": 27,
+        "win_pct": 70.3,
+        "total": 37,
+        "wins": 26,
         "early_stops": 11
       },
       "long_recent": null,
@@ -756,7 +757,7 @@
         ],
         "count": 1,
         "signal_close": 365.52,
-        "stop_price": 374.9344
+        "stop_price": 374.95
       }
     }
   ]
