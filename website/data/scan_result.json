@@ -1,12 +1,52 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-26 09:02:46",
+  "updated_at": "2026-12-28 16:32:37",
   "total_watchlist": 395,
   "success_count": 395,
   "error_count": 0,
   "errors": [],
   "items": [
+    {
+      "ticker": "HSI",
+      "name": "恒生指数",
+      "category": "index_etf",
+      "market": "HK",
+      "sector": "大盘指数",
+      "tv_symbol": "HSI:HSI",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-28",
+      "last_close": 22383.5508,
+      "chg_pct": -1.38,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 66.7,
+        "total": 21,
+        "wins": 14,
+        "early_stops": 7
+      },
+      "short_win": {
+        "win_pct": 72.4,
+        "total": 29,
+        "wins": 21,
+        "early_stops": 8
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-28",
+        "tags": [
+          "breakout",
+          "pullback"
+        ],
+        "count": 2,
+        "signal_close": 22383.5508,
+        "stop_price": 22858.2109
+      }
+    },
     {
       "ticker": "USO",
       "name": "美国原油基金",
@@ -125,43 +165,43 @@
       "short_recent": null
     },
     {
-      "ticker": "000001.SS",
-      "name": "上证指数",
+      "ticker": "3069.HK",
+      "name": "华夏恒生生科",
       "category": "index_etf",
-      "market": "CN",
-      "sector": "大盘指数",
-      "tv_symbol": "SSE:000001",
+      "market": "HK",
+      "sector": "医疗",
+      "tv_symbol": "HKEX:3069",
       "analyst": null,
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-25",
-      "last_close": 3557.74,
-      "chg_pct": -0.72,
-      "bull_stack": false,
+      "last_date": "2026-12-28",
+      "last_close": 14.66,
+      "chg_pct": -3.43,
+      "bull_stack": true,
       "long_win": {
-        "win_pct": 71.4,
-        "total": 28,
-        "wins": 20,
-        "early_stops": 8
+        "win_pct": 60.9,
+        "total": 23,
+        "wins": 14,
+        "early_stops": 9
       },
       "short_win": {
-        "win_pct": 80.0,
-        "total": 20,
-        "wins": 16,
-        "early_stops": 4
+        "win_pct": 58.5,
+        "total": 41,
+        "wins": 24,
+        "early_stops": 17
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-25",
+        "date": "2026-12-28",
         "tags": [
           "support",
-          "pullback"
+          "breakout"
         ],
         "count": 2,
-        "signal_close": 3557.74,
-        "stop_price": 3606.91
+        "signal_close": 14.66,
+        "stop_price": 15.29
       }
     },
     {
@@ -192,30 +232,14 @@
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 45,
+        "days_to_earnings": 43,
         "earnings_is_estimate": true,
         "target_mean": 326.3011,
         "target_high": 465.0,
         "target_low": 200.0,
         "upside_pct": 57.6
       },
-      "weekly": {
-        "long": {
-          "offset": 1,
-          "week_date": "2026-12-14",
-          "last_date": "2026-12-18",
-          "is_live": false,
-          "label": "上周",
-          "tags": [
-            "support"
-          ],
-          "count": 1,
-          "win_pct": 66.7,
-          "win_total": 3,
-          "win_wins": 2
-        },
-        "short": null
-      },
+      "weekly": null,
       "bars": 695,
       "last_date": "2026-12-24",
       "last_close": 207.05,
@@ -274,7 +298,7 @@
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-03-03",
-        "days_to_earnings": 67,
+        "days_to_earnings": 65,
         "earnings_is_estimate": true,
         "target_mean": 19.2,
         "target_high": 25.0,
@@ -288,7 +312,7 @@
           "week_date": "2026-12-21",
           "last_date": "2026-12-24",
           "is_live": false,
-          "label": "本周",
+          "label": "上周",
           "tags": [
             "support"
           ],
@@ -351,12 +375,12 @@
         "actions_90d": {
           "up": 1,
           "down": 0,
-          "other": 7,
-          "total": 8
+          "other": 10,
+          "total": 11
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 40,
+        "days_to_earnings": 38,
         "earnings_is_estimate": true,
         "target_mean": 48.1457,
         "target_high": 80.0,
@@ -417,12 +441,12 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 14,
-          "total": 14
+          "other": 16,
+          "total": 16
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 45,
+        "days_to_earnings": 43,
         "earnings_is_estimate": true,
         "target_mean": 101.04,
         "target_high": 112.0,
@@ -483,12 +507,12 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 16,
-          "total": 16
+          "other": 22,
+          "total": 22
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 39,
+        "days_to_earnings": 37,
         "earnings_is_estimate": true,
         "target_mean": 1531.4257,
         "target_high": 1795.0,
@@ -545,12 +569,12 @@
           "strong_sell": 0,
           "total": 42
         },
-        "downgrade_90d_pct": 8.0,
+        "downgrade_90d_pct": 4.5,
         "actions_90d": {
           "up": 1,
           "down": 2,
-          "other": 22,
-          "total": 25
+          "other": 41,
+          "total": 44
         },
         "recent_downgrades": [
           {
@@ -567,30 +591,14 @@
           }
         ],
         "next_earnings_date": "2027-03-04",
-        "days_to_earnings": 68,
+        "days_to_earnings": 66,
         "earnings_is_estimate": true,
         "target_mean": 254.8569,
         "target_high": 370.0,
         "target_low": 145.0,
         "upside_pct": 58.7
       },
-      "weekly": {
-        "long": {
-          "offset": 1,
-          "week_date": "2026-12-14",
-          "last_date": "2026-12-18",
-          "is_live": false,
-          "label": "上周",
-          "tags": [
-            "support"
-          ],
-          "count": 1,
-          "win_pct": 66.7,
-          "win_total": 18,
-          "win_wins": 12
-        },
-        "short": null
-      },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-24",
       "last_close": 160.61,
@@ -644,12 +652,12 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 5,
-          "total": 5
+          "other": 10,
+          "total": 10
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 60,
+        "days_to_earnings": 58,
         "earnings_is_estimate": true,
         "target_mean": 595.0676,
         "target_high": 700.0,
@@ -706,12 +714,12 @@
           "strong_sell": 1,
           "total": 22
         },
-        "downgrade_90d_pct": 7.7,
+        "downgrade_90d_pct": 6.7,
         "actions_90d": {
           "up": 0,
           "down": 1,
-          "other": 12,
-          "total": 13
+          "other": 14,
+          "total": 15
         },
         "recent_downgrades": [
           {
@@ -722,7 +730,7 @@
           }
         ],
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 33,
+        "days_to_earnings": 31,
         "earnings_is_estimate": false,
         "target_mean": 396.9912,
         "target_high": 530.0,
