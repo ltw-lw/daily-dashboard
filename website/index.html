@@ -3,213 +3,154 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>每日看板</title>
+  <title>每日信号看板</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f5f6f8;
+      --bg: #f6f7f9;
       --surface: #ffffff;
-      --border: #e5e7eb;
-      --border-soft: #f0f1f4;
-      --text: #111827;
-      --text-muted: #6b7280;
-      --text-faint: #9ca3af;
-      --accent: #111827;
-      --accent-hover: #1f2937;
-      --long-active: #047857;
+      --surface-subtle: #f8fafc;
+      --surface-hover: #f8fafc;
+      --ring: rgba(15, 23, 42, 0.08);
+      --ring-strong: rgba(15, 23, 42, 0.14);
+      --divider: #f1f5f9;
+      --border: #e2e8f0;
+
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #64748b;
+      --ink-faint: #94a3b8;
+
+      --accent: #0f172a;
+      --accent-hover: #1e293b;
+      --link-hover: #2563eb;
+
+      --long: #059669;
+      --long-strong: #047857;
       --long-bg: #ecfdf5;
-      --short-active: #b91c1c;
-      --short-bg: #fef2f2;
-      --up: #059669;
-      --down: #dc2626;
-      --pill-bg: #f3f4f6;
-      --radius: 10px;
+      --long-ring: rgba(5, 150, 105, 0.22);
+
+      --short: #e11d48;
+      --short-strong: #be123c;
+      --short-bg: #fff1f2;
+      --short-ring: rgba(225, 29, 72, 0.20);
+
+      --warn: #b45309;
+      --warn-bg: #fffbeb;
+      --warn-ring: rgba(217, 119, 6, 0.26);
+
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      --radius-card: 14px;
+      --radius-md: 9px;
+      --radius-sm: 6px;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+
+      --shadow-card: 0 0 0 1px var(--ring), 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -16px rgba(15, 23, 42, 0.08);
+      --shadow-thumb: 0 1px 3px rgba(15, 23, 42, 0.09), 0 0 0 1px rgba(15, 23, 42, 0.04);
+      --shadow-popover: 0 0 0 1px rgba(15, 23, 42, 0.08), 0 16px 36px -8px rgba(15, 23, 42, 0.16), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      background-image: radial-gradient(1200px 420px at 50% -120px, rgba(255, 255, 255, 0.95), transparent);
+      background-repeat: no-repeat;
+      color: var(--ink);
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    button, input, select {
+      font-family: inherit;
     }
 
     .container {
       max-width: 1280px;
-      margin: 22px auto 36px;
-      padding: 0 18px;
+      margin: 26px auto 44px;
+      padding: 0 22px;
     }
 
-    .toolbar {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 10px 14px;
+    /* === Top Slim Utility Header === */
+    .page-header {
       display: flex;
-      flex-wrap: nowrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 16px;
       margin-bottom: 14px;
+      padding: 0 2px;
     }
 
-    .toolbar-left, .toolbar-mid, .toolbar-right {
+    .brand-block {
       display: flex;
       align-items: center;
-      gap: 7px;
-      flex-wrap: nowrap;
+      gap: 12px;
       min-width: 0;
     }
 
-    @media (max-width: 1080px) {
-      .toolbar, .toolbar-left, .toolbar-right {
-        flex-wrap: wrap;
-      }
+    .brand-title {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      white-space: nowrap;
     }
 
-    .tabs {
-      display: inline-flex;
-      background: var(--pill-bg);
-      padding: 3px;
-      border-radius: 8px;
-      gap: 2px;
-    }
-
-    .tab-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 13.5px;
-      font-weight: 600;
-      padding: 6px 14px;
-      border-radius: 6px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease;
-    }
-
-    .tab-btn .badge {
-      font-size: 11.5px;
-      font-weight: 600;
-      padding: 1px 6px;
-      border-radius: 99px;
-      background: rgba(0, 0, 0, 0.06);
-      color: var(--text-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .tab-btn.active-long {
-      background: var(--surface);
-      color: var(--long-active);
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
-    }
-    .tab-btn.active-long .badge {
-      background: var(--long-bg);
-      color: var(--long-active);
-    }
-
-    .tab-btn.active-short {
-      background: var(--surface);
-      color: var(--short-active);
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
-    }
-    .tab-btn.active-short .badge {
-      background: var(--short-bg);
-      color: var(--short-active);
-    }
-
-    .divider {
+    .header-sep {
       width: 1px;
-      height: 20px;
-      background: var(--border);
-      margin: 0 2px;
+      height: 14px;
+      background: rgba(15, 23, 42, 0.14);
+      flex-shrink: 0;
     }
 
-    .pills {
-      display: inline-flex;
-      gap: 4px;
-    }
-
-    .pill-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-muted);
-      font-size: 12.5px;
-      font-weight: 500;
-      padding: 4px 10px;
-      border-radius: 99px;
-      cursor: pointer;
+    .meta-status {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-      transition: all 0.15s ease;
-    }
-
-    .pill-btn:hover {
-      border-color: #cbd5e1;
-      color: var(--text);
-    }
-
-    .pill-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
-    .pill-btn .cnt {
-      font-size: 11px;
-      opacity: 0.78;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .search-box {
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      padding: 5px 9px;
+      gap: 7px;
       font-size: 12.5px;
-      width: 118px;
-      color: var(--text);
-      outline: none;
-      transition: border-color 0.15s;
-    }
-    .search-box:focus {
-      border-color: #6b7280;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
-    .scope-toggle {
-      display: inline-flex;
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--long);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.14);
+      flex-shrink: 0;
+    }
+
+    .header-actions {
+      display: flex;
       align-items: center;
-      gap: 5px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-      cursor: pointer;
-      user-select: none;
-      padding: 4px 6px;
-    }
-    .scope-toggle input {
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-
-    .meta-time {
-      font-size: 12px;
-      color: var(--text-muted);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
+      gap: 8px;
+      flex-shrink: 0;
     }
 
     .error-pill {
       font-size: 11.5px;
-      color: #b45309;
-      background: #fef3c7;
-      border: 1px solid #fde68a;
+      font-weight: 600;
+      color: var(--warn);
+      background: var(--warn-bg);
+      box-shadow: inset 0 0 0 1px var(--warn-ring);
       border-radius: 99px;
-      padding: 3px 9px;
+      padding: 4px 10px;
       cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.12s ease;
+    }
+    .error-pill:hover {
+      background: #fef3c7;
     }
 
     .refresh-btn {
@@ -218,205 +159,314 @@
       color: #ffffff;
       font-size: 12.5px;
       font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 7px;
+      height: 34px;
+      padding: 0 13px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 1px 2px rgba(15, 23, 42, 0.16);
+      transition: background 0.14s var(--ease-out), transform 0.1s var(--ease-out), opacity 0.14s ease;
+    }
+    .refresh-btn:hover:not(:disabled) {
+      background: var(--accent-hover);
+    }
+    .refresh-btn:active:not(:disabled) {
+      transform: scale(0.975);
+    }
+    .refresh-btn:disabled {
+      opacity: 0.72;
+      cursor: wait;
+    }
+
+    .refresh-icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      transition: transform 0.2s var(--ease-out);
+    }
+    .refresh-btn.loading .refresh-icon {
+      animation: spin 0.85s linear infinite;
+    }
+
+    .icon-btn {
+      border: none;
+      background: var(--surface);
+      color: var(--ink-muted);
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-md);
+      box-shadow: 0 0 0 1px var(--ring), 0 1px 2px rgba(15, 23, 42, 0.04);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.14s ease, background 0.14s ease, box-shadow 0.14s ease, transform 0.1s var(--ease-out);
+    }
+    .icon-btn:hover {
+      color: var(--ink);
+      background: var(--surface-subtle);
+      box-shadow: 0 0 0 1px var(--ring-strong), 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+    .icon-btn:active {
+      transform: scale(0.96);
+    }
+    .icon-btn svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    /* === Unified Main Card === */
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    /* === Card Control Rail === */
+    .control-rail {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--divider);
+      background: var(--surface);
+    }
+
+    .control-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: #f1f5f9;
+      padding: 3px;
+      border-radius: 10px;
+      gap: 2px;
+      box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.05);
+      flex-shrink: 0;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 7.5px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
       white-space: nowrap;
-      flex-shrink: 0;
-      font-variant-numeric: tabular-nums;
-      transition: background 0.15s;
+      transition: color 0.14s ease, background 0.14s ease, box-shadow 0.14s ease;
     }
-    .refresh-btn:hover:not(:disabled) {
-      background: var(--accent-hover);
-    }
-    .refresh-btn:disabled {
-      opacity: 0.65;
-      cursor: wait;
+    .tab-btn:hover:not(.active-long):not(.active-short) {
+      color: var(--ink-secondary);
     }
 
-    .spinner {
-      width: 13px;
-      height: 13px;
-      border: 2px solid rgba(255, 255, 255, 0.35);
-      border-top-color: #ffffff;
+    .tab-dot {
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
-      animation: spin 0.75s linear infinite;
-      display: none;
+      opacity: 0.45;
+      transition: opacity 0.14s ease;
     }
-    .refresh-btn.loading .spinner {
-      display: inline-block;
-    }
+    .tab-dot-long { background: var(--long); }
+    .tab-dot-short { background: var(--short); }
 
-    .icon-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-muted);
-      width: 31px;
-      height: 31px;
-      border-radius: 7px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      transition: all 0.15s;
-    }
-    .icon-btn:hover {
-      color: var(--text);
-      border-color: #cbd5e1;
-      background: #f3f4f6;
-    }
-
-    .modal-mask {
-      position: fixed;
-      inset: 0;
-      z-index: 10000;
-      background: rgba(15, 23, 42, 0.45);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-    .modal-mask.open {
-      display: flex;
-    }
-    .modal-box {
-      width: 100%;
-      max-width: 400px;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: 0 20px 44px rgba(15, 23, 42, 0.22);
-      padding: 18px 20px;
-    }
-    .modal-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 14px;
-    }
-    .modal-desc {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-bottom: 14px;
-      line-height: 1.5;
-    }
-    .modal-field {
-      margin-bottom: 11px;
-    }
-    .modal-field label {
-      display: block;
-      font-size: 12px;
+    .tab-btn .badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
       font-weight: 600;
-      color: var(--text);
-      margin-bottom: 4px;
+      padding: 1px 6px;
+      border-radius: 99px;
+      background: rgba(15, 23, 42, 0.06);
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      transition: background 0.14s ease, color 0.14s ease;
     }
-    .modal-field input {
-      width: 100%;
-      padding: 7px 10px;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      font-size: 13px;
-      outline: none;
-      background: #fafafa;
-      color: var(--text);
+
+    .tab-btn.active-long {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-thumb);
     }
-    .modal-field input:focus {
-      border-color: #6b7280;
-      background: #ffffff;
+    .tab-btn.active-long .tab-dot { opacity: 1; }
+    .tab-btn.active-long .badge {
+      background: var(--long-bg);
+      color: var(--long-strong);
     }
-    .token-mask {
-      -webkit-text-security: disc;
+
+    .tab-btn.active-short {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-thumb);
     }
-    .modal-err {
-      font-size: 12px;
-      color: #b91c1c;
-      margin-bottom: 10px;
-      display: none;
+    .tab-btn.active-short .tab-dot { opacity: 1; }
+    .tab-btn.active-short .badge {
+      background: var(--short-bg);
+      color: var(--short-strong);
     }
-    .modal-actions {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-top: 14px;
+
+    .rail-divider {
+      width: 1px;
+      height: 18px;
+      background: var(--border);
+      flex-shrink: 0;
     }
-    .modal-actions-right {
+
+    .region-tabs {
       display: inline-flex;
-      gap: 8px;
+      align-items: center;
+      gap: 3px;
+      flex-wrap: wrap;
     }
-    .btn-ghost {
-      border: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--text-muted);
-      font-size: 12.5px;
-      font-weight: 500;
-      padding: 6px 12px;
-      border-radius: 7px;
-      cursor: pointer;
-    }
-    .btn-ghost:hover {
-      color: var(--text);
-      background: #f3f4f6;
-    }
-    .btn-link {
+
+    .pill-btn {
       border: none;
       background: transparent;
-      color: var(--text-muted);
-      font-size: 12px;
-      cursor: pointer;
-      padding: 4px 2px;
-      text-decoration: underline;
-    }
-    .btn-link:hover {
-      color: var(--text);
-    }
-
-    .toast {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 10001;
-      background: #111827;
-      color: #ffffff;
+      color: var(--ink-muted);
       font-size: 12.5px;
-      padding: 9px 14px;
-      border-radius: 8px;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
-      opacity: 0;
-      transform: translateY(8px);
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 7.5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: background 0.12s ease, color 0.12s ease, box-shadow 0.12s ease;
+    }
+    .pill-btn:hover:not(.active) {
+      background: #f8fafc;
+      color: var(--ink);
+    }
+    .pill-btn.active {
+      background: #eff2f6;
+      color: var(--ink);
+      font-weight: 600;
+      box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.08);
+    }
+    .pill-btn .cnt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-faint);
+      font-variant-numeric: tabular-nums;
+    }
+    .pill-btn.active .cnt {
+      color: var(--ink-secondary);
+    }
+
+    /* === Refined Search Field === */
+    .search-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      width: 14px;
+      height: 14px;
+      color: var(--ink-faint);
       pointer-events: none;
-      transition: opacity 0.18s, transform 0.18s;
-    }
-    .toast.show {
-      opacity: 1;
-      transform: translateY(0);
+      transition: color 0.14s ease;
     }
 
-    @keyframes spin {
-      to { transform: rotate(360deg); }
+    .search-box {
+      border: none;
+      background: var(--surface-subtle);
+      box-shadow: inset 0 0 0 1px var(--ring);
+      border-radius: var(--radius-md);
+      height: 34px;
+      padding: 0 30px 0 31px;
+      font-size: 12.5px;
+      width: 196px;
+      color: var(--ink);
+      outline: none;
+      transition: background 0.14s ease, box-shadow 0.14s ease, width 0.18s var(--ease-out);
     }
-
-    .card {
+    .search-box::placeholder {
+      color: var(--ink-faint);
+    }
+    .search-box:hover:not(:focus) {
+      box-shadow: inset 0 0 0 1px var(--ring-strong);
+    }
+    .search-box:focus {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
+      box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.36), 0 0 0 3px rgba(15, 23, 42, 0.07);
+    }
+    .search-box:focus + .search-kbd {
+      opacity: 0;
+    }
+    .search-wrap:focus-within .search-icon {
+      color: var(--ink-secondary);
+    }
+    .search-box::-webkit-search-cancel-button {
+      -webkit-appearance: none;
     }
 
+    .search-kbd {
+      position: absolute;
+      right: 8px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--ink-faint);
+      background: var(--surface);
+      box-shadow: inset 0 0 0 1px var(--ring);
+      border-radius: 4px;
+      padding: 0 5px;
+      line-height: 18px;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    .search-wrap.has-value .search-kbd {
+      opacity: 0;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 6px;
+      width: 20px;
+      height: 20px;
+      border: none;
+      background: transparent;
+      color: var(--ink-faint);
+      border-radius: 5px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      transition: color 0.12s ease, background 0.12s ease;
+    }
+    .search-clear:hover {
+      color: var(--ink);
+      background: rgba(15, 23, 42, 0.06);
+    }
+    .search-wrap.has-value .search-clear {
+      display: inline-flex;
+    }
+
+    /* === Data Table === */
     .table-wrap {
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
-    }
-
-    @media (max-width: 640px) {
-      .container { margin: 10px auto 24px; padding: 0 10px; }
-      .toolbar { padding: 10px 12px; gap: 8px; }
-      tbody td, thead th { padding: 9px 10px; }
-      .search-box { width: 115px; }
     }
 
     table {
@@ -426,50 +476,82 @@
     }
 
     thead th {
+      position: sticky;
+      top: 0;
+      z-index: 4;
       text-align: left;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
-      color: var(--text-muted);
-      background: #fafafa;
+      letter-spacing: 0.025em;
+      color: var(--ink-muted);
+      background: rgba(248, 250, 252, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      padding: 11px 14px;
+      padding: 10px 16px;
       white-space: nowrap;
       cursor: pointer;
       user-select: none;
-      transition: color 0.12s, background 0.12s;
+      transition: color 0.12s ease, background 0.12s ease;
     }
 
+    thead th:first-child { padding-left: 20px; }
+    thead th:last-child { padding-right: 20px; }
+
     thead th:hover {
-      color: var(--text);
-      background: #f3f4f6;
+      color: var(--ink);
+      background: rgba(241, 245, 249, 0.96);
     }
 
     thead th.num { text-align: right; }
     thead th.center { text-align: center; }
 
+    .th-inner {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    thead th.num .th-inner {
+      justify-content: flex-end;
+    }
+    thead th.center .th-inner {
+      justify-content: center;
+    }
+
     .sort-arrow {
-      display: inline-block;
-      margin-left: 4px;
-      font-size: 10px;
-      color: var(--text-faint);
-      width: 10px;
+      display: inline-flex;
+      align-items: center;
+      width: 11px;
+      height: 11px;
+      color: var(--ink-faint);
+      opacity: 0.35;
+      transition: opacity 0.12s ease, color 0.12s ease;
+    }
+    thead th:hover .sort-arrow {
+      opacity: 0.7;
+    }
+    thead th.sorted {
+      color: var(--ink);
     }
     thead th.sorted .sort-arrow {
-      color: var(--text);
+      opacity: 1;
+      color: var(--ink);
     }
 
     tbody tr {
-      border-bottom: 1px solid var(--border-soft);
-      transition: background 0.1s;
+      border-bottom: 1px solid var(--divider);
+      transition: background 0.1s ease;
     }
     tbody tr:last-child { border-bottom: none; }
-    tbody tr:hover { background: #f9fafb; }
+    tbody tr:hover { background: var(--surface-hover); }
 
     tbody td {
-      padding: 11px 14px;
+      padding: 11px 16px;
       vertical-align: middle;
       white-space: nowrap;
     }
+    tbody td:first-child { padding-left: 20px; }
+    tbody td:last-child { padding-right: 20px; }
 
     td.num {
       text-align: right;
@@ -477,51 +559,85 @@
     }
     td.center { text-align: center; }
 
-    .ticker-cell {
+    /* === Column 1: Ticker === */
+    .ticker-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .ticker-top {
       display: inline-flex;
       align-items: center;
       gap: 7px;
     }
 
     .ticker-link {
-      color: var(--text);
+      color: var(--ink);
       text-decoration: none;
       font-weight: 700;
-      font-size: 14px;
-      letter-spacing: 0.01em;
+      font-size: 13.5px;
+      letter-spacing: -0.01em;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      transition: color 0.12s ease;
     }
     .ticker-link:hover {
-      color: #2563eb;
-      text-decoration: underline;
+      color: var(--link-hover);
+    }
+    .ext-arrow {
+      width: 11px;
+      height: 11px;
+      opacity: 0;
+      transform: translate(-2px, 1px);
+      transition: opacity 0.14s var(--ease-out), transform 0.14s var(--ease-out);
+    }
+    .ticker-link:hover .ext-arrow {
+      opacity: 0.75;
+      transform: translate(0, 0);
     }
 
     .mkt-tag {
-      font-size: 10px;
+      font-family: var(--font-mono);
+      font-size: 9.5px;
       font-weight: 600;
+      letter-spacing: 0.03em;
       padding: 1px 5px;
       border-radius: 4px;
-      background: #f3f4f6;
-      color: #6b7280;
+      line-height: 1.45;
+      background: #f1f5f9;
+      color: #475569;
+      box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.06);
     }
+    .mkt-HK { background: #eef2ff; color: #4338ca; box-shadow: inset 0 0 0 1px rgba(67, 56, 202, 0.12); }
+    .mkt-CN { background: #fef3c7; color: #92400e; box-shadow: inset 0 0 0 1px rgba(146, 64, 14, 0.12); }
+    .mkt-CRYPTO { background: #f3e8ff; color: #6b21a8; box-shadow: inset 0 0 0 1px rgba(107, 33, 168, 0.12); }
+    .mkt-APAC { background: #f0fdfa; color: #0f766e; box-shadow: inset 0 0 0 1px rgba(15, 118, 110, 0.12); }
 
     .sub-name {
       font-size: 11.5px;
-      color: var(--text-faint);
-      max-width: 110px;
+      color: var(--ink-muted);
+      max-width: 168px;
       overflow: hidden;
       text-overflow: ellipsis;
+      line-height: 1.3;
     }
 
+    /* === Column 2: Sector === */
     .sector-tag {
       display: inline-block;
       font-size: 11.5px;
       font-weight: 500;
       padding: 2px 8px;
-      border-radius: 5px;
-      background: #f3f4f6;
-      color: #4b5563;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      color: var(--ink-secondary);
+      box-shadow: inset 0 0 0 1px var(--ring);
     }
 
+    /* === Column 3: Signal Triangles === */
     .sig-group {
       display: inline-flex;
       align-items: center;
@@ -530,60 +646,55 @@
     }
 
     .sig-tri {
-      width: 15px;
-      height: 15px;
+      width: 14px;
+      height: 14px;
       display: inline-block;
       cursor: help;
+      flex-shrink: 0;
     }
 
     .sig-none {
-      color: var(--text-faint);
+      color: var(--ink-faint);
       font-size: 12.5px;
     }
 
-    .fresh-pill {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 5px;
-      margin-right: 6px;
-      font-variant-numeric: tabular-nums;
-    }
-    .fresh-t0-long { background: #dcfce7; color: #166534; }
-    .fresh-t0-short { background: #fee2e2; color: #991b1b; }
-    .fresh-t1 { background: #f3f4f6; color: #374151; }
-    .fresh-t2 { background: #f9fafb; color: #6b7280; border: 1px solid #e5e7eb; }
-
-    .sig-date {
-      font-size: 12px;
-      color: var(--text-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
+    /* === Column 4: Win Rate === */
     .win-val {
-      font-weight: 700;
+      font-size: 13.5px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
       cursor: help;
     }
-    .win-high { color: #047857; }
-    .win-mid { color: #374151; }
-    .win-low { color: #b91c1c; }
-    .win-na { color: var(--text-faint); font-weight: 400; }
+    .win-high { color: var(--long-strong); }
+    .win-mid { color: var(--ink-secondary); }
+    .win-low { color: var(--short-strong); }
+    .win-na { color: var(--ink-faint); font-weight: 400; }
 
+    /* === Column 5: Bull Stack === */
     .bull-yes {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       font-size: 11.5px;
       font-weight: 600;
       padding: 2px 9px;
       border-radius: 99px;
-      background: #e5e7eb;
-      color: #1f2937;
+      background: var(--long-bg);
+      color: var(--long-strong);
+      box-shadow: inset 0 0 0 1px var(--long-ring);
+    }
+    .bull-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--long);
     }
     .bull-no {
-      color: var(--text-faint);
-      font-size: 12px;
+      color: var(--ink-faint);
+      font-size: 12.5px;
     }
 
+    /* === Column 6: Weekly === */
     .wk-cell {
       display: inline-flex;
       align-items: center;
@@ -591,52 +702,91 @@
       cursor: help;
     }
     .wk-pill {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
       font-size: 10.5px;
       font-weight: 600;
-      padding: 1px 6px;
-      border-radius: 4px;
+      padding: 1.5px 6.5px;
+      border-radius: 5px;
       line-height: 1.4;
     }
     .wk-live {
-      background: #fffbeb;
-      color: #b45309;
-      border: 1px dashed #f59e0b;
+      background: var(--warn-bg);
+      color: var(--warn);
+      box-shadow: inset 0 0 0 1px var(--warn-ring);
+    }
+    .wk-live-dot {
+      width: 4.5px;
+      height: 4.5px;
+      border-radius: 50%;
+      background: #d97706;
     }
     .wk-closed-long {
-      background: #ecfdf5;
-      color: #047857;
-      border: 1px solid #a7f3d0;
+      background: var(--long-bg);
+      color: var(--long-strong);
+      box-shadow: inset 0 0 0 1px var(--long-ring);
     }
     .wk-closed-short {
-      background: #fef2f2;
-      color: #b91c1c;
-      border: 1px solid #fecaca;
+      background: var(--short-bg);
+      color: var(--short-strong);
+      box-shadow: inset 0 0 0 1px var(--short-ring);
     }
 
-    .price-main {
-      font-weight: 600;
-      color: var(--text);
+    /* === Column 7: Price & Stop === */
+    .price-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
     }
-    .chg-up { color: var(--up); font-size: 12px; margin-left: 5px; }
-    .chg-down { color: var(--down); font-size: 12px; margin-left: 5px; }
+    .price-row {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .price-main {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .chg-up {
+      color: var(--long);
+      font-size: 12px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
+    .chg-down {
+      color: var(--short);
+      font-size: 12px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
     .stop-sub {
-      display: block;
       font-size: 11.5px;
-      color: var(--text-muted);
-      margin-top: 2px;
+      color: var(--ink-muted);
       cursor: help;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.3;
     }
     .stop-broken {
-      color: #b91c1c;
+      display: inline-block;
+      background: var(--short-bg);
+      color: var(--short-strong);
+      box-shadow: inset 0 0 0 1px var(--short-ring);
       font-weight: 600;
+      font-size: 10.5px;
+      padding: 0 6px;
+      border-radius: 4px;
     }
 
+    /* === Column 8: Fundamentals === */
     .analyst-cell {
       display: inline-flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 3px;
+      gap: 3.5px;
       cursor: help;
     }
     .risk-row {
@@ -648,25 +798,24 @@
       display: inline-block;
       font-size: 11px;
       font-weight: 600;
-      padding: 1px 6px;
-      border-radius: 4px;
+      padding: 1px 6.5px;
+      border-radius: 5px;
       line-height: 1.45;
       font-variant-numeric: tabular-nums;
-      letter-spacing: 0.01em;
     }
     .risk-ok {
-      background: #f3f4f6;
-      color: #6b7280;
+      background: #f1f5f9;
+      color: var(--ink-muted);
     }
     .risk-warn {
-      background: #fffbeb;
-      color: #b45309;
-      border: 1px solid #fde68a;
+      background: var(--warn-bg);
+      color: var(--warn);
+      box-shadow: inset 0 0 0 1px var(--warn-ring);
     }
     .risk-high {
-      background: #fee2e2;
-      color: #b91c1c;
-      border: 1px solid #fecaca;
+      background: var(--short-bg);
+      color: var(--short-strong);
+      box-shadow: inset 0 0 0 1px var(--short-ring);
     }
     .earn-sub {
       font-size: 11.5px;
@@ -675,35 +824,40 @@
     }
     .earn-urgent {
       display: inline-block;
-      background: #fee2e2;
-      color: #b91c1c;
+      background: var(--short-bg);
+      color: var(--short-strong);
+      box-shadow: inset 0 0 0 1px var(--short-ring);
       font-weight: 700;
+      font-size: 11px;
       padding: 0 6px;
       border-radius: 4px;
     }
     .earn-soon {
-      color: #b45309;
+      color: var(--warn);
       font-weight: 600;
     }
     .earn-calm {
-      color: var(--text-muted);
+      color: var(--ink-muted);
     }
 
+    /* === Floating Popover (Fundamentals & Win Details) === */
     .risk-popover {
       position: fixed;
       z-index: 9999;
       pointer-events: none;
       opacity: 0;
       visibility: hidden;
-      transition: opacity 0.12s ease;
-      width: 288px;
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 10px;
-      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.06);
-      padding: 11px 13px;
+      transform: scale(0.97);
+      transition: opacity 0.14s var(--ease-out), transform 0.14s var(--ease-out), visibility 0.14s;
+      width: 296px;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 12px;
+      box-shadow: var(--shadow-popover);
+      padding: 13px 15px;
       text-align: left;
-      color: var(--text);
+      color: var(--ink);
       font-size: 12px;
       line-height: 1.5;
       white-space: normal;
@@ -711,26 +865,28 @@
     .risk-popover.show {
       opacity: 1;
       visibility: visible;
+      transform: scale(1);
     }
     .pop-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      padding-bottom: 7px;
-      margin-bottom: 8px;
-      border-bottom: 1px solid var(--border-soft);
+      padding-bottom: 8px;
+      margin-bottom: 9px;
+      border-bottom: 1px solid var(--divider);
     }
     .pop-title {
       font-weight: 700;
       font-size: 13px;
-      color: var(--text);
+      letter-spacing: -0.01em;
+      color: var(--ink);
     }
     .pop-sub {
       font-size: 11px;
-      color: var(--text-faint);
+      color: var(--ink-faint);
     }
     .pop-sec {
-      margin-bottom: 8px;
+      margin-bottom: 9px;
     }
     .pop-sec:last-child {
       margin-bottom: 0;
@@ -739,29 +895,31 @@
       display: flex;
       justify-content: space-between;
       font-size: 11.5px;
-      color: var(--text-muted);
+      color: var(--ink-muted);
       margin-bottom: 3px;
     }
     .pop-label strong {
-      color: var(--text);
+      color: var(--ink);
       font-weight: 600;
+      font-variant-numeric: tabular-nums;
     }
     .pop-bar {
       display: flex;
       height: 6px;
       border-radius: 99px;
       overflow: hidden;
-      background: #f3f4f6;
+      background: #f1f5f9;
       margin: 4px 0 5px;
+      gap: 1px;
     }
-    .pop-bar-sb { background: #16a34a; }
-    .pop-bar-b  { background: #4ade80; }
-    .pop-bar-h  { background: #d1d5db; }
+    .pop-bar-sb { background: #059669; }
+    .pop-bar-b  { background: #34d399; }
+    .pop-bar-h  { background: #cbd5e1; }
     .pop-bar-s  { background: #fb923c; }
-    .pop-bar-ss { background: #ef4444; }
+    .pop-bar-ss { background: #e11d48; }
     .pop-meta {
       font-size: 11px;
-      color: var(--text-muted);
+      color: var(--ink-muted);
       font-variant-numeric: tabular-nums;
     }
     .pop-dg-list {
@@ -769,7 +927,7 @@
       padding-left: 0;
       list-style: none;
       font-size: 11px;
-      color: #991b1b;
+      color: var(--short-strong);
     }
     .pop-dg-list li {
       padding: 1px 0;
@@ -777,84 +935,46 @@
       text-overflow: ellipsis;
       white-space: nowrap;
     }
-    .pop-val-warn { color: #b45309; font-weight: 600; }
-    .pop-val-high { color: #b91c1c; font-weight: 700; }
-    .pop-val-up { color: var(--up); font-weight: 600; }
-    .pop-val-down { color: var(--down); font-weight: 600; }
+    .pop-val-warn { color: var(--warn); font-weight: 600; }
+    .pop-val-high { color: var(--short-strong); font-weight: 700; }
+    .pop-val-up { color: var(--long); font-weight: 600; }
+    .pop-val-down { color: var(--short); font-weight: 600; }
 
-    .empty-state {
-      text-align: center;
-      padding: 52px 20px;
-      color: var(--text-muted);
-      font-size: 13.5px;
-    }
-
-    .footer {
-      margin-top: 12px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      font-size: 12px;
-      color: var(--text-muted);
-      padding: 0 4px;
-    }
-
-    .legend {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .legend-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .error-drawer {
-      margin-top: 12px;
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      border-radius: 8px;
-      padding: 10px 14px;
-      font-size: 12px;
-      color: #92400e;
-      display: none;
-    }
-    .error-drawer.open { display: block; }
-
+    /* === Pagination === */
     .pagination {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 10px 14px;
-      border-top: 1px solid var(--border);
-      background: #fafafa;
-      font-size: 12.5px;
-      color: var(--text-muted);
+      padding: 11px 20px;
+      border-top: 1px solid var(--divider);
+      background: #fafbfc;
+      font-size: 12px;
+      color: var(--ink-muted);
     }
 
     .page-info {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       font-variant-numeric: tabular-nums;
     }
 
     .page-size-sel {
-      border: 1px solid var(--border);
+      border: none;
       background: var(--surface);
-      color: var(--text);
-      border-radius: 6px;
-      padding: 3px 6px;
+      box-shadow: inset 0 0 0 1px var(--ring);
+      color: var(--ink);
+      border-radius: var(--radius-sm);
+      padding: 3px 7px;
       font-size: 12px;
       cursor: pointer;
       outline: none;
+      margin: 0 3px;
+    }
+    .page-size-sel:focus {
+      box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.35);
     }
 
     .page-controls {
@@ -864,92 +984,364 @@
     }
 
     .page-btn {
-      border: 1px solid var(--border);
+      border: none;
       background: var(--surface);
-      color: var(--text-muted);
+      box-shadow: inset 0 0 0 1px var(--ring);
+      color: var(--ink-muted);
       font-size: 12px;
       font-weight: 500;
       min-width: 28px;
       height: 28px;
-      padding: 0 8px;
-      border-radius: 6px;
+      padding: 0 9px;
+      border-radius: 7px;
       cursor: pointer;
       font-variant-numeric: tabular-nums;
-      transition: all 0.12s;
+      transition: background 0.12s ease, color 0.12s ease, box-shadow 0.12s ease;
     }
-
     .page-btn:hover:not(:disabled):not(.active) {
-      border-color: #cbd5e1;
-      color: var(--text);
-      background: #f3f4f6;
+      box-shadow: inset 0 0 0 1px var(--ring-strong);
+      color: var(--ink);
+      background: var(--surface-subtle);
     }
-
     .page-btn.active {
       background: var(--accent);
-      border-color: var(--accent);
+      box-shadow: none;
       color: #ffffff;
       font-weight: 600;
     }
-
     .page-btn:disabled {
-      opacity: 0.4;
+      opacity: 0.38;
       cursor: not-allowed;
     }
 
     .page-ellipsis {
       padding: 0 4px;
-      color: var(--text-faint);
+      color: var(--ink-faint);
+    }
+
+    /* === Empty & Error States === */
+    .empty-state {
+      text-align: center;
+      padding: 58px 20px;
+      color: var(--ink-muted);
+      font-size: 13.5px;
+    }
+    .empty-reset {
+      display: inline-block;
+      margin-top: 10px;
+      border: none;
+      background: var(--surface-subtle);
+      box-shadow: inset 0 0 0 1px var(--ring-strong);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .empty-reset:hover {
+      background: #eef2f6;
+    }
+
+    .error-drawer {
+      margin-top: 12px;
+      background: var(--warn-bg);
+      box-shadow: inset 0 0 0 1px var(--warn-ring);
+      border-radius: 10px;
+      padding: 11px 15px;
+      font-size: 12px;
+      color: #92400e;
+      line-height: 1.6;
+      display: none;
+    }
+    .error-drawer.open { display: block; }
+
+    /* === Footer === */
+    .footer {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      padding: 0 4px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* === Cloud Config Modal === */
+    .modal-mask {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: rgba(15, 23, 42, 0.34);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.16s var(--ease-out), visibility 0.16s;
+    }
+    .modal-mask.open {
+      opacity: 1;
+      visibility: visible;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 416px;
+      background: var(--surface);
+      border-radius: 14px;
+      box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.08), 0 24px 48px -12px rgba(15, 23, 42, 0.24);
+      padding: 20px 22px;
+      transform: scale(0.97) translateY(4px);
+      transition: transform 0.18s var(--ease-out);
+    }
+    .modal-mask.open .modal-box {
+      transform: scale(1) translateY(0);
+    }
+    .modal-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+    .modal-field {
+      margin-bottom: 12px;
+    }
+    .modal-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-bottom: 5px;
+    }
+    .modal-field input {
+      width: 100%;
+      padding: 8px 11px;
+      border: none;
+      box-shadow: inset 0 0 0 1px var(--ring-strong);
+      border-radius: 8px;
+      font-size: 13px;
+      outline: none;
+      background: var(--surface-subtle);
+      color: var(--ink);
+      transition: background 0.14s ease, box-shadow 0.14s ease;
+    }
+    .modal-field input:focus {
+      background: var(--surface);
+      box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.45), 0 0 0 3px rgba(15, 23, 42, 0.07);
+    }
+    .token-mask {
+      -webkit-text-security: disc;
+    }
+    .modal-err {
+      font-size: 12px;
+      color: var(--short-strong);
+      background: var(--short-bg);
+      padding: 7px 10px;
+      border-radius: 7px;
+      margin-bottom: 10px;
+      display: none;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--divider);
+    }
+    .modal-actions-right {
+      display: inline-flex;
+      gap: 8px;
+    }
+    .btn-ghost {
+      border: none;
+      background: var(--surface);
+      box-shadow: inset 0 0 0 1px var(--ring-strong);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      height: 34px;
+      padding: 0 12px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+    .btn-ghost:hover {
+      color: var(--ink);
+      background: var(--surface-subtle);
+    }
+    .btn-link {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 12px;
+      cursor: pointer;
+      padding: 4px 2px;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .btn-link:hover {
+      color: var(--ink);
+    }
+
+    /* === Toast === */
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 10001;
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 10px 15px;
+      border-radius: 10px;
+      box-shadow: 0 12px 30px -6px rgba(15, 23, 42, 0.3);
+      opacity: 0;
+      transform: translateY(8px) scale(0.98);
+      pointer-events: none;
+      transition: opacity 0.18s var(--ease-out), transform 0.18s var(--ease-out);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* === Responsive === */
+    @media (max-width: 980px) {
+      .control-rail {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+      .search-wrap, .search-box {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container { margin: 14px auto 28px; padding: 0 12px; }
+      .page-header { flex-wrap: wrap; gap: 10px; }
+      .header-sep { display: none; }
+      .brand-block { flex-direction: column; align-items: flex-start; gap: 3px; }
+      .control-rail { padding: 11px 12px; }
+      .rail-divider { display: none; }
+      thead th, tbody td { padding: 10px 11px; }
+      thead th:first-child, tbody td:first-child { padding-left: 14px; }
+      thead th:last-child, tbody td:last-child { padding-right: 14px; }
+      .pagination { padding: 10px 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        transition-duration: 0.001ms !important;
+      }
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="toolbar">
-      <div class="toolbar-left">
-        <div class="tabs">
-          <button id="tab-long" class="tab-btn active-long" onclick="setTab('long')">
-            做多信号 <span id="cnt-long" class="badge">0</span>
-          </button>
-          <button id="tab-short" class="tab-btn" onclick="setTab('short')">
-            做空信号 <span id="cnt-short" class="badge">0</span>
-          </button>
-        </div>
-        <span class="divider"></span>
-        <div class="pills">
-          <button id="reg-all" class="pill-btn active" onclick="setRegion('all')">全部 <span id="reg-cnt-all" class="cnt">0</span></button>
-          <button id="reg-US" class="pill-btn" onclick="setRegion('US')">美股 <span id="reg-cnt-US" class="cnt">0</span></button>
-          <button id="reg-CN" class="pill-btn" onclick="setRegion('CN')">A股 <span id="reg-cnt-CN" class="cnt">0</span></button>
-          <button id="reg-HK" class="pill-btn" onclick="setRegion('HK')">港股 <span id="reg-cnt-HK" class="cnt">0</span></button>
-          <button id="reg-APAC" class="pill-btn" onclick="setRegion('APAC')" title="日本、韩国、台湾、印度">亚太 <span id="reg-cnt-APAC" class="cnt">0</span></button>
-          <button id="reg-CRYPTO" class="pill-btn" onclick="setRegion('CRYPTO')">加密 <span id="reg-cnt-CRYPTO" class="cnt">0</span></button>
-        </div>
+    <header class="page-header">
+      <div class="brand-block">
+        <h1 class="brand-title">每日信号看板</h1>
+        <span class="header-sep"></span>
+        <span class="meta-status">
+          <span class="status-dot"></span>
+          <span id="meta-time">加载中...</span>
+        </span>
       </div>
-
-      <div class="toolbar-right">
-        <input id="search-input" class="search-box" type="search" name="ticker_filter_q" placeholder="搜索代码/行业..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" readonly onfocus="this.removeAttribute('readonly')" onblur="this.setAttribute('readonly','readonly')" oninput="onSearchInput()" />
+      <div class="header-actions">
         <span id="error-pill" class="error-pill" style="display:none" onclick="toggleErrors()"></span>
-        <span id="meta-time" class="meta-time">加载中...</span>
         <button id="refresh-btn" class="refresh-btn" onclick="triggerRefresh()">
-          <span class="spinner"></span>
+          <svg class="refresh-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
           <span id="refresh-label">手动刷新</span>
         </button>
-        <button id="cloud-cfg-btn" class="icon-btn" style="display:none" onclick="openCloudModal()" title="配置云端刷新仓库与 Token">⚙</button>
+        <button id="cloud-cfg-btn" class="icon-btn" style="display:none" onclick="openCloudModal()" title="配置云端刷新仓库与 Token" aria-label="配置云端刷新">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+          </svg>
+        </button>
       </div>
-    </div>
+    </header>
 
-    <div class="card">
+    <main class="card">
+      <div class="control-rail">
+        <div class="control-left">
+          <div class="segmented" role="tablist" aria-label="信号方向">
+            <button id="tab-long" class="tab-btn active-long" role="tab" aria-selected="true" onclick="setTab('long')">
+              <span class="tab-dot tab-dot-long"></span>做多信号 <span id="cnt-long" class="badge">0</span>
+            </button>
+            <button id="tab-short" class="tab-btn" role="tab" aria-selected="false" onclick="setTab('short')">
+              <span class="tab-dot tab-dot-short"></span>做空信号 <span id="cnt-short" class="badge">0</span>
+            </button>
+          </div>
+          <span class="rail-divider"></span>
+          <div class="region-tabs" role="group" aria-label="市场筛选">
+            <button id="reg-all" class="pill-btn active" onclick="setRegion('all')">全部 <span id="reg-cnt-all" class="cnt">0</span></button>
+            <button id="reg-US" class="pill-btn" onclick="setRegion('US')">美股 <span id="reg-cnt-US" class="cnt">0</span></button>
+            <button id="reg-CN" class="pill-btn" onclick="setRegion('CN')">A股 <span id="reg-cnt-CN" class="cnt">0</span></button>
+            <button id="reg-HK" class="pill-btn" onclick="setRegion('HK')">港股 <span id="reg-cnt-HK" class="cnt">0</span></button>
+            <button id="reg-APAC" class="pill-btn" onclick="setRegion('APAC')" title="日本、韩国、台湾、印度">亚太 <span id="reg-cnt-APAC" class="cnt">0</span></button>
+            <button id="reg-CRYPTO" class="pill-btn" onclick="setRegion('CRYPTO')">加密 <span id="reg-cnt-CRYPTO" class="cnt">0</span></button>
+          </div>
+        </div>
+
+        <div id="search-wrap" class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input id="search-input" class="search-box" type="search" name="ticker_filter_q" placeholder="搜索代码、名称或行业" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" readonly onfocus="this.removeAttribute('readonly')" onblur="this.setAttribute('readonly','readonly')" oninput="onSearchInput()" />
+          <kbd class="search-kbd">/</kbd>
+          <button class="search-clear" type="button" onclick="clearSearch()" title="清除搜索" aria-label="清除搜索">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th data-col="ticker" onclick="setSort('ticker')">标的<span class="sort-arrow"></span></th>
-              <th data-col="sector" onclick="setSort('sector')">行业<span class="sort-arrow"></span></th>
-              <th data-col="signal" onclick="setSort('signal')">信号<span class="sort-arrow"></span></th>
-              <th data-col="win" class="num" onclick="setSort('win')">胜率 (Win%)<span class="sort-arrow"></span></th>
-              <th data-col="bull" class="center" onclick="setSort('bull')">多头排列<span class="sort-arrow"></span></th>
-              <th data-col="weekly" onclick="setSort('weekly')">周线<span class="sort-arrow"></span></th>
-              <th data-col="chg" class="num" onclick="setSort('chg')">收盘 / 止损幅度<span class="sort-arrow"></span></th>
-              <th data-col="analyst" class="num" onclick="setSort('analyst')" title="卖方 Sell 占比 / 近90天下调占比 / 距下一财报日（点击按风险排序）">基本面<span class="sort-arrow"></span></th>
+              <th data-col="ticker" onclick="setSort('ticker')"><span class="th-inner">标的<span class="sort-arrow"></span></span></th>
+              <th data-col="sector" onclick="setSort('sector')"><span class="th-inner">行业<span class="sort-arrow"></span></span></th>
+              <th data-col="signal" onclick="setSort('signal')"><span class="th-inner">信号<span class="sort-arrow"></span></span></th>
+              <th data-col="win" class="num" onclick="setSort('win')"><span class="th-inner">胜率 (Win%)<span class="sort-arrow"></span></span></th>
+              <th data-col="bull" class="center" onclick="setSort('bull')"><span class="th-inner">多头排列<span class="sort-arrow"></span></span></th>
+              <th data-col="weekly" onclick="setSort('weekly')"><span class="th-inner">周线<span class="sort-arrow"></span></span></th>
+              <th data-col="chg" class="num" onclick="setSort('chg')"><span class="th-inner">收盘 / 止损幅度<span class="sort-arrow"></span></span></th>
+              <th data-col="analyst" class="num" onclick="setSort('analyst')" title="卖方 Sell 占比 / 近90天下调占比 / 距下一财报日（点击按风险排序）"><span class="th-inner">基本面<span class="sort-arrow"></span></span></th>
             </tr>
           </thead>
           <tbody id="table-body">
@@ -958,16 +1350,18 @@
         </table>
       </div>
       <div id="pagination" class="pagination" style="display:none"></div>
-    </div>
+    </main>
 
     <div id="error-drawer" class="error-drawer"></div>
 
-    <div class="footer">
+    <footer class="footer">
       <div id="legend" class="legend"></div>
-      <div id="schedule-note">胜率窗口: 近3年 · 自动刷新: 每日 09:00 / 16:30</div>
-    </div>
+      <div id="schedule-note">胜率窗口: 近3年 · 自动更新: 每日 09:00 / 16:30</div>
+    </footer>
   </div>
+
   <div id="risk-popover" class="risk-popover"></div>
+
   <div id="cloud-modal" class="modal-mask" onclick="if(event.target===this) closeCloudModal()">
     <div class="modal-box">
       <div class="modal-title">云端扫描刷新配置</div>
@@ -1000,6 +1394,14 @@
       pullback: { color: '#9C27B0', longTitle: '多头排列均线回踩',                 shortTitle: '倒数空头回踩' },
       early:    { color: '#F44336', longTitle: '',                                 shortTitle: '高乖离冲顶或首次实质转弱提示' }
     };
+
+    const SORT_SVG = {
+      none: '<svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 4.5L6 2l2.5 2.5M3.5 7.5L6 10l2.5-2.5"/></svg>',
+      asc:  '<svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5L6 4.5L9 7.5"/></svg>',
+      desc: '<svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5L6 7.5L9 4.5"/></svg>'
+    };
+
+    const EXT_ARROW_SVG = '<svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5L8.5 3.5M4.5 3.5H8.5V7.5"/></svg>';
 
     let payload = null;
     let isStaticMode = false;
@@ -1051,7 +1453,6 @@
       if (!hasSell && !hasDown && dEarn === null) return null;
       const sVal = hasSell ? an.sell_pct : 0;
       const dVal = hasDown ? an.downgrade_90d_pct : 0;
-      // 综合风险分：Sell占比 + 近90天下调占比；分歧相同则财报越近越靠前
       const earnTie = dEarn !== null ? Math.max(0, 1000 - dEarn) * 0.0001 : 0;
       return sVal + dVal + earnTie;
     }
@@ -1063,7 +1464,6 @@
       const parts = [];
       parts.push(`<div class="pop-head"><span class="pop-title">${escHtml(item.ticker)}</span><span class="pop-sub">基本面与财报</span></div>`);
 
-      // 1. 评级分布
       if (an.rating_breakdown && an.rating_breakdown.total > 0) {
         const b = an.rating_breakdown;
         const tot = b.total;
@@ -1087,7 +1487,6 @@
         `);
       }
 
-      // 2. 近 90 天评级变动
       if (an.actions_90d && an.actions_90d.total > 0) {
         const a = an.actions_90d;
         const dCls = an.downgrade_90d_pct >= 15 ? 'pop-val-high' : (an.downgrade_90d_pct > 0 ? 'pop-val-warn' : '');
@@ -1116,7 +1515,6 @@
         `);
       }
 
-      // 3. 下一个财报日
       if (dEarn !== null && an.next_earnings_date) {
         const eCls = dEarn <= 7 ? 'pop-val-high' : (dEarn <= 14 ? 'pop-val-warn' : '');
         const estTxt = an.earnings_is_estimate ? '预计' : '已确认';
@@ -1131,7 +1529,6 @@
         `);
       }
 
-      // 4. 目标价补充
       if (an.target_mean !== null && an.target_mean !== undefined) {
         const upStr = (an.upside_pct !== null && an.upside_pct !== undefined)
           ? `<span class="${an.upside_pct >= 0 ? 'pop-val-up' : 'pop-val-down'}">${an.upside_pct >= 0 ? '+' : ''}${an.upside_pct.toFixed(1)}%</span>`
@@ -1162,13 +1559,13 @@
       pop.classList.add('show');
 
       const rect = el.getBoundingClientRect();
-      const popW = pop.offsetWidth || 288;
+      const popW = pop.offsetWidth || 296;
       const popH = pop.offsetHeight || 180;
-      const margin = 10;
+      const margin = 12;
 
-      let left = rect.left - popW - 10;
+      let left = rect.left - popW - 12;
       if (left < margin) {
-        left = Math.min(window.innerWidth - popW - margin, rect.right + 10);
+        left = Math.min(window.innerWidth - popW - margin, rect.right + 12);
       }
       let top = rect.top + rect.height / 2 - popH / 2;
       if (top < margin) top = margin;
@@ -1186,6 +1583,34 @@
 
     window.addEventListener('scroll', hideRiskPopover, { passive: true });
 
+    // 快捷键：按 "/" 聚焦搜索，按 Esc 清空或关闭弹窗
+    document.addEventListener('keydown', e => {
+      const modal = document.getElementById('cloud-modal');
+      if (e.key === 'Escape') {
+        if (modal && modal.classList.contains('open')) {
+          closeCloudModal();
+          return;
+        }
+        const inp = document.getElementById('search-input');
+        if (document.activeElement === inp) {
+          if (inp.value) clearSearch();
+          inp.blur();
+        }
+        return;
+      }
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const tag = (document.activeElement && document.activeElement.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (modal && modal.classList.contains('open')) return;
+        e.preventDefault();
+        const inp = document.getElementById('search-input');
+        if (inp) {
+          inp.removeAttribute('readonly');
+          inp.focus();
+        }
+      }
+    });
+
     const APAC_MARKETS = new Set(['JP', 'KR', 'TW', 'IN']);
     const REGION_KEYS = ['all', 'US', 'CN', 'HK', 'APAC', 'CRYPTO'];
 
@@ -1193,6 +1618,14 @@
       if (region === 'all') return true;
       if (region === 'APAC') return APAC_MARKETS.has(item.market);
       return item.market === region;
+    }
+
+    function marketBadgeClass(mkt) {
+      if (mkt === 'HK') return 'mkt-tag mkt-HK';
+      if (mkt === 'CN') return 'mkt-tag mkt-CN';
+      if (mkt === 'CRYPTO') return 'mkt-tag mkt-CRYPTO';
+      if (APAC_MARKETS.has(mkt)) return 'mkt-tag mkt-APAC';
+      return 'mkt-tag';
     }
 
     function renderLegend() {
@@ -1218,9 +1651,9 @@
     function triSvg(tag, dir) {
       const meta = SIGNAL_META[tag];
       if (!meta) return '';
-      const pts = dir === 'long' ? '8,2 15,14 1,14' : '8,14 15,2 1,2';
+      const pts = dir === 'long' ? '8,2.4 14.2,13.6 1.8,13.6' : '8,13.6 14.2,2.4 1.8,2.4';
       const title = dir === 'long' ? meta.longTitle : meta.shortTitle;
-      return `<svg class="sig-tri" viewBox="0 0 16 16"><title>${title}</title><polygon points="${pts}" fill="${meta.color}"/></svg>`;
+      return `<svg class="sig-tri" viewBox="0 0 16 16"><title>${title}</title><polygon points="${pts}" fill="${meta.color}" stroke="${meta.color}" stroke-width="1.2" stroke-linejoin="round"/></svg>`;
     }
 
     function tvUrl(tvSym) {
@@ -1256,8 +1689,12 @@
     function setTab(tab) {
       activeTab = tab;
       currentPage = 1;
-      document.getElementById('tab-long').className = 'tab-btn' + (tab === 'long' ? ' active-long' : '');
-      document.getElementById('tab-short').className = 'tab-btn' + (tab === 'short' ? ' active-short' : '');
+      const longBtn = document.getElementById('tab-long');
+      const shortBtn = document.getElementById('tab-short');
+      longBtn.className = 'tab-btn' + (tab === 'long' ? ' active-long' : '');
+      shortBtn.className = 'tab-btn' + (tab === 'short' ? ' active-short' : '');
+      longBtn.setAttribute('aria-selected', String(tab === 'long'));
+      shortBtn.setAttribute('aria-selected', String(tab === 'short'));
       render();
     }
 
@@ -1275,16 +1712,40 @@
         sortDir = sortDir === 'asc' ? 'desc' : 'asc';
       } else {
         sortCol = col;
-        // 默认直觉方向：代码和行业升序，其余列降序
         sortDir = (col === 'ticker' || col === 'sector') ? 'asc' : 'desc';
       }
       currentPage = 1;
       render();
     }
 
+    function syncSearchWrap() {
+      const inp = document.getElementById('search-input');
+      const wrap = document.getElementById('search-wrap');
+      if (wrap && inp) {
+        wrap.classList.toggle('has-value', Boolean(inp.value.trim()));
+      }
+    }
+
     function onSearchInput() {
+      syncSearchWrap();
       currentPage = 1;
       render();
+    }
+
+    function clearSearch() {
+      const inp = document.getElementById('search-input');
+      if (inp) inp.value = '';
+      syncSearchWrap();
+      currentPage = 1;
+      render();
+    }
+
+    function resetFilters() {
+      activeRegion = 'all';
+      for (const r of REGION_KEYS) {
+        document.getElementById('reg-' + r).className = 'pill-btn' + (r === 'all' ? ' active' : '');
+      }
+      clearSearch();
     }
 
     function goPage(p) {
@@ -1333,16 +1794,14 @@
       el.style.display = 'flex';
       el.innerHTML = `
         <div class="page-info">
-          <span>显示第 ${startIdx + 1}–${endIdx} 条，共 ${totalRows} 条</span>
-          <label>每页
-            <select class="page-size-sel" onchange="setPageSize(this.value)">
+          <span>第 ${startIdx + 1}–${endIdx} 条，共 ${totalRows} 条</span>
+          <label>每页<select class="page-size-sel" onchange="setPageSize(this.value)">
               <option value="20" ${pageSize === 20 ? 'selected' : ''}>20</option>
               <option value="30" ${pageSize === 30 ? 'selected' : ''}>30</option>
               <option value="50" ${pageSize === 50 ? 'selected' : ''}>50</option>
               <option value="100" ${pageSize === 100 ? 'selected' : ''}>100</option>
               <option value="0" ${pageSize === 0 ? 'selected' : ''}>全部</option>
-            </select>
-          条</label>
+            </select>条</label>
         </div>
         <div class="page-controls">${btnsHtml}</div>
       `;
@@ -1358,10 +1817,10 @@
         const arrow = th.querySelector('.sort-arrow');
         if (col === sortCol) {
           th.classList.add('sorted');
-          arrow.textContent = sortDir === 'asc' ? '▲' : '▼';
+          arrow.innerHTML = sortDir === 'asc' ? SORT_SVG.asc : SORT_SVG.desc;
         } else {
           th.classList.remove('sorted');
-          arrow.textContent = '';
+          arrow.innerHTML = SORT_SVG.none;
         }
       });
     }
@@ -1441,7 +1900,6 @@
       hideRiskPopover();
       const q = document.getElementById('search-input').value.trim().toLowerCase();
 
-      // 更新顶部计数
       const longAll = items.filter(it => it.long_recent);
       const shortAll = items.filter(it => it.short_recent);
       document.getElementById('cnt-long').textContent = longAll.length;
@@ -1462,10 +1920,12 @@
       rows.sort(compareItems);
 
       if (rows.length === 0) {
+        const hasFilter = Boolean(q) || activeRegion !== 'all';
         const msg = q
           ? '没有匹配的当日信号标的'
-          : `最新交易日暂无${activeTab === 'long' ? '做多' : '做空'}信号`;
-        tbody.innerHTML = `<tr><td colspan="8" class="empty-state">${msg}</td></tr>`;
+          : `当前筛选下暂无${activeTab === 'long' ? '做多' : '做空'}信号`;
+        const resetBtn = hasFilter ? `<div><button class="empty-reset" onclick="resetFilters()">重置筛选</button></div>` : '';
+        tbody.innerHTML = `<tr><td colspan="8" class="empty-state">${msg}${resetBtn}</td></tr>`;
         renderPagination(0);
         return;
       }
@@ -1487,15 +1947,15 @@
 
         let winHtml = `<span class="win-na">—</span>`;
         if (win && win.win_pct !== null) {
-          const cls = win.win_pct >= 65 ? 'win-high' : (win.win_pct < 45 ? 'win-low' : 'win-mid');
+          const level = win.win_pct >= 65 ? 'high' : (win.win_pct < 45 ? 'low' : 'mid');
           const lookbackLabel = (payload.win_lookback_days || 1095) >= 1000 ? '近3年' : `近${payload.win_lookback_days || 365}天`;
           const tip = `${lookbackLabel}${activeTab === 'long' ? '做多' : '做空'}样本 ${win.total} 笔，5根内未止损 ${win.wins} 笔（提前止损 ${win.early_stops} 笔）`;
-          winHtml = `<span class="win-val ${cls}" title="${tip}">${win.win_pct.toFixed(1)}%</span>`;
+          winHtml = `<span class="win-val win-${level}" title="${tip}">${win.win_pct.toFixed(1)}%</span>`;
         }
 
         const bullHtml = item.bull_stack
-          ? `<span class="bull-yes">多头</span>`
-          : `<span class="bull-no">否</span>`;
+          ? `<span class="bull-yes"><span class="bull-dot"></span>多头</span>`
+          : `<span class="bull-no">—</span>`;
 
         const wk = getWeeklyObj(item, activeTab);
         let weeklyHtml = `<span class="sig-none">—</span>`;
@@ -1503,13 +1963,14 @@
           const pillCls = wk.is_live
             ? 'wk-live'
             : (activeTab === 'long' ? 'wk-closed-long' : 'wk-closed-short');
+          const liveDot = wk.is_live ? '<span class="wk-live-dot"></span>' : '';
           const statusTxt = wk.is_live ? '实时形成中，尚未收盘' : '已收盘确认';
           const winTxt = (wk.win_pct !== null && wk.win_pct !== undefined)
             ? ` · 周线近10年胜率 ${wk.win_pct.toFixed(1)}% (${wk.win_wins}/${wk.win_total})`
             : '';
           const wkTip = `周线信号（${wk.label} · ${statusTxt}，周起始 ${wk.week_date}，截至 ${wk.last_date}）${winTxt}`;
           const wkTris = wk.tags.map(t => triSvg(t, activeTab)).join('');
-          weeklyHtml = `<div class="wk-cell" title="${wkTip}"><span class="wk-pill ${pillCls}">${wk.label}</span><div class="sig-group">${wkTris}</div></div>`;
+          weeklyHtml = `<div class="wk-cell" title="${wkTip}"><span class="wk-pill ${pillCls}">${liveDot}${wk.label}</span><div class="sig-group">${wkTris}</div></div>`;
         }
 
         const chgStr = item.chg_pct === null || item.chg_pct === undefined
@@ -1526,7 +1987,7 @@
             stopLine = `<span class="stop-sub stop-broken" title="当前收盘已突破${stopTip}">已破止损</span>`;
           } else {
             const pctStr = `${stopPct >= 0 ? '+' : ''}${stopPct.toFixed(2)}%`;
-            stopLine = `<span class="stop-sub" title="${stopTip}">${pctStr}</span>`;
+            stopLine = `<span class="stop-sub" title="${stopTip}">止损 ${pctStr}</span>`;
           }
         }
 
@@ -1557,18 +2018,21 @@
           }
         }
 
-        const showSubName = (item.market !== 'US' || item.category === 'index_etf') && item.name;
-        const subNameHtml = showSubName ? `<span class="sub-name" title="${item.name}">${item.name}</span>` : '';
+        const subNameHtml = item.name
+          ? `<span class="sub-name" title="${escHtml(item.name)}">${escHtml(item.name)}</span>`
+          : '';
 
         const sectorHtml = item.sector
-          ? `<span class="sector-tag">${item.sector}</span>`
+          ? `<span class="sector-tag">${escHtml(item.sector)}</span>`
           : `<span class="sig-none">—</span>`;
 
         return `<tr>
           <td>
-            <div class="ticker-cell">
-              <a class="ticker-link" href="${tvUrl(item.tv_symbol)}" target="_blank" rel="noopener" title="${item.name || item.ticker} · 数据日期 ${item.last_date}（点击打开TradingView）">${item.ticker}</a>
-              <span class="mkt-tag">${item.market}</span>
+            <div class="ticker-stack">
+              <div class="ticker-top">
+                <a class="ticker-link" href="${tvUrl(item.tv_symbol)}" target="_blank" rel="noopener" title="${escHtml(item.name || item.ticker)} · 数据日期 ${item.last_date}（点击打开TradingView）">${escHtml(item.ticker)}${EXT_ARROW_SVG}</a>
+                <span class="${marketBadgeClass(item.market)}">${escHtml(item.market)}</span>
+              </div>
               ${subNameHtml}
             </div>
           </td>
@@ -1577,7 +2041,7 @@
           <td class="num">${winHtml}</td>
           <td class="center">${bullHtml}</td>
           <td>${weeklyHtml}</td>
-          <td class="num"><span class="price-main">${fmtPrice(item.last_close)}</span>${chgStr}${stopLine}</td>
+          <td class="num"><div class="price-cell"><div class="price-row"><span class="price-main">${fmtPrice(item.last_close)}</span>${chgStr}</div>${stopLine}</div></td>
           <td class="num">${analystHtml}</td>
         </tr>`;
       }).join('');
@@ -1727,7 +2191,6 @@
         showToast('已触发云端全量扫描，预计约 1–2 分钟完成');
         setCloudBtn(true, '排队中...');
 
-        // 轮询 GitHub Actions 运行状态
         let runCompleted = false;
         let runConclusion = null;
         const maxActionWait = 10 * 60 * 1000;
@@ -1769,7 +2232,6 @@
           return;
         }
 
-        // 等待 GitHub Pages 静态部署生效（约 15-40 秒）
         setCloudBtn(true, '同步中...');
         const deployStart = Date.now();
         let updated = false;
@@ -1830,12 +2292,12 @@
         errPill.style.display = 'none';
         return;
       }
-      timeEl.textContent = `更新于 ${payload.updated_at.slice(5, 16)}（${payload.success_count}/${payload.total_watchlist}）`;
+      timeEl.textContent = `更新于 ${payload.updated_at.slice(5, 16)} · ${payload.success_count}/${payload.total_watchlist}`;
       if (payload.error_count > 0) {
         errPill.style.display = 'inline-block';
         errPill.textContent = `${payload.error_count}只拉取异常`;
         errDrawer.innerHTML = '<strong>未成功拉取数据的标的（可检查代码或网络）：</strong><br>' +
-          payload.errors.map(e => `${e.ticker}${e.name ? ' (' + e.name + ')' : ''}：${e.reason}`).join('<br>');
+          payload.errors.map(e => `${escHtml(e.ticker)}${e.name ? ' (' + escHtml(e.name) + ')' : ''}：${escHtml(e.reason)}`).join('<br>');
       } else {
         errPill.style.display = 'none';
         errDrawer.classList.remove('open');
@@ -1856,6 +2318,17 @@
     }
 
     async function loadData() {
+      if (window.__PRELOADED_DATA__) {
+        isStaticMode = true;
+        payload = window.__PRELOADED_DATA__;
+        const winDays = (payload && payload.win_lookback_days) || 1095;
+        const winLbl = winDays >= 1000 ? '近3年' : `近${winDays}天`;
+        document.getElementById('schedule-note').textContent = `胜率窗口: ${winLbl} · 本地静态预览样板`;
+        renderMeta();
+        render();
+        applyStatus({ scanning: false });
+        return;
+      }
       const isLocalHost = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
       if (isLocalHost) {
         try {
@@ -1874,9 +2347,7 @@
             applyStatus(json.status);
             return;
           }
-        } catch (e) {
-          // 回退静态 JSON 模式
-        }
+        } catch (e) {}
       }
       try {
         await loadStaticData();
@@ -1905,6 +2376,10 @@
     }
 
     async function triggerRefresh() {
+      if (window.__PRELOADED_DATA__) {
+        showToast('当前为本地离线预览样板，正式版点击将触发云端刷新');
+        return;
+      }
       if (isStaticMode) {
         const cfg = getCloudConfig();
         if (!cfg) {
