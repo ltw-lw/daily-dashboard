@@ -1,9 +1,9 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-30 09:07:16",
-  "total_watchlist": 591,
-  "success_count": 591,
+  "updated_at": "2026-12-30 16:37:36",
+  "total_watchlist": 595,
+  "success_count": 595,
   "error_count": 0,
   "errors": [],
   "items": [
@@ -18,8 +18,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-30",
-      "last_close": 60710.9688,
-      "chg_pct": 1.27,
+      "last_close": 61060.4609,
+      "chg_pct": 0.5,
       "bull_stack": false,
       "long_win": {
         "win_pct": 79.2,
@@ -41,7 +41,7 @@
           "support"
         ],
         "count": 1,
-        "signal_close": 60710.9688,
+        "signal_close": 61060.4609,
         "stop_price": 59787.4492
       },
       "short_recent": null
@@ -1288,10 +1288,10 @@
         "early_stops": 6
       },
       "short_win": {
-        "win_pct": 43.2,
+        "win_pct": 40.5,
         "total": 37,
-        "wins": 16,
-        "early_stops": 21
+        "wins": 15,
+        "early_stops": 22
       },
       "long_recent": {
         "offset": 0,
@@ -1532,13 +1532,13 @@
         "target_mean": 22.28,
         "target_high": 23.4,
         "target_low": 21.64,
-        "upside_pct": 17.0
+        "upside_pct": 17.1
       },
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-29",
-      "last_close": 19.04,
-      "chg_pct": -1.6,
+      "last_close": 19.02,
+      "chg_pct": -1.71,
       "bull_stack": true,
       "long_win": {
         "win_pct": 73.3,
@@ -1561,7 +1561,7 @@
           "early"
         ],
         "count": 1,
-        "signal_close": 19.04,
+        "signal_close": 19.02,
         "stop_price": 19.45
       }
     },
@@ -1764,132 +1764,117 @@
       }
     },
     {
-      "ticker": "300236.SZ",
-      "name": "上海新阳",
+      "ticker": "002645.SZ",
+      "name": "华宏科技",
       "category": "stock",
       "market": "CN",
-      "sector": "半导体",
-      "tv_symbol": "SZSE:300236",
+      "sector": "材料",
+      "tv_symbol": "SZSE:002645",
       "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-29",
-      "last_close": 74.13,
-      "chg_pct": 2.53,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 68.4,
-        "total": 38,
-        "wins": 26,
-        "early_stops": 12
-      },
-      "short_win": {
-        "win_pct": 72.5,
-        "total": 40,
-        "wins": 29,
-        "early_stops": 11
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-29",
-        "tags": [
-          "trend"
-        ],
-        "count": 1,
-        "signal_close": 74.13,
-        "stop_price": 70.6
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "688167.SS",
-      "name": "炬光科技",
-      "category": "stock",
-      "market": "CN",
-      "sector": "科技硬件",
-      "tv_symbol": "SSE:688167",
-      "analyst": {
-        "sell_pct": null,
-        "sell_count": 0,
-        "rating_total": 0,
-        "rating_breakdown": null,
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": null,
-        "days_to_earnings": null,
-        "earnings_is_estimate": false,
-        "target_mean": 45.1035,
-        "target_high": 45.1035,
-        "target_low": 45.1035,
-        "upside_pct": -59.6
-      },
       "weekly": {
         "long": {
-          "offset": 0,
-          "week_date": "2026-12-28",
-          "last_date": "2026-12-29",
-          "is_live": true,
-          "label": "本周",
+          "offset": 1,
+          "week_date": "2026-12-21",
+          "last_date": "2026-12-25",
+          "is_live": false,
+          "label": "上周",
           "tags": [
             "support"
           ],
           "count": 1,
-          "win_pct": 85.7,
-          "win_total": 7,
-          "win_wins": 6
+          "win_pct": 60.0,
+          "win_total": 15,
+          "win_wins": 9
         },
         "short": null
       },
       "bars": 1000,
-      "last_date": "2026-12-29",
-      "last_close": 111.75,
-      "chg_pct": 6.13,
-      "bull_stack": false,
+      "last_date": "2026-12-30",
+      "last_close": 15.02,
+      "chg_pct": -1.18,
+      "bull_stack": true,
       "long_win": {
-        "win_pct": 61.9,
-        "total": 21,
-        "wins": 13,
-        "early_stops": 8
+        "win_pct": 86.4,
+        "total": 22,
+        "wins": 19,
+        "early_stops": 3
       },
       "short_win": {
-        "win_pct": 62.5,
-        "total": 32,
-        "wins": 20,
-        "early_stops": 12
+        "win_pct": 73.0,
+        "total": 37,
+        "wins": 27,
+        "early_stops": 10
       },
-      "long_recent": {
+      "long_recent": null,
+      "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
+        "tags": [
+          "early"
+        ],
+        "count": 1,
+        "signal_close": 15.02,
+        "stop_price": 15.63
+      }
+    },
+    {
+      "ticker": "603738.SS",
+      "name": "泰晶科技",
+      "category": "stock",
+      "market": "CN",
+      "sector": "科技硬件",
+      "tv_symbol": "SSE:603738",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-30",
+      "last_close": 19.65,
+      "chg_pct": -3.91,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 64.7,
+        "total": 34,
+        "wins": 22,
+        "early_stops": 12
+      },
+      "short_win": {
+        "win_pct": 73.8,
+        "total": 42,
+        "wins": 31,
+        "early_stops": 11
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-30",
         "tags": [
           "support"
         ],
         "count": 1,
-        "signal_close": 111.75,
-        "stop_price": 101.83
-      },
-      "short_recent": null
+        "signal_close": 19.65,
+        "stop_price": 20.85
+      }
     },
     {
-      "ticker": "688498.SS",
-      "name": "源杰科技",
+      "ticker": "688041.SS",
+      "name": "海光信息",
       "category": "stock",
       "market": "CN",
       "sector": "半导体",
-      "tv_symbol": "SSE:688498",
+      "tv_symbol": "SSE:688041",
       "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 7,
+        "sell_pct": 10.0,
+        "sell_count": 1,
+        "rating_total": 10,
         "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 4,
-          "hold": 2,
-          "sell": 0,
+          "strong_buy": 2,
+          "buy": 6,
+          "hold": 1,
+          "sell": 1,
           "strong_sell": 0,
-          "total": 7
+          "total": 10
         },
         "downgrade_90d_pct": null,
         "actions_90d": null,
@@ -1897,100 +1882,374 @@
         "next_earnings_date": null,
         "days_to_earnings": null,
         "earnings_is_estimate": false,
-        "target_mean": 1125.002,
-        "target_high": 1944.0,
-        "target_low": 788.0,
-        "upside_pct": 56.9
+        "target_mean": 312.8962,
+        "target_high": 500.0,
+        "target_low": 138.0,
+        "upside_pct": 64.2
       },
-      "weekly": null,
-      "bars": 975,
-      "last_date": "2026-12-29",
-      "last_close": 716.8,
-      "chg_pct": 6.1,
+      "weekly": {
+        "long": null,
+        "short": {
+          "offset": 1,
+          "week_date": "2026-12-21",
+          "last_date": "2026-12-25",
+          "is_live": false,
+          "label": "上周",
+          "tags": [
+            "support",
+            "pullback"
+          ],
+          "count": 2,
+          "win_pct": 66.7,
+          "win_total": 9,
+          "win_wins": 6
+        }
+      },
+      "bars": 1000,
+      "last_date": "2026-12-30",
+      "last_close": 190.55,
+      "chg_pct": 3.56,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 63.2,
-        "total": 19,
-        "wins": 12,
+        "win_pct": 78.8,
+        "total": 33,
+        "wins": 26,
         "early_stops": 7
       },
       "short_win": {
-        "win_pct": 65.6,
-        "total": 32,
-        "wins": 21,
+        "win_pct": 70.3,
+        "total": 37,
+        "wins": 26,
         "early_stops": 11
       },
       "long_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "tags": [
-          "support"
+          "support",
+          "breakout"
         ],
-        "count": 1,
-        "signal_close": 716.8,
-        "stop_price": 648.35
+        "count": 2,
+        "signal_close": 190.55,
+        "stop_price": 175.8
       },
       "short_recent": null
     },
     {
-      "ticker": "2259.HK",
-      "name": "紫金黄金国际",
+      "ticker": "688257.SS",
+      "name": "新锐股份",
+      "category": "stock",
+      "market": "CN",
+      "sector": "工业",
+      "tv_symbol": "SSE:688257",
+      "analyst": null,
+      "weekly": {
+        "long": {
+          "offset": 0,
+          "week_date": "2026-12-28",
+          "last_date": "2026-12-30",
+          "is_live": true,
+          "label": "本周",
+          "tags": [
+            "support",
+            "trend"
+          ],
+          "count": 2,
+          "win_pct": 62.5,
+          "win_total": 8,
+          "win_wins": 5
+        },
+        "short": null
+      },
+      "bars": 1000,
+      "last_date": "2026-12-30",
+      "last_close": 33.26,
+      "chg_pct": -2.41,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 81.0,
+        "total": 21,
+        "wins": 17,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 64.0,
+        "total": 25,
+        "wins": 16,
+        "early_stops": 9
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-30",
+        "tags": [
+          "early"
+        ],
+        "count": 1,
+        "signal_close": 33.26,
+        "stop_price": 34.5
+      }
+    },
+    {
+      "ticker": "2319.HK",
+      "name": "蒙牛乳业",
       "category": "stock",
       "market": "HK",
-      "sector": "材料",
-      "tv_symbol": "HKEX:2259",
+      "sector": "消费",
+      "tv_symbol": "HKEX:2319",
       "analyst": {
         "sell_pct": 0.0,
         "sell_count": 0,
-        "rating_total": 12,
+        "rating_total": 26,
         "rating_breakdown": {
-          "strong_buy": 3,
-          "buy": 8,
-          "hold": 1,
+          "strong_buy": 6,
+          "buy": 20,
+          "hold": 0,
           "sell": 0,
           "strong_sell": 0,
-          "total": 12
+          "total": 26
         },
         "downgrade_90d_pct": null,
         "actions_90d": null,
         "recent_downgrades": [],
-        "next_earnings_date": null,
-        "days_to_earnings": null,
-        "earnings_is_estimate": false,
-        "target_mean": 172.1017,
-        "target_high": 199.8265,
-        "target_low": 116.0814,
-        "upside_pct": 53.4
+        "next_earnings_date": "2027-03-24",
+        "days_to_earnings": 84,
+        "earnings_is_estimate": true,
+        "target_mean": 24.7369,
+        "target_high": 29.4903,
+        "target_low": 20.0046,
+        "upside_pct": 11.8
       },
       "weekly": null,
-      "bars": 307,
-      "last_date": "2026-12-29",
-      "last_close": 112.2,
-      "chg_pct": 1.81,
+      "bars": 1000,
+      "last_date": "2026-12-30",
+      "last_close": 22.12,
+      "chg_pct": 1.75,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 100.0,
-        "total": 6,
-        "wins": 6,
-        "early_stops": 0
+        "win_pct": 81.2,
+        "total": 32,
+        "wins": 26,
+        "early_stops": 6
       },
       "short_win": {
-        "win_pct": 71.4,
-        "total": 14,
-        "wins": 10,
+        "win_pct": 79.5,
+        "total": 39,
+        "wins": 31,
+        "early_stops": 8
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-30",
+        "tags": [
+          "support",
+          "trend"
+        ],
+        "count": 2,
+        "signal_close": 22.12,
+        "stop_price": 21.22
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "2388.HK",
+      "name": "中银香港",
+      "category": "stock",
+      "market": "HK",
+      "sector": "金融",
+      "tv_symbol": "HKEX:2388",
+      "analyst": {
+        "sell_pct": 7.1,
+        "sell_count": 1,
+        "rating_total": 14,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 6,
+          "hold": 4,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 14
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-03-30",
+        "days_to_earnings": 90,
+        "earnings_is_estimate": true,
+        "target_mean": 54.3708,
+        "target_high": 64.29,
+        "target_low": 44.2,
+        "upside_pct": 20.1
+      },
+      "weekly": {
+        "long": {
+          "offset": 1,
+          "week_date": "2026-12-21",
+          "last_date": "2026-12-24",
+          "is_live": false,
+          "label": "上周",
+          "tags": [
+            "support"
+          ],
+          "count": 1,
+          "win_pct": 68.4,
+          "win_total": 19,
+          "win_wins": 13
+        },
+        "short": null
+      },
+      "bars": 1000,
+      "last_date": "2026-12-30",
+      "last_close": 45.28,
+      "chg_pct": 0.67,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 73.7,
+        "total": 19,
+        "wins": 14,
+        "early_stops": 5
+      },
+      "short_win": {
+        "win_pct": 47.1,
+        "total": 34,
+        "wins": 16,
+        "early_stops": 18
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-30",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 45.28,
+        "stop_price": 44.44
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "3750.HK",
+      "name": "宁德时代",
+      "category": "stock",
+      "market": "HK",
+      "sector": "工业",
+      "tv_symbol": "HKEX:3750",
+      "analyst": {
+        "sell_pct": 5.3,
+        "sell_count": 1,
+        "rating_total": 19,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 12,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 19
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-03-15",
+        "days_to_earnings": 75,
+        "earnings_is_estimate": true,
+        "target_mean": 535.0695,
+        "target_high": 778.0868,
+        "target_low": 249.1721,
+        "upside_pct": 71.5
+      },
+      "weekly": null,
+      "bars": 402,
+      "last_date": "2026-12-30",
+      "last_close": 312.0,
+      "chg_pct": 4.14,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 60.0,
+        "total": 5,
+        "wins": 3,
+        "early_stops": 2
+      },
+      "short_win": {
+        "win_pct": 60.0,
+        "total": 15,
+        "wins": 9,
+        "early_stops": 6
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-30",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 312.0,
+        "stop_price": 296.6
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "285A.T",
+      "name": "铠侠控股 (Kioxia)",
+      "category": "stock",
+      "market": "JP",
+      "sector": "半导体",
+      "tv_symbol": "TSE:285A",
+      "analyst": {
+        "sell_pct": 6.7,
+        "sell_count": 1,
+        "rating_total": 15,
+        "rating_breakdown": {
+          "strong_buy": 5,
+          "buy": 8,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 15
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-01-29",
+        "days_to_earnings": 30,
+        "earnings_is_estimate": false,
+        "target_mean": 24913.334,
+        "target_high": 52000.0,
+        "target_low": 8300.0,
+        "upside_pct": 174.3
+      },
+      "weekly": null,
+      "bars": 494,
+      "last_date": "2026-12-30",
+      "last_close": 9081.0,
+      "chg_pct": 4.09,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 55.6,
+        "total": 9,
+        "wins": 5,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 80.0,
+        "total": 20,
+        "wins": 16,
         "early_stops": 4
       },
       "long_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "tags": [
           "support"
         ],
         "count": 1,
-        "signal_close": 112.2,
-        "stop_price": 109.0
+        "signal_close": 9081.0,
+        "stop_price": 8436.0
       },
       "short_recent": null
     }
