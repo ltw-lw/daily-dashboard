@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-31 09:07:04",
+  "updated_at": "2026-12-31 16:35:56",
   "total_watchlist": 595,
   "success_count": 595,
   "error_count": 0,
@@ -18,7 +18,7 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-30",
-      "last_close": 61060.46,
+      "last_close": 61060.4609,
       "chg_pct": 0.5,
       "bull_stack": false,
       "long_win": {
@@ -41,7 +41,7 @@
           "support"
         ],
         "count": 1,
-        "signal_close": 61060.46,
+        "signal_close": 61060.4609,
         "stop_price": 59787.4492
       },
       "short_recent": null
@@ -106,9 +106,9 @@
         "early_stops": 3
       },
       "short_win": {
-        "win_pct": 65.0,
-        "total": 40,
-        "wins": 26,
+        "win_pct": 64.1,
+        "total": 39,
+        "wins": 25,
         "early_stops": 14
       },
       "long_recent": null,
@@ -395,6 +395,479 @@
       }
     },
     {
+      "ticker": "000001.SS",
+      "name": "上证指数",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "大盘指数",
+      "tv_symbol": "SSE:000001",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 3610.97,
+      "chg_pct": 0.76,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 70.4,
+        "total": 27,
+        "wins": 19,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 76.2,
+        "total": 21,
+        "wins": 16,
+        "early_stops": 5
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support",
+          "trend"
+        ],
+        "count": 2,
+        "signal_close": 3610.97,
+        "stop_price": 3547.26
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "510230.SS",
+      "name": "金融ETF",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "金融",
+      "tv_symbol": "SSE:510230",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 1.4,
+      "chg_pct": -1.2,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 82.1,
+        "total": 28,
+        "wins": 23,
+        "early_stops": 5
+      },
+      "short_win": {
+        "win_pct": 73.3,
+        "total": 30,
+        "wins": 22,
+        "early_stops": 8
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "breakout"
+        ],
+        "count": 1,
+        "signal_close": 1.4,
+        "stop_price": 1.42
+      }
+    },
+    {
+      "ticker": "510500.SS",
+      "name": "中证500ETF南方",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "大盘指数",
+      "tv_symbol": "SSE:510500",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 6.49,
+      "chg_pct": 2.04,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 77.3,
+        "total": 22,
+        "wins": 17,
+        "early_stops": 5
+      },
+      "short_win": {
+        "win_pct": 60.0,
+        "total": 25,
+        "wins": 15,
+        "early_stops": 10
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 6.49,
+        "stop_price": 6.283
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "512160.SS",
+      "name": "MSCI中国A股ETF南方",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "大盘指数",
+      "tv_symbol": "SSE:512160",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 1.31,
+      "chg_pct": 0.46,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 63.3,
+        "total": 30,
+        "wins": 19,
+        "early_stops": 11
+      },
+      "short_win": {
+        "win_pct": 73.3,
+        "total": 30,
+        "wins": 22,
+        "early_stops": 8
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "trend"
+        ],
+        "count": 1,
+        "signal_close": 1.31,
+        "stop_price": 1.287
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "512290.SS",
+      "name": "生物医药ETF国泰",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "医疗",
+      "tv_symbol": "SSE:512290",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 0.975,
+      "chg_pct": 2.2,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 76.0,
+        "total": 25,
+        "wins": 19,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 72.2,
+        "total": 36,
+        "wins": 26,
+        "early_stops": 10
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support",
+          "trend",
+          "breakout"
+        ],
+        "count": 3,
+        "signal_close": 0.975,
+        "stop_price": 0.942
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "512480.SS",
+      "name": "半导体ETF国联安",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "半导体",
+      "tv_symbol": "SSE:512480",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 0.74,
+      "chg_pct": 2.07,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 75.0,
+        "total": 32,
+        "wins": 24,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 70.3,
+        "total": 37,
+        "wins": 26,
+        "early_stops": 11
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 0.74,
+        "stop_price": 0.707
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "512580.SS",
+      "name": "环保ETF广发",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "公用事业",
+      "tv_symbol": "SSE:512580",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 0.939,
+      "chg_pct": 1.08,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 66.7,
+        "total": 21,
+        "wins": 14,
+        "early_stops": 7
+      },
+      "short_win": {
+        "win_pct": 66.7,
+        "total": 27,
+        "wins": 18,
+        "early_stops": 9
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 0.939,
+        "stop_price": 0.909
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "515070.SS",
+      "name": "人工智能ETF",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "软件",
+      "tv_symbol": "SSE:515070",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 0.83,
+      "chg_pct": 3.36,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 57.6,
+        "total": 33,
+        "wins": 19,
+        "early_stops": 14
+      },
+      "short_win": {
+        "win_pct": 72.7,
+        "total": 33,
+        "wins": 24,
+        "early_stops": 9
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 0.83,
+        "stop_price": 0.793
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "515120.SS",
+      "name": "创新药ETF广发",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "医疗",
+      "tv_symbol": "SSE:515120",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 0.585,
+      "chg_pct": 2.27,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 69.6,
+        "total": 23,
+        "wins": 16,
+        "early_stops": 7
+      },
+      "short_win": {
+        "win_pct": 65.6,
+        "total": 32,
+        "wins": 21,
+        "early_stops": 11
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support",
+          "breakout"
+        ],
+        "count": 2,
+        "signal_close": 0.585,
+        "stop_price": 0.564
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "515580.SS",
+      "name": "科技100ETF",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "科技硬件",
+      "tv_symbol": "SSE:515580",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 1.16,
+      "chg_pct": 2.2,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 65.2,
+        "total": 23,
+        "wins": 15,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 60.7,
+        "total": 28,
+        "wins": 17,
+        "early_stops": 11
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support",
+          "breakout"
+        ],
+        "count": 2,
+        "signal_close": 1.16,
+        "stop_price": 1.12
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "515700.SS",
+      "name": "新能源车ETF平安",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "工业",
+      "tv_symbol": "SSE:515700",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 1.68,
+      "chg_pct": 1.94,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 64.3,
+        "total": 28,
+        "wins": 18,
+        "early_stops": 10
+      },
+      "short_win": {
+        "win_pct": 79.4,
+        "total": 34,
+        "wins": 27,
+        "early_stops": 7
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 1.68,
+        "stop_price": 1.595
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "515750.SS",
+      "name": "科技50ETF富国",
+      "category": "index_etf",
+      "market": "CN",
+      "sector": "科技硬件",
+      "tv_symbol": "SSE:515750",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 1.825,
+      "chg_pct": 3.17,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 69.0,
+        "total": 29,
+        "wins": 20,
+        "early_stops": 9
+      },
+      "short_win": {
+        "win_pct": 66.7,
+        "total": 27,
+        "wins": 18,
+        "early_stops": 9
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 1.825,
+        "stop_price": 1.747
+      },
+      "short_recent": null
+    },
+    {
       "ticker": "ADI",
       "name": "亚德诺",
       "category": "stock",
@@ -523,7 +996,7 @@
         ],
         "count": 1,
         "signal_close": 11.86,
-        "stop_price": 12.53
+        "stop_price": 12.54
       }
     },
     {
@@ -563,9 +1036,9 @@
       "chg_pct": -1.75,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 69.6,
-        "total": 23,
-        "wins": 16,
+        "win_pct": 66.7,
+        "total": 21,
+        "wins": 14,
         "early_stops": 7
       },
       "short_win": {
@@ -718,7 +1191,7 @@
         ],
         "count": 1,
         "signal_close": 24.34,
-        "stop_price": 24.6361
+        "stop_price": 24.636
       }
     },
     {
@@ -1444,7 +1917,7 @@
         ],
         "count": 1,
         "signal_close": 82.5,
-        "stop_price": 84.07
+        "stop_price": 84.24
       }
     },
     {
@@ -2059,7 +2532,7 @@
         ],
         "count": 1,
         "signal_close": 254.05,
-        "stop_price": 263.9999
+        "stop_price": 264.0
       }
     },
     {
@@ -2202,6 +2675,67 @@
       }
     },
     {
+      "ticker": "RNMBY",
+      "name": "莱茵金属ADR",
+      "category": "stock",
+      "market": "US",
+      "sector": "工业",
+      "tv_symbol": "OTC:RNMBY",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 1,
+        "rating_breakdown": {
+          "strong_buy": 1,
+          "buy": 0,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 1
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 252.069,
+        "target_high": 252.069,
+        "target_low": 252.069,
+        "upside_pct": 37.7
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-30",
+      "last_close": 183.11,
+      "chg_pct": -0.01,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 60.0,
+        "total": 15,
+        "wins": 9,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 70.0,
+        "total": 30,
+        "wins": 21,
+        "early_stops": 9
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-30",
+        "tags": [
+          "early"
+        ],
+        "count": 1,
+        "signal_close": 183.11,
+        "stop_price": 186.9
+      }
+    },
+    {
       "ticker": "RVTY",
       "name": "Revvity",
       "category": "stock",
@@ -2249,9 +2783,9 @@
         "early_stops": 5
       },
       "short_win": {
-        "win_pct": 77.1,
-        "total": 35,
-        "wins": 27,
+        "win_pct": 77.8,
+        "total": 36,
+        "wins": 28,
         "early_stops": 8
       },
       "long_recent": null,
@@ -3009,121 +3543,27 @@
         ],
         "count": 1,
         "signal_close": 304.39,
-        "stop_price": 313.539
+        "stop_price": 313.54
       }
     },
     {
-      "ticker": "002645.SZ",
-      "name": "华宏科技",
+      "ticker": "000831.SZ",
+      "name": "中国稀土",
       "category": "stock",
       "market": "CN",
       "sector": "材料",
-      "tv_symbol": "SZSE:002645",
-      "analyst": null,
-      "weekly": {
-        "long": {
-          "offset": 1,
-          "week_date": "2026-12-21",
-          "last_date": "2026-12-25",
-          "is_live": false,
-          "label": "上周",
-          "tags": [
-            "support"
-          ],
-          "count": 1,
-          "win_pct": 60.0,
-          "win_total": 15,
-          "win_wins": 9
-        },
-        "short": null
-      },
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 15.02,
-      "chg_pct": -1.18,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 86.4,
-        "total": 22,
-        "wins": 19,
-        "early_stops": 3
-      },
-      "short_win": {
-        "win_pct": 73.0,
-        "total": 37,
-        "wins": 27,
-        "early_stops": 10
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 15.02,
-        "stop_price": 15.63
-      }
-    },
-    {
-      "ticker": "603738.SS",
-      "name": "泰晶科技",
-      "category": "stock",
-      "market": "CN",
-      "sector": "科技硬件",
-      "tv_symbol": "SSE:603738",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 19.65,
-      "chg_pct": -3.91,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 68.6,
-        "total": 35,
-        "wins": 24,
-        "early_stops": 11
-      },
-      "short_win": {
-        "win_pct": 75.6,
-        "total": 41,
-        "wins": 31,
-        "early_stops": 10
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 19.65,
-        "stop_price": 20.85
-      }
-    },
-    {
-      "ticker": "688041.SS",
-      "name": "海光信息",
-      "category": "stock",
-      "market": "CN",
-      "sector": "半导体",
-      "tv_symbol": "SSE:688041",
+      "tv_symbol": "SZSE:000831",
       "analyst": {
-        "sell_pct": 10.0,
-        "sell_count": 1,
-        "rating_total": 10,
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 1,
         "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 6,
-          "hold": 1,
-          "sell": 1,
+          "strong_buy": 0,
+          "buy": 1,
+          "hold": 0,
+          "sell": 0,
           "strong_sell": 0,
-          "total": 10
+          "total": 1
         },
         "downgrade_90d_pct": null,
         "actions_90d": null,
@@ -3131,134 +3571,688 @@
         "next_earnings_date": null,
         "days_to_earnings": null,
         "earnings_is_estimate": false,
-        "target_mean": 312.8962,
-        "target_high": 500.0,
-        "target_low": 138.0,
-        "upside_pct": 64.2
+        "target_mean": 65.8,
+        "target_high": 65.8,
+        "target_low": 65.8,
+        "upside_pct": 53.7
       },
-      "weekly": {
-        "long": null,
-        "short": {
-          "offset": 1,
-          "week_date": "2026-12-21",
-          "last_date": "2026-12-25",
-          "is_live": false,
-          "label": "上周",
-          "tags": [
-            "support",
-            "pullback"
-          ],
-          "count": 2,
-          "win_pct": 66.7,
-          "win_total": 9,
-          "win_wins": 6
-        }
-      },
+      "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 190.55,
-      "chg_pct": 3.56,
+      "last_date": "2026-12-31",
+      "last_close": 42.81,
+      "chg_pct": 0.49,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 78.8,
-        "total": 33,
-        "wins": 26,
-        "early_stops": 7
+        "win_pct": 82.6,
+        "total": 23,
+        "wins": 19,
+        "early_stops": 4
       },
       "short_win": {
-        "win_pct": 70.3,
+        "win_pct": 64.9,
         "total": 37,
-        "wins": 26,
+        "wins": 24,
+        "early_stops": 13
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 42.81,
+        "stop_price": 41.06
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "002008.SZ",
+      "name": "大族激光",
+      "category": "stock",
+      "market": "CN",
+      "sector": "工业",
+      "tv_symbol": "SZSE:002008",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 12,
+        "rating_breakdown": {
+          "strong_buy": 1,
+          "buy": 10,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 107.5945,
+        "target_high": 188.0,
+        "target_low": 68.9,
+        "upside_pct": 130.5
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 46.67,
+      "chg_pct": 0.82,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 77.8,
+        "total": 18,
+        "wins": 14,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 58.6,
+        "total": 29,
+        "wins": 17,
+        "early_stops": 12
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 46.67,
+        "stop_price": 44.93
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "002371.SZ",
+      "name": "北方华创",
+      "category": "stock",
+      "market": "CN",
+      "sector": "半导体",
+      "tv_symbol": "SZSE:002371",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 22,
+        "rating_breakdown": {
+          "strong_buy": 6,
+          "buy": 15,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 22
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 827.8705,
+        "target_high": 1380.0,
+        "target_low": 450.0,
+        "upside_pct": 59.6
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 518.6,
+      "chg_pct": 2.15,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 92.3,
+        "total": 26,
+        "wins": 24,
+        "early_stops": 2
+      },
+      "short_win": {
+        "win_pct": 71.8,
+        "total": 39,
+        "wins": 28,
         "early_stops": 11
       },
       "long_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 518.6,
+        "stop_price": 493.14
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "002821.SZ",
+      "name": "凯莱英",
+      "category": "stock",
+      "market": "CN",
+      "sector": "医疗",
+      "tv_symbol": "SZSE:002821",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 14,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 8,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 14
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": true,
+        "target_mean": 189.8242,
+        "target_high": 233.11,
+        "target_low": 168.0,
+        "upside_pct": 40.2
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 135.4,
+      "chg_pct": 5.74,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 65.2,
+        "total": 23,
+        "wins": 15,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 66.7,
+        "total": 36,
+        "wins": 24,
+        "early_stops": 12
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "breakout"
+        ],
+        "count": 1,
+        "signal_close": 135.4,
+        "stop_price": 123.45
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "300025.SZ",
+      "name": "华星创业",
+      "category": "stock",
+      "market": "CN",
+      "sector": "通信传媒",
+      "tv_symbol": "SZSE:300025",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 4.24,
+      "chg_pct": 4.18,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 65.5,
+        "total": 29,
+        "wins": 19,
+        "early_stops": 10
+      },
+      "short_win": {
+        "win_pct": 68.4,
+        "total": 38,
+        "wins": 26,
+        "early_stops": 12
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "breakout"
+        ],
+        "count": 1,
+        "signal_close": 4.24,
+        "stop_price": 4.03
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "300054.SZ",
+      "name": "鼎龙股份",
+      "category": "stock",
+      "market": "CN",
+      "sector": "半导体",
+      "tv_symbol": "SZSE:300054",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 4,
+        "rating_breakdown": {
+          "strong_buy": 2,
+          "buy": 2,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 4
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 95.5,
+        "target_high": 105.0,
+        "target_low": 86.0,
+        "upside_pct": 63.0
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 58.58,
+      "chg_pct": 2.63,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 73.1,
+        "total": 26,
+        "wins": 19,
+        "early_stops": 7
+      },
+      "short_win": {
+        "win_pct": 72.5,
+        "total": 40,
+        "wins": 29,
+        "early_stops": 11
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 58.58,
+        "stop_price": 55.38
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "300676.SZ",
+      "name": "华大基因",
+      "category": "stock",
+      "market": "CN",
+      "sector": "医疗",
+      "tv_symbol": "SZSE:300676",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 1,
+        "rating_breakdown": {
+          "strong_buy": 1,
+          "buy": 0,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 1
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 51.14,
+        "target_high": 51.14,
+        "target_low": 51.14,
+        "upside_pct": 39.5
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 36.65,
+      "chg_pct": 4.48,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 79.2,
+        "total": 24,
+        "wins": 19,
+        "early_stops": 5
+      },
+      "short_win": {
+        "win_pct": 80.0,
+        "total": 35,
+        "wins": 28,
+        "early_stops": 7
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
         "tags": [
           "support",
           "breakout"
         ],
         "count": 2,
-        "signal_close": 190.55,
-        "stop_price": 175.8
+        "signal_close": 36.65,
+        "stop_price": 34.77
       },
       "short_recent": null
     },
     {
-      "ticker": "688257.SS",
-      "name": "新锐股份",
+      "ticker": "300853.SZ",
+      "name": "申昊科技",
       "category": "stock",
       "market": "CN",
       "sector": "工业",
-      "tv_symbol": "SSE:688257",
+      "tv_symbol": "SZSE:300853",
       "analyst": null,
-      "weekly": {
-        "long": {
-          "offset": 0,
-          "week_date": "2026-12-28",
-          "last_date": "2026-12-30",
-          "is_live": true,
-          "label": "本周",
-          "tags": [
-            "support",
-            "trend"
-          ],
-          "count": 2,
-          "win_pct": 62.5,
-          "win_total": 8,
-          "win_wins": 5
-        },
-        "short": null
-      },
+      "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 33.26,
-      "chg_pct": -2.41,
+      "last_date": "2026-12-31",
+      "last_close": 25.24,
+      "chg_pct": 5.43,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 81.0,
-        "total": 21,
-        "wins": 17,
-        "early_stops": 4
+        "win_pct": 68.2,
+        "total": 22,
+        "wins": 15,
+        "early_stops": 7
       },
       "short_win": {
-        "win_pct": 64.0,
-        "total": 25,
-        "wins": 16,
-        "early_stops": 9
+        "win_pct": 78.4,
+        "total": 37,
+        "wins": 29,
+        "early_stops": 8
       },
-      "long_recent": null,
-      "short_recent": {
+      "long_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "early"
+          "support"
         ],
         "count": 1,
-        "signal_close": 33.26,
-        "stop_price": 34.5
-      }
+        "signal_close": 25.24,
+        "stop_price": 23.76
+      },
+      "short_recent": null
     },
     {
-      "ticker": "2319.HK",
-      "name": "蒙牛乳业",
+      "ticker": "600641.SS",
+      "name": "先导基电",
       "category": "stock",
-      "market": "HK",
-      "sector": "消费",
-      "tv_symbol": "HKEX:2319",
+      "market": "CN",
+      "sector": "半导体",
+      "tv_symbol": "SSE:600641",
+      "analyst": {
+        "sell_pct": 100.0,
+        "sell_count": 1,
+        "rating_total": 1,
+        "rating_breakdown": {
+          "strong_buy": 0,
+          "buy": 0,
+          "hold": 0,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 1
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 25.0,
+        "target_high": 25.0,
+        "target_low": 25.0,
+        "upside_pct": -9.1
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 27.51,
+      "chg_pct": 1.59,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 73.9,
+        "total": 23,
+        "wins": 17,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 78.4,
+        "total": 37,
+        "wins": 29,
+        "early_stops": 8
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 27.51,
+        "stop_price": 26.3
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "603256.SS",
+      "name": "宏和科技",
+      "category": "stock",
+      "market": "CN",
+      "sector": "材料",
+      "tv_symbol": "SSE:603256",
       "analyst": {
         "sell_pct": 0.0,
         "sell_count": 0,
-        "rating_total": 26,
+        "rating_total": 3,
         "rating_breakdown": {
-          "strong_buy": 6,
-          "buy": 20,
+          "strong_buy": 2,
+          "buy": 1,
           "hold": 0,
           "sell": 0,
           "strong_sell": 0,
-          "total": 26
+          "total": 3
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 135.6667,
+        "target_high": 152.0,
+        "target_low": 115.0,
+        "upside_pct": 114.9
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 63.14,
+      "chg_pct": 0.56,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 56.5,
+        "total": 23,
+        "wins": 13,
+        "early_stops": 10
+      },
+      "short_win": {
+        "win_pct": 60.0,
+        "total": 30,
+        "wins": 18,
+        "early_stops": 12
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 63.14,
+        "stop_price": 61.39
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "603893.SS",
+      "name": "瑞芯微",
+      "category": "stock",
+      "market": "CN",
+      "sector": "半导体",
+      "tv_symbol": "SSE:603893",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 6,
+        "rating_breakdown": {
+          "strong_buy": 0,
+          "buy": 6,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 6
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 239.79,
+        "target_high": 270.0,
+        "target_low": 219.0,
+        "upside_pct": 8.5
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 220.95,
+      "chg_pct": 4.2,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 76.9,
+        "total": 26,
+        "wins": 20,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 66.7,
+        "total": 36,
+        "wins": 24,
+        "early_stops": 12
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "breakout"
+        ],
+        "count": 1,
+        "signal_close": 220.95,
+        "stop_price": 202.6
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "688525.SS",
+      "name": "佰维存储",
+      "category": "stock",
+      "market": "CN",
+      "sector": "半导体",
+      "tv_symbol": "SSE:688525",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 1,
+        "rating_breakdown": {
+          "strong_buy": 1,
+          "buy": 0,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 1
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": null,
+        "target_high": null,
+        "target_low": null,
+        "upside_pct": null
+      },
+      "weekly": null,
+      "bars": 970,
+      "last_date": "2026-12-31",
+      "last_close": 122.41,
+      "chg_pct": 1.75,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 72.7,
+        "total": 22,
+        "wins": 16,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 60.0,
+        "total": 35,
+        "wins": 21,
+        "early_stops": 14
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 122.41,
+        "stop_price": 119.36
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "1024.HK",
+      "name": "快手-W",
+      "category": "stock",
+      "market": "HK",
+      "sector": "通信传媒",
+      "tv_symbol": "HKEX:1024",
+      "analyst": {
+        "sell_pct": 10.0,
+        "sell_count": 3,
+        "rating_total": 30,
+        "rating_breakdown": {
+          "strong_buy": 2,
+          "buy": 10,
+          "hold": 15,
+          "sell": 3,
+          "strong_sell": 0,
+          "total": 30
         },
         "downgrade_90d_pct": null,
         "actions_90d": null,
@@ -3266,178 +4260,284 @@
         "next_earnings_date": "2027-03-24",
         "days_to_earnings": 83,
         "earnings_is_estimate": true,
-        "target_mean": 24.7369,
-        "target_high": 29.4903,
-        "target_low": 20.0046,
-        "upside_pct": 11.8
+        "target_mean": 31.7638,
+        "target_high": 61.1342,
+        "target_low": 9.9834,
+        "upside_pct": 43.2
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 22.12,
-      "chg_pct": 1.75,
+      "last_date": "2026-12-31",
+      "last_close": 22.18,
+      "chg_pct": 0.27,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 81.2,
-        "total": 32,
-        "wins": 26,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 79.5,
-        "total": 39,
-        "wins": 31,
-        "early_stops": 8
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "trend"
-        ],
-        "count": 2,
-        "signal_close": 22.12,
-        "stop_price": 21.22
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "2388.HK",
-      "name": "中银香港",
-      "category": "stock",
-      "market": "HK",
-      "sector": "金融",
-      "tv_symbol": "HKEX:2388",
-      "analyst": {
-        "sell_pct": 7.1,
-        "sell_count": 1,
-        "rating_total": 14,
-        "rating_breakdown": {
-          "strong_buy": 3,
-          "buy": 6,
-          "hold": 4,
-          "sell": 1,
-          "strong_sell": 0,
-          "total": 14
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-30",
-        "days_to_earnings": 89,
-        "earnings_is_estimate": true,
-        "target_mean": 54.3708,
-        "target_high": 64.29,
-        "target_low": 44.2,
-        "upside_pct": 20.1
-      },
-      "weekly": {
-        "long": {
-          "offset": 1,
-          "week_date": "2026-12-21",
-          "last_date": "2026-12-24",
-          "is_live": false,
-          "label": "上周",
-          "tags": [
-            "support"
-          ],
-          "count": 1,
-          "win_pct": 70.0,
-          "win_total": 20,
-          "win_wins": 14
-        },
-        "short": null
-      },
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 45.28,
-      "chg_pct": 0.67,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 75.0,
-        "total": 20,
-        "wins": 15,
+        "win_pct": 77.3,
+        "total": 22,
+        "wins": 17,
         "early_stops": 5
       },
       "short_win": {
-        "win_pct": 47.1,
-        "total": 34,
-        "wins": 16,
-        "early_stops": 18
+        "win_pct": 71.9,
+        "total": 32,
+        "wins": 23,
+        "early_stops": 9
       },
       "long_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
           "support"
         ],
         "count": 1,
-        "signal_close": 45.28,
-        "stop_price": 44.44
+        "signal_close": 22.18,
+        "stop_price": 21.46
       },
       "short_recent": null
     },
     {
-      "ticker": "3750.HK",
-      "name": "宁德时代",
+      "ticker": "1810.HK",
+      "name": "小米集团-W",
       "category": "stock",
       "market": "HK",
-      "sector": "工业",
-      "tv_symbol": "HKEX:3750",
+      "sector": "科技硬件",
+      "tv_symbol": "HKEX:1810",
       "analyst": {
-        "sell_pct": 5.3,
-        "sell_count": 1,
-        "rating_total": 19,
+        "sell_pct": 6.9,
+        "sell_count": 2,
+        "rating_total": 29,
         "rating_breakdown": {
-          "strong_buy": 3,
-          "buy": 12,
-          "hold": 3,
+          "strong_buy": 5,
+          "buy": 15,
+          "hold": 7,
           "sell": 1,
-          "strong_sell": 0,
-          "total": 19
+          "strong_sell": 1,
+          "total": 29
         },
         "downgrade_90d_pct": null,
         "actions_90d": null,
         "recent_downgrades": [],
-        "next_earnings_date": "2027-03-15",
-        "days_to_earnings": 74,
+        "next_earnings_date": "2027-03-23",
+        "days_to_earnings": 82,
         "earnings_is_estimate": true,
-        "target_mean": 535.0695,
-        "target_high": 778.0868,
-        "target_low": 249.1721,
-        "upside_pct": 71.5
+        "target_mean": 33.3592,
+        "target_high": 48.8267,
+        "target_low": 22.554,
+        "upside_pct": 36.0
       },
       "weekly": null,
-      "bars": 402,
-      "last_date": "2026-12-30",
-      "last_close": 312.0,
-      "chg_pct": 4.14,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 24.52,
+      "chg_pct": 1.66,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 60.0,
-        "total": 5,
-        "wins": 3,
-        "early_stops": 2
+        "win_pct": 70.0,
+        "total": 20,
+        "wins": 14,
+        "early_stops": 6
       },
       "short_win": {
-        "win_pct": 60.0,
-        "total": 15,
-        "wins": 9,
+        "win_pct": 76.9,
+        "total": 26,
+        "wins": 20,
         "early_stops": 6
       },
       "long_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
+        "tags": [
+          "trend"
+        ],
+        "count": 1,
+        "signal_close": 24.52,
+        "stop_price": 23.84
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "1818.HK",
+      "name": "招金矿业",
+      "category": "stock",
+      "market": "HK",
+      "sector": "材料",
+      "tv_symbol": "HKEX:1818",
+      "analyst": {
+        "sell_pct": 10.0,
+        "sell_count": 1,
+        "rating_total": 10,
+        "rating_breakdown": {
+          "strong_buy": 0,
+          "buy": 6,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 10
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-03-22",
+        "days_to_earnings": 81,
+        "earnings_is_estimate": true,
+        "target_mean": 26.6516,
+        "target_high": 46.3084,
+        "target_low": 13.6993,
+        "upside_pct": 69.5
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 15.72,
+      "chg_pct": 3.29,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 78.6,
+        "total": 28,
+        "wins": 22,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 60.6,
+        "total": 33,
+        "wins": 20,
+        "early_stops": 13
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
         "tags": [
           "support"
         ],
         "count": 1,
-        "signal_close": 312.0,
-        "stop_price": 296.6
+        "signal_close": 15.72,
+        "stop_price": 14.87
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "2142.HK",
+      "name": "和铂医药-B",
+      "category": "stock",
+      "market": "HK",
+      "sector": "医疗",
+      "tv_symbol": "HKEX:2142",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 4,
+        "rating_breakdown": {
+          "strong_buy": 1,
+          "buy": 3,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 4
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": true,
+        "target_mean": 24.011,
+        "target_high": 28.018,
+        "target_low": 20.0039,
+        "upside_pct": 149.2
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 9.635,
+      "chg_pct": 7.06,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 74.1,
+        "total": 27,
+        "wins": 20,
+        "early_stops": 7
+      },
+      "short_win": {
+        "win_pct": 67.6,
+        "total": 34,
+        "wins": 23,
+        "early_stops": 11
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support",
+          "breakout"
+        ],
+        "count": 2,
+        "signal_close": 9.635,
+        "stop_price": 8.85
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "3696.HK",
+      "name": "英矽智能",
+      "category": "stock",
+      "market": "HK",
+      "sector": "医疗",
+      "tv_symbol": "HKEX:3696",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 13,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 10,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 13
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-03-24",
+        "days_to_earnings": 83,
+        "earnings_is_estimate": true,
+        "target_mean": 74.8202,
+        "target_high": 99.9726,
+        "target_low": 49.9824,
+        "upside_pct": 156.8
+      },
+      "weekly": null,
+      "bars": 249,
+      "last_date": "2026-12-31",
+      "last_close": 29.14,
+      "chg_pct": 10.97,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 100.0,
+        "total": 7,
+        "wins": 7,
+        "early_stops": 0
+      },
+      "short_win": {
+        "win_pct": 84.6,
+        "total": 13,
+        "wins": 11,
+        "early_stops": 2
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 29.14,
+        "stop_price": 25.58
       },
       "short_recent": null
     },
