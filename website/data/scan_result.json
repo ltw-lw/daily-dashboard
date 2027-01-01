@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-31 16:35:56",
+  "updated_at": "2027-01-01 09:08:15",
   "total_watchlist": 595,
   "success_count": 595,
   "error_count": 0,
@@ -47,351 +47,255 @@
       "short_recent": null
     },
     {
-      "ticker": "KIE",
-      "name": "保险板块 ETF",
-      "category": "index_etf",
-      "market": "US",
-      "sector": "金融",
-      "tv_symbol": "AMEX:KIE",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 61.63,
-      "chg_pct": -0.92,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 61.3,
-        "total": 31,
-        "wins": 19,
-        "early_stops": 12
-      },
-      "short_win": {
-        "win_pct": 73.3,
-        "total": 30,
-        "wins": 22,
-        "early_stops": 8
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 61.63,
-        "stop_price": 62.38
-      }
-    },
-    {
-      "ticker": "KRE",
-      "name": "区域银行 ETF",
-      "category": "index_etf",
-      "market": "US",
-      "sector": "金融",
-      "tv_symbol": "AMEX:KRE",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 60.1,
-      "chg_pct": -1.77,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 90.6,
-        "total": 32,
-        "wins": 29,
-        "early_stops": 3
-      },
-      "short_win": {
-        "win_pct": 64.1,
-        "total": 39,
-        "wins": 25,
-        "early_stops": 14
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "breakout"
-        ],
-        "count": 2,
-        "signal_close": 60.1,
-        "stop_price": 61.7
-      }
-    },
-    {
-      "ticker": "SKYY",
-      "name": "云计算ETF",
+      "ticker": "CIBR",
+      "name": "网络安全ETF",
       "category": "index_etf",
       "market": "US",
       "sector": "软件",
-      "tv_symbol": "NASDAQ:SKYY",
+      "tv_symbol": "NASDAQ:CIBR",
       "analyst": null,
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 164.16,
-      "chg_pct": 1.03,
+      "last_date": "2026-12-31",
+      "last_close": 122.77,
+      "chg_pct": -1.23,
       "bull_stack": true,
       "long_win": {
-        "win_pct": 73.9,
-        "total": 23,
+        "win_pct": 77.3,
+        "total": 22,
         "wins": 17,
-        "early_stops": 6
+        "early_stops": 5
       },
       "short_win": {
-        "win_pct": 80.0,
-        "total": 35,
-        "wins": 28,
-        "early_stops": 7
+        "win_pct": 66.7,
+        "total": 30,
+        "wins": 20,
+        "early_stops": 10
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
           "early"
         ],
         "count": 1,
-        "signal_close": 164.16,
-        "stop_price": 166.49
+        "signal_close": 122.77,
+        "stop_price": 126.27
       }
     },
     {
-      "ticker": "SMH",
-      "name": "半导体ETF",
+      "ticker": "EUAD",
+      "name": "欧洲防务航空ETF",
       "category": "index_etf",
       "market": "US",
-      "sector": "半导体",
-      "tv_symbol": "NASDAQ:SMH",
+      "sector": "工业",
+      "tv_symbol": "AMEX:EUAD",
       "analyst": null,
       "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 437.14,
-      "chg_pct": -1.55,
-      "bull_stack": false,
+      "bars": 550,
+      "last_date": "2026-12-31",
+      "last_close": 41.31,
+      "chg_pct": -1.2,
+      "bull_stack": true,
       "long_win": {
-        "win_pct": 64.7,
-        "total": 17,
-        "wins": 11,
-        "early_stops": 6
+        "win_pct": 75.0,
+        "total": 12,
+        "wins": 9,
+        "early_stops": 3
       },
       "short_win": {
-        "win_pct": 77.1,
-        "total": 35,
-        "wins": 27,
-        "early_stops": 8
+        "win_pct": 66.7,
+        "total": 27,
+        "wins": 18,
+        "early_stops": 9
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "support"
+          "support",
+          "trend"
         ],
-        "count": 1,
-        "signal_close": 437.14,
-        "stop_price": 453.6193
+        "count": 2,
+        "signal_close": 41.31,
+        "stop_price": 42.24
       }
     },
     {
-      "ticker": "SPHB",
-      "name": "标普 500 高贝塔 ETF",
+      "ticker": "FEZ",
+      "name": "欧洲斯托克50ETF",
       "category": "index_etf",
       "market": "US",
       "sector": "大盘指数",
-      "tv_symbol": "AMEX:SPHB",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 133.65,
-      "chg_pct": -0.76,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 84.6,
-        "total": 26,
-        "wins": 22,
-        "early_stops": 4
-      },
-      "short_win": {
-        "win_pct": 72.2,
-        "total": 36,
-        "wins": 26,
-        "early_stops": 10
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 133.65,
-        "stop_price": 135.92
-      }
-    },
-    {
-      "ticker": "URA",
-      "name": "铀矿 ETF(Global X)",
-      "category": "index_etf",
-      "market": "US",
-      "sector": "能源",
-      "tv_symbol": "AMEX:URA",
+      "tv_symbol": "AMEX:FEZ",
       "analyst": null,
       "weekly": {
-        "long": null,
-        "short": {
-          "offset": 0,
-          "week_date": "2026-12-28",
-          "last_date": "2026-12-30",
-          "is_live": true,
-          "label": "本周",
+        "long": {
+          "offset": 1,
+          "week_date": "2026-12-21",
+          "last_date": "2026-12-24",
+          "is_live": false,
+          "label": "上周",
           "tags": [
             "support"
           ],
           "count": 1,
-          "win_pct": 57.1,
-          "win_total": 21,
-          "win_wins": 12
-        }
+          "win_pct": 75.0,
+          "win_total": 20,
+          "win_wins": 15
+        },
+        "short": null
       },
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 29.53,
-      "chg_pct": -1.99,
+      "last_date": "2026-12-31",
+      "last_close": 62.6,
+      "chg_pct": -0.95,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 70.8,
-        "total": 24,
-        "wins": 17,
-        "early_stops": 7
-      },
-      "short_win": {
-        "win_pct": 61.1,
-        "total": 36,
-        "wins": 22,
-        "early_stops": 14
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "trend",
-          "pullback"
-        ],
-        "count": 3,
-        "signal_close": 29.53,
-        "stop_price": 30.98
-      }
-    },
-    {
-      "ticker": "XLC",
-      "name": "通信服务精选行业 ETF",
-      "category": "index_etf",
-      "market": "US",
-      "sector": "通信传媒",
-      "tv_symbol": "AMEX:XLC",
-      "analyst": null,
-      "weekly": {
-        "long": null,
-        "short": {
-          "offset": 0,
-          "week_date": "2026-12-28",
-          "last_date": "2026-12-30",
-          "is_live": true,
-          "label": "本周",
-          "tags": [
-            "early"
-          ],
-          "count": 1,
-          "win_pct": 47.6,
-          "win_total": 21,
-          "win_wins": 10
-        }
-      },
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 114.5,
-      "chg_pct": -1.31,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 70.6,
-        "total": 17,
+        "win_pct": 80.0,
+        "total": 15,
         "wins": 12,
-        "early_stops": 5
+        "early_stops": 3
       },
       "short_win": {
-        "win_pct": 52.8,
-        "total": 36,
-        "wins": 19,
-        "early_stops": 17
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 114.5,
-        "stop_price": 117.45
-      }
-    },
-    {
-      "ticker": "XME",
-      "name": "标普金属与采矿 ETF",
-      "category": "index_etf",
-      "market": "US",
-      "sector": "材料",
-      "tv_symbol": "AMEX:XME",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 87.45,
-      "chg_pct": -2.94,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 65.5,
-        "total": 29,
-        "wins": 19,
-        "early_stops": 10
-      },
-      "short_win": {
-        "win_pct": 46.7,
-        "total": 30,
-        "wins": 14,
+        "win_pct": 57.9,
+        "total": 38,
+        "wins": 22,
         "early_stops": 16
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 62.6,
+        "stop_price": 63.78
+      }
+    },
+    {
+      "ticker": "MTUM",
+      "name": "安硕美国动量因子 ETF",
+      "category": "index_etf",
+      "market": "US",
+      "sector": "大盘指数",
+      "tv_symbol": "AMEX:MTUM",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 66.59,
+      "chg_pct": -0.97,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 78.6,
+        "total": 28,
+        "wins": 22,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 83.9,
+        "total": 31,
+        "wins": 26,
+        "early_stops": 5
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
         "tags": [
           "support",
-          "breakout"
+          "trend"
         ],
         "count": 2,
-        "signal_close": 87.45,
-        "stop_price": 91.12
+        "signal_close": 66.59,
+        "stop_price": 68.05
+      }
+    },
+    {
+      "ticker": "XLF",
+      "name": "金融板块 ETF",
+      "category": "index_etf",
+      "market": "US",
+      "sector": "金融",
+      "tv_symbol": "AMEX:XLF",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 54.9,
+      "chg_pct": -0.96,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 89.5,
+        "total": 19,
+        "wins": 17,
+        "early_stops": 2
+      },
+      "short_win": {
+        "win_pct": 72.5,
+        "total": 40,
+        "wins": 29,
+        "early_stops": 11
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 54.9,
+        "stop_price": 56.09
+      }
+    },
+    {
+      "ticker": "XLI",
+      "name": "工业精选行业 ETF",
+      "category": "index_etf",
+      "market": "US",
+      "sector": "工业",
+      "tv_symbol": "AMEX:XLI",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 165.39,
+      "chg_pct": -1.49,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 65.2,
+        "total": 23,
+        "wins": 15,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 61.8,
+        "total": 34,
+        "wins": 21,
+        "early_stops": 13
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 165.39,
+        "stop_price": 169.72
       }
     },
     {
@@ -435,45 +339,6 @@
       "short_recent": null
     },
     {
-      "ticker": "510230.SS",
-      "name": "金融ETF",
-      "category": "index_etf",
-      "market": "CN",
-      "sector": "金融",
-      "tv_symbol": "SSE:510230",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-31",
-      "last_close": 1.4,
-      "chg_pct": -1.2,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 82.1,
-        "total": 28,
-        "wins": 23,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 73.3,
-        "total": 30,
-        "wins": 22,
-        "early_stops": 8
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "breakout"
-        ],
-        "count": 1,
-        "signal_close": 1.4,
-        "stop_price": 1.42
-      }
-    },
-    {
       "ticker": "510500.SS",
       "name": "中证500ETF南方",
       "category": "index_etf",
@@ -484,8 +349,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-31",
-      "last_close": 6.49,
-      "chg_pct": 2.04,
+      "last_close": 6.491,
+      "chg_pct": 2.06,
       "bull_stack": false,
       "long_win": {
         "win_pct": 77.3,
@@ -507,7 +372,7 @@
           "support"
         ],
         "count": 1,
-        "signal_close": 6.49,
+        "signal_close": 6.491,
         "stop_price": 6.283
       },
       "short_recent": null
@@ -523,8 +388,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-31",
-      "last_close": 1.31,
-      "chg_pct": 0.46,
+      "last_close": 1.314,
+      "chg_pct": 0.77,
       "bull_stack": false,
       "long_win": {
         "win_pct": 63.3,
@@ -546,7 +411,7 @@
           "trend"
         ],
         "count": 1,
-        "signal_close": 1.31,
+        "signal_close": 1.314,
         "stop_price": 1.287
       },
       "short_recent": null
@@ -589,45 +454,6 @@
         "count": 3,
         "signal_close": 0.975,
         "stop_price": 0.942
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "512480.SS",
-      "name": "半导体ETF国联安",
-      "category": "index_etf",
-      "market": "CN",
-      "sector": "半导体",
-      "tv_symbol": "SSE:512480",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-31",
-      "last_close": 0.74,
-      "chg_pct": 2.07,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 75.0,
-        "total": 32,
-        "wins": 24,
-        "early_stops": 8
-      },
-      "short_win": {
-        "win_pct": 70.3,
-        "total": 37,
-        "wins": 26,
-        "early_stops": 11
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 0.74,
-        "stop_price": 0.707
       },
       "short_recent": null
     },
@@ -681,8 +507,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-31",
-      "last_close": 0.83,
-      "chg_pct": 3.36,
+      "last_close": 0.825,
+      "chg_pct": 2.74,
       "bull_stack": false,
       "long_win": {
         "win_pct": 57.6,
@@ -704,7 +530,7 @@
           "support"
         ],
         "count": 1,
-        "signal_close": 0.83,
+        "signal_close": 0.825,
         "stop_price": 0.793
       },
       "short_recent": null
@@ -760,8 +586,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-31",
-      "last_close": 1.16,
-      "chg_pct": 2.2,
+      "last_close": 1.162,
+      "chg_pct": 2.38,
       "bull_stack": false,
       "long_win": {
         "win_pct": 65.2,
@@ -784,7 +610,7 @@
           "breakout"
         ],
         "count": 2,
-        "signal_close": 1.16,
+        "signal_close": 1.162,
         "stop_price": 1.12
       },
       "short_recent": null
@@ -868,720 +694,89 @@
       "short_recent": null
     },
     {
-      "ticker": "ADI",
-      "name": "亚德诺",
+      "ticker": "ATI",
+      "name": "ATI 特种合金",
       "category": "stock",
       "market": "US",
-      "sector": "半导体",
-      "tv_symbol": "NASDAQ:ADI",
+      "sector": "工业",
+      "tv_symbol": "NYSE:ATI",
       "analyst": {
         "sell_pct": 0.0,
         "sell_count": 0,
-        "rating_total": 35,
-        "rating_breakdown": {
-          "strong_buy": 7,
-          "buy": 25,
-          "hold": 3,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 35
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 1,
-          "total": 1
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-17",
-        "days_to_earnings": 48,
-        "earnings_is_estimate": true,
-        "target_mean": 441.6562,
-        "target_high": 575.0,
-        "target_low": 323.0,
-        "upside_pct": 24.6
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 354.56,
-      "chg_pct": -1.14,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 70.4,
-        "total": 27,
-        "wins": 19,
-        "early_stops": 8
-      },
-      "short_win": {
-        "win_pct": 74.2,
-        "total": 31,
-        "wins": 23,
-        "early_stops": 8
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "trend"
-        ],
-        "count": 1,
-        "signal_close": 354.56,
-        "stop_price": 363.28
-      }
-    },
-    {
-      "ticker": "ASST",
-      "name": "Strive",
-      "category": "stock",
-      "market": "US",
-      "sector": "金融",
-      "tv_symbol": "NASDAQ:ASST",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 5,
+        "rating_total": 10,
         "rating_breakdown": {
           "strong_buy": 1,
-          "buy": 4,
+          "buy": 9,
           "hold": 0,
           "sell": 0,
           "strong_sell": 0,
-          "total": 5
+          "total": 10
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 4,
-          "total": 4
+          "other": 3,
+          "total": 3
         },
         "recent_downgrades": [],
-        "next_earnings_date": "2027-03-18",
-        "days_to_earnings": 77,
+        "next_earnings_date": "2027-02-02",
+        "days_to_earnings": 32,
         "earnings_is_estimate": true,
-        "target_mean": 32.2,
-        "target_high": 43.0,
-        "target_low": 25.0,
-        "upside_pct": 171.5
-      },
-      "weekly": null,
-      "bars": 980,
-      "last_date": "2026-12-30",
-      "last_close": 11.86,
-      "chg_pct": -0.92,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 68.4,
-        "total": 19,
-        "wins": 13,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 86.7,
-        "total": 30,
-        "wins": 26,
-        "early_stops": 4
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 11.86,
-        "stop_price": 12.54
-      }
-    },
-    {
-      "ticker": "BHP",
-      "name": "必和必拓",
-      "category": "stock",
-      "market": "US",
-      "sector": "材料",
-      "tv_symbol": "NYSE:BHP",
-      "analyst": {
-        "sell_pct": 25.0,
-        "sell_count": 2,
-        "rating_total": 8,
-        "rating_breakdown": {
-          "strong_buy": 0,
-          "buy": 3,
-          "hold": 3,
-          "sell": 0,
-          "strong_sell": 2,
-          "total": 8
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-15",
-        "days_to_earnings": 46,
-        "earnings_is_estimate": false,
-        "target_mean": 78.0714,
-        "target_high": 91.0,
-        "target_low": 67.0,
-        "upside_pct": 5.2
+        "target_mean": 251.7,
+        "target_high": 275.0,
+        "target_low": 228.0,
+        "upside_pct": 17.0
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 74.19,
-      "chg_pct": -1.75,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 66.7,
-        "total": 21,
-        "wins": 14,
-        "early_stops": 7
-      },
-      "short_win": {
-        "win_pct": 62.5,
-        "total": 40,
-        "wins": 25,
-        "early_stops": 15
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "breakout"
-        ],
-        "count": 2,
-        "signal_close": 74.19,
-        "stop_price": 76.44
-      }
-    },
-    {
-      "ticker": "BSX",
-      "name": "波士顿科学",
-      "category": "stock",
-      "market": "US",
-      "sector": "医疗",
-      "tv_symbol": "NYSE:BSX",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 32,
-        "rating_breakdown": {
-          "strong_buy": 5,
-          "buy": 14,
-          "hold": 13,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 32
-        },
-        "downgrade_90d_pct": 11.8,
-        "actions_90d": {
-          "up": 0,
-          "down": 2,
-          "other": 15,
-          "total": 17
-        },
-        "recent_downgrades": [
-          {
-            "date": "2026-10-30",
-            "firm": "TD Cowen",
-            "from": "Buy",
-            "to": "Hold"
-          },
-          {
-            "date": "2026-10-29",
-            "firm": "Jefferies",
-            "from": "Buy",
-            "to": "Hold"
-          }
-        ],
-        "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 41,
-        "earnings_is_estimate": true,
-        "target_mean": 49.8883,
-        "target_high": 60.0,
-        "target_low": 41.0,
-        "upside_pct": 10.1
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 45.33,
-      "chg_pct": -1.48,
+      "last_date": "2026-12-31",
+      "last_close": 215.17,
+      "chg_pct": -3.39,
       "bull_stack": true,
       "long_win": {
-        "win_pct": 77.8,
-        "total": 18,
+        "win_pct": 60.9,
+        "total": 23,
         "wins": 14,
-        "early_stops": 4
+        "early_stops": 9
       },
       "short_win": {
-        "win_pct": 70.0,
-        "total": 30,
-        "wins": 21,
-        "early_stops": 9
+        "win_pct": 44.1,
+        "total": 34,
+        "wins": 15,
+        "early_stops": 19
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "trend"
+          "early"
         ],
         "count": 1,
-        "signal_close": 45.33,
-        "stop_price": 47.21
+        "signal_close": 215.17,
+        "stop_price": 226.88
       }
     },
     {
-      "ticker": "BWLP",
-      "name": "BW LPG",
+      "ticker": "EPD",
+      "name": "企业产品伙伴",
       "category": "stock",
       "market": "US",
       "sector": "能源",
-      "tv_symbol": "NYSE:BWLP",
+      "tv_symbol": "NYSE:EPD",
       "analyst": {
-        "sell_pct": null,
-        "sell_count": 0,
-        "rating_total": 0,
-        "rating_breakdown": null,
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-02",
-        "days_to_earnings": 61,
-        "earnings_is_estimate": true,
-        "target_mean": null,
-        "target_high": null,
-        "target_low": null,
-        "upside_pct": null
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 24.34,
-      "chg_pct": -0.29,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 76.5,
-        "total": 17,
-        "wins": 13,
-        "early_stops": 4
-      },
-      "short_win": {
-        "win_pct": 69.2,
-        "total": 39,
-        "wins": 27,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 24.34,
-        "stop_price": 24.636
-      }
-    },
-    {
-      "ticker": "CFG",
-      "name": "公民金融集团",
-      "category": "stock",
-      "market": "US",
-      "sector": "金融",
-      "tv_symbol": "NYSE:CFG",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 20,
-        "rating_breakdown": {
-          "strong_buy": 5,
-          "buy": 13,
-          "hold": 2,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 20
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 8,
-          "total": 8
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-01-15",
-        "days_to_earnings": 15,
-        "earnings_is_estimate": false,
-        "target_mean": 74.6579,
-        "target_high": 87.0,
-        "target_low": 60.0,
-        "upside_pct": 35.7
-      },
-      "weekly": {
-        "long": {
-          "offset": 1,
-          "week_date": "2026-12-21",
-          "last_date": "2026-12-24",
-          "is_live": false,
-          "label": "上周",
-          "tags": [
-            "support"
-          ],
-          "count": 1,
-          "win_pct": 72.2,
-          "win_total": 18,
-          "win_wins": 13
-        },
-        "short": null
-      },
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 55.0,
-      "chg_pct": -1.35,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 83.3,
-        "total": 24,
-        "wins": 20,
-        "early_stops": 4
-      },
-      "short_win": {
-        "win_pct": 67.5,
-        "total": 40,
-        "wins": 27,
-        "early_stops": 13
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "trend"
-        ],
-        "count": 1,
-        "signal_close": 55.0,
-        "stop_price": 56.0
-      }
-    },
-    {
-      "ticker": "CLS",
-      "name": "天弘科技",
-      "category": "stock",
-      "market": "US",
-      "sector": "科技硬件",
-      "tv_symbol": "NYSE:CLS",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
+        "sell_pct": 4.3,
+        "sell_count": 1,
         "rating_total": 23,
         "rating_breakdown": {
-          "strong_buy": 5,
-          "buy": 18,
-          "hold": 0,
-          "sell": 0,
+          "strong_buy": 3,
+          "buy": 7,
+          "hold": 12,
+          "sell": 1,
           "strong_sell": 0,
           "total": 23
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 4,
-          "total": 4
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 27,
-        "earnings_is_estimate": true,
-        "target_mean": 450.2887,
-        "target_high": 535.0,
-        "target_low": 340.0,
-        "upside_pct": 99.7
-      },
-      "weekly": {
-        "long": null,
-        "short": {
-          "offset": 1,
-          "week_date": "2026-12-21",
-          "last_date": "2026-12-24",
-          "is_live": false,
-          "label": "上周",
-          "tags": [
-            "support"
-          ],
-          "count": 1,
-          "win_pct": 47.4,
-          "win_total": 19,
-          "win_wins": 9
-        }
-      },
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 225.45,
-      "chg_pct": -1.4,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 66.7,
-        "total": 21,
-        "wins": 14,
-        "early_stops": 7
-      },
-      "short_win": {
-        "win_pct": 64.7,
-        "total": 34,
-        "wins": 22,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "trend"
-        ],
-        "count": 1,
-        "signal_close": 225.45,
-        "stop_price": 237.39
-      }
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "category": "stock",
-      "market": "US",
-      "sector": "加密",
-      "tv_symbol": "NASDAQ:COIN",
-      "analyst": {
-        "sell_pct": 5.1,
-        "sell_count": 2,
-        "rating_total": 39,
-        "rating_breakdown": {
-          "strong_buy": 4,
-          "buy": 22,
-          "hold": 11,
-          "sell": 1,
-          "strong_sell": 1,
-          "total": 39
-        },
-        "downgrade_90d_pct": 3.8,
-        "actions_90d": {
-          "up": 0,
-          "down": 1,
-          "other": 25,
-          "total": 26
-        },
-        "recent_downgrades": [
-          {
-            "date": "2026-11-02",
-            "firm": "Morgan Stanley",
-            "from": "Equal-Weight",
-            "to": "Underweight"
-          }
-        ],
-        "next_earnings_date": "2027-02-11",
-        "days_to_earnings": 42,
-        "earnings_is_estimate": true,
-        "target_mean": 167.0189,
-        "target_high": 280.0,
-        "target_low": 85.0,
-        "upside_pct": 79.0
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 93.3,
-      "chg_pct": -3.22,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 59.4,
-        "total": 32,
-        "wins": 19,
-        "early_stops": 13
-      },
-      "short_win": {
-        "win_pct": 68.6,
-        "total": 35,
-        "wins": 24,
-        "early_stops": 11
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "breakout"
-        ],
-        "count": 1,
-        "signal_close": 93.3,
-        "stop_price": 99.13
-      }
-    },
-    {
-      "ticker": "CROX",
-      "name": "卡骆驰",
-      "category": "stock",
-      "market": "US",
-      "sector": "消费",
-      "tv_symbol": "NASDAQ:CROX",
-      "analyst": {
-        "sell_pct": 6.7,
-        "sell_count": 1,
-        "rating_total": 15,
-        "rating_breakdown": {
-          "strong_buy": 3,
-          "buy": 5,
-          "hold": 6,
-          "sell": 1,
-          "strong_sell": 0,
-          "total": 15
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 1,
-          "down": 0,
-          "other": 3,
-          "total": 4
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-11",
-        "days_to_earnings": 42,
-        "earnings_is_estimate": true,
-        "target_mean": 166.75,
-        "target_high": 190.0,
-        "target_low": 128.0,
-        "upside_pct": 21.9
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 136.77,
-      "chg_pct": -2.99,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 77.3,
-        "total": 22,
-        "wins": 17,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 61.8,
-        "total": 34,
-        "wins": 21,
-        "early_stops": 13
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "breakout"
-        ],
-        "count": 2,
-        "signal_close": 136.77,
-        "stop_price": 143.09
-      }
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "category": "stock",
-      "market": "US",
-      "sector": "软件",
-      "tv_symbol": "NASDAQ:CRWD",
-      "analyst": {
-        "sell_pct": 2.0,
-        "sell_count": 1,
-        "rating_total": 51,
-        "rating_breakdown": {
-          "strong_buy": 8,
-          "buy": 33,
-          "hold": 9,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 51
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 1,
-          "down": 0,
-          "other": 12,
-          "total": 13
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-02",
-        "days_to_earnings": 61,
-        "earnings_is_estimate": true,
-        "target_mean": 257.894,
-        "target_high": 320.0,
-        "target_low": 174.0,
-        "upside_pct": -5.2
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 272.1,
-      "chg_pct": 3.41,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 75.0,
-        "total": 20,
-        "wins": 15,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 67.4,
-        "total": 43,
-        "wins": 29,
-        "early_stops": 14
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 272.1,
-        "stop_price": 280.66
-      }
-    },
-    {
-      "ticker": "DIOD",
-      "name": "达尔科技",
-      "category": "stock",
-      "market": "US",
-      "sector": "半导体",
-      "tv_symbol": "NASDAQ:DIOD",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 6,
-        "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 4,
-          "hold": 1,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 6
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
@@ -1591,342 +786,809 @@
           "total": 2
         },
         "recent_downgrades": [],
-        "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 40,
+        "next_earnings_date": "2027-02-02",
+        "days_to_earnings": 32,
         "earnings_is_estimate": true,
-        "target_mean": 115.1667,
-        "target_high": 192.0,
-        "target_low": 84.0,
-        "upside_pct": 43.6
+        "target_mean": 41.6667,
+        "target_high": 47.0,
+        "target_low": 38.0,
+        "upside_pct": 10.8
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 80.2,
-      "chg_pct": -0.99,
-      "bull_stack": false,
+      "last_date": "2026-12-31",
+      "last_close": 37.61,
+      "chg_pct": -1.54,
+      "bull_stack": true,
       "long_win": {
-        "win_pct": 79.3,
-        "total": 29,
-        "wins": 23,
-        "early_stops": 6
+        "win_pct": 86.4,
+        "total": 22,
+        "wins": 19,
+        "early_stops": 3
       },
       "short_win": {
-        "win_pct": 73.5,
-        "total": 34,
-        "wins": 25,
-        "early_stops": 9
+        "win_pct": 73.3,
+        "total": 30,
+        "wins": 22,
+        "early_stops": 8
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
+        "tags": [
+          "breakout"
+        ],
+        "count": 1,
+        "signal_close": 37.61,
+        "stop_price": 38.68
+      }
+    },
+    {
+      "ticker": "ETN",
+      "name": "伊顿",
+      "category": "stock",
+      "market": "US",
+      "sector": "工业",
+      "tv_symbol": "NYSE:ETN",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 28,
+        "rating_breakdown": {
+          "strong_buy": 5,
+          "buy": 15,
+          "hold": 8,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 5,
+          "total": 5
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-02",
+        "days_to_earnings": 32,
+        "earnings_is_estimate": true,
+        "target_mean": 436.4615,
+        "target_high": 556.0,
+        "target_low": 333.0,
+        "upside_pct": 34.5
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 324.49,
+      "chg_pct": -2.01,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 70.0,
+        "total": 30,
+        "wins": 21,
+        "early_stops": 9
+      },
+      "short_win": {
+        "win_pct": 65.6,
+        "total": 32,
+        "wins": 21,
+        "early_stops": 11
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 324.49,
+        "stop_price": 336.02
+      }
+    },
+    {
+      "ticker": "FCX",
+      "name": "自由港麦克莫兰",
+      "category": "stock",
+      "market": "US",
+      "sector": "材料",
+      "tv_symbol": "NYSE:FCX",
+      "analyst": {
+        "sell_pct": 4.3,
+        "sell_count": 1,
+        "rating_total": 23,
+        "rating_breakdown": {
+          "strong_buy": 7,
+          "buy": 11,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 23
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 12,
+          "total": 12
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-01-21",
+        "days_to_earnings": 20,
+        "earnings_is_estimate": true,
+        "target_mean": 73.6773,
+        "target_high": 90.0,
+        "target_low": 33.0,
+        "upside_pct": 30.9
+      },
+      "weekly": {
+        "long": {
+          "offset": 0,
+          "week_date": "2026-12-28",
+          "last_date": "2026-12-31",
+          "is_live": true,
+          "label": "本周",
+          "tags": [
+            "support",
+            "trend",
+            "breakout"
+          ],
+          "count": 3,
+          "win_pct": 80.0,
+          "win_total": 20,
+          "win_wins": 16
+        },
+        "short": null
+      },
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 56.3,
+      "chg_pct": 12.53,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 70.8,
+        "total": 24,
+        "wins": 17,
+        "early_stops": 7
+      },
+      "short_win": {
+        "win_pct": 68.4,
+        "total": 38,
+        "wins": 26,
+        "early_stops": 12
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "early"
+        ],
+        "count": 1,
+        "signal_close": 56.3,
+        "stop_price": 57.5
+      }
+    },
+    {
+      "ticker": "FSLY",
+      "name": "Fastly",
+      "category": "stock",
+      "market": "US",
+      "sector": "软件",
+      "tv_symbol": "NASDAQ:FSLY",
+      "analyst": {
+        "sell_pct": 8.3,
+        "sell_count": 1,
+        "rating_total": 12,
+        "rating_breakdown": {
+          "strong_buy": 1,
+          "buy": 4,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 12
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 1,
+          "down": 0,
+          "other": 5,
+          "total": 6
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-10",
+        "days_to_earnings": 40,
+        "earnings_is_estimate": true,
+        "target_mean": 24.2,
+        "target_high": 35.0,
+        "target_low": 17.0,
+        "upside_pct": 15.6
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 20.94,
+      "chg_pct": -3.37,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 81.8,
+        "total": 22,
+        "wins": 18,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 78.4,
+        "total": 37,
+        "wins": 29,
+        "early_stops": 8
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "early"
+        ],
+        "count": 1,
+        "signal_close": 20.94,
+        "stop_price": 22.6
+      }
+    },
+    {
+      "ticker": "FTAI",
+      "name": "FTAI Aviation",
+      "category": "stock",
+      "market": "US",
+      "sector": "工业",
+      "tv_symbol": "NASDAQ:FTAI",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 12,
+        "rating_breakdown": {
+          "strong_buy": 4,
+          "buy": 8,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 4,
+          "total": 4
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-24",
+        "days_to_earnings": 54,
+        "earnings_is_estimate": true,
+        "target_mean": 326.75,
+        "target_high": 481.0,
+        "target_low": 250.0,
+        "upside_pct": 80.2
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 181.34,
+      "chg_pct": -6.2,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 90.5,
+        "total": 21,
+        "wins": 19,
+        "early_stops": 2
+      },
+      "short_win": {
+        "win_pct": 65.8,
+        "total": 38,
+        "wins": 25,
+        "early_stops": 13
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 181.34,
+        "stop_price": 205.108
+      }
+    },
+    {
+      "ticker": "FTNT",
+      "name": "飞塔信息",
+      "category": "stock",
+      "market": "US",
+      "sector": "软件",
+      "tv_symbol": "NASDAQ:FTNT",
+      "analyst": {
+        "sell_pct": 13.6,
+        "sell_count": 6,
+        "rating_total": 44,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 6,
+          "hold": 29,
+          "sell": 4,
+          "strong_sell": 2,
+          "total": 44
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 24,
+          "total": 24
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-04",
+        "days_to_earnings": 34,
+        "earnings_is_estimate": true,
+        "target_mean": 154.5208,
+        "target_high": 240.0,
+        "target_low": 110.0,
+        "upside_pct": -27.7
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 213.67,
+      "chg_pct": -0.54,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 85.7,
+        "total": 28,
+        "wins": 24,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 79.4,
+        "total": 34,
+        "wins": 27,
+        "early_stops": 7
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "early"
+        ],
+        "count": 1,
+        "signal_close": 213.67,
+        "stop_price": 219.0
+      }
+    },
+    {
+      "ticker": "HOOD",
+      "name": "罗宾汉",
+      "category": "stock",
+      "market": "US",
+      "sector": "金融",
+      "tv_symbol": "NASDAQ:HOOD",
+      "analyst": {
+        "sell_pct": 2.9,
+        "sell_count": 1,
+        "rating_total": 34,
+        "rating_breakdown": {
+          "strong_buy": 6,
+          "buy": 20,
+          "hold": 7,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 34
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 22,
+          "total": 22
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-10",
+        "days_to_earnings": 40,
+        "earnings_is_estimate": true,
+        "target_mean": 114.7209,
+        "target_high": 170.0,
+        "target_low": 59.0,
+        "upside_pct": 64.0
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 69.96,
+      "chg_pct": -0.46,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 61.5,
+        "total": 26,
+        "wins": 16,
+        "early_stops": 10
+      },
+      "short_win": {
+        "win_pct": 60.7,
+        "total": 28,
+        "wins": 17,
+        "early_stops": 11
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
         "tags": [
           "trend"
         ],
         "count": 1,
-        "signal_close": 80.2,
-        "stop_price": 82.73
+        "signal_close": 69.96,
+        "stop_price": 74.69
       }
     },
     {
-      "ticker": "ENPH",
-      "name": "Enphase 能源",
+      "ticker": "IHG",
+      "name": "洲际酒店集团",
       "category": "stock",
       "market": "US",
-      "sector": "科技硬件",
-      "tv_symbol": "NASDAQ:ENPH",
+      "sector": "消费",
+      "tv_symbol": "NYSE:IHG",
       "analyst": {
-        "sell_pct": 6.9,
-        "sell_count": 2,
-        "rating_total": 29,
+        "sell_pct": 50.0,
+        "sell_count": 3,
+        "rating_total": 6,
         "rating_breakdown": {
-          "strong_buy": 3,
-          "buy": 7,
-          "hold": 17,
-          "sell": 1,
+          "strong_buy": 0,
+          "buy": 2,
+          "hold": 1,
+          "sell": 2,
           "strong_sell": 1,
-          "total": 29
+          "total": 6
         },
-        "downgrade_90d_pct": 5.6,
-        "actions_90d": {
-          "up": 0,
-          "down": 1,
-          "other": 17,
-          "total": 18
-        },
-        "recent_downgrades": [
-          {
-            "date": "2026-10-28",
-            "firm": "Oppenheimer",
-            "from": "Outperform",
-            "to": "Perform"
-          }
-        ],
-        "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 33,
-        "earnings_is_estimate": true,
-        "target_mean": 38.0588,
-        "target_high": 212.0,
-        "target_low": 16.0,
-        "upside_pct": 76.0
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-23",
+        "days_to_earnings": 53,
+        "earnings_is_estimate": false,
+        "target_mean": 162.25,
+        "target_high": 215.0,
+        "target_low": 125.0,
+        "upside_pct": -5.0
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 21.63,
-      "chg_pct": -2.22,
+      "last_date": "2026-12-31",
+      "last_close": 170.78,
+      "chg_pct": -1.77,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 57.7,
-        "total": 26,
-        "wins": 15,
-        "early_stops": 11
-      },
-      "short_win": {
-        "win_pct": 57.6,
-        "total": 33,
-        "wins": 19,
-        "early_stops": 14
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "trend",
-          "pullback"
-        ],
-        "count": 3,
-        "signal_close": 21.63,
-        "stop_price": 23.02
-      }
-    },
-    {
-      "ticker": "HIVE",
-      "name": "HIVE 数字科技",
-      "category": "stock",
-      "market": "US",
-      "sector": "加密",
-      "tv_symbol": "NASDAQ:HIVE",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 9,
-        "rating_breakdown": {
-          "strong_buy": 0,
-          "buy": 8,
-          "hold": 1,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 9
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 6,
-          "total": 6
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-15",
-        "days_to_earnings": 46,
-        "earnings_is_estimate": true,
-        "target_mean": 4.9333,
-        "target_high": 7.0,
-        "target_low": 2.0,
-        "upside_pct": 235.6
-      },
-      "weekly": {
-        "long": null,
-        "short": {
-          "offset": 0,
-          "week_date": "2026-12-28",
-          "last_date": "2026-12-30",
-          "is_live": true,
-          "label": "本周",
-          "tags": [
-            "support"
-          ],
-          "count": 1,
-          "win_pct": 68.8,
-          "win_total": 16,
-          "win_wins": 11
-        }
-      },
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 1.47,
-      "chg_pct": -6.96,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 89.7,
-        "total": 29,
-        "wins": 26,
+        "win_pct": 81.2,
+        "total": 16,
+        "wins": 13,
         "early_stops": 3
       },
       "short_win": {
-        "win_pct": 57.1,
-        "total": 35,
-        "wins": 20,
-        "early_stops": 15
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "trend"
-        ],
-        "count": 2,
-        "signal_close": 1.47,
-        "stop_price": 1.7
-      }
-    },
-    {
-      "ticker": "HUT",
-      "name": "Hut 8",
-      "category": "stock",
-      "market": "US",
-      "sector": "加密",
-      "tv_symbol": "NASDAQ:HUT",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 26,
-        "rating_breakdown": {
-          "strong_buy": 6,
-          "buy": 19,
-          "hold": 1,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 26
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 13,
-          "total": 13
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 56,
-        "earnings_is_estimate": true,
-        "target_mean": 121.1923,
-        "target_high": 191.0,
-        "target_low": 77.0,
-        "upside_pct": 127.2
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 53.35,
-      "chg_pct": -7.19,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 72.0,
-        "total": 25,
-        "wins": 18,
-        "early_stops": 7
-      },
-      "short_win": {
-        "win_pct": 66.7,
-        "total": 30,
-        "wins": 20,
+        "win_pct": 73.7,
+        "total": 38,
+        "wins": 28,
         "early_stops": 10
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "support"
+          "support",
+          "breakout",
+          "pullback"
         ],
-        "count": 1,
-        "signal_close": 53.35,
-        "stop_price": 60.88
+        "count": 3,
+        "signal_close": 170.78,
+        "stop_price": 174.27
       }
     },
     {
-      "ticker": "HXL",
-      "name": "赫氏",
+      "ticker": "JCI",
+      "name": "江森自控",
       "category": "stock",
       "market": "US",
       "sector": "工业",
-      "tv_symbol": "NYSE:HXL",
+      "tv_symbol": "NYSE:JCI",
       "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 18,
+        "sell_pct": 4.3,
+        "sell_count": 1,
+        "rating_total": 23,
         "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 5,
-          "hold": 11,
+          "strong_buy": 1,
+          "buy": 12,
+          "hold": 9,
           "sell": 0,
-          "strong_sell": 0,
-          "total": 18
+          "strong_sell": 1,
+          "total": 23
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
-          "up": 1,
+          "up": 0,
           "down": 0,
-          "other": 6,
-          "total": 7
+          "other": 9,
+          "total": 9
         },
         "recent_downgrades": [],
-        "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 27,
-        "earnings_is_estimate": true,
-        "target_mean": 96.5625,
-        "target_high": 120.0,
-        "target_low": 82.0,
-        "upside_pct": 17.0
+        "next_earnings_date": "2027-01-26",
+        "days_to_earnings": 25,
+        "earnings_is_estimate": false,
+        "target_mean": 168.5238,
+        "target_high": 199.0,
+        "target_low": 130.0,
+        "upside_pct": 21.2
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 82.5,
-      "chg_pct": 1.21,
-      "bull_stack": true,
+      "last_date": "2026-12-31",
+      "last_close": 139.02,
+      "chg_pct": -1.77,
+      "bull_stack": false,
       "long_win": {
-        "win_pct": 60.6,
-        "total": 33,
-        "wins": 20,
-        "early_stops": 13
+        "win_pct": 67.9,
+        "total": 28,
+        "wins": 19,
+        "early_stops": 9
       },
       "short_win": {
-        "win_pct": 61.5,
-        "total": 39,
-        "wins": 24,
-        "early_stops": 15
+        "win_pct": 66.7,
+        "total": 33,
+        "wins": 22,
+        "early_stops": 11
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "early"
+          "support"
         ],
         "count": 1,
-        "signal_close": 82.5,
-        "stop_price": 84.24
+        "signal_close": 139.02,
+        "stop_price": 142.49
       }
     },
     {
-      "ticker": "KB",
-      "name": "KB金融集团",
+      "ticker": "LLY",
+      "name": "礼来",
       "category": "stock",
       "market": "US",
-      "sector": "金融",
-      "tv_symbol": "NYSE:KB",
+      "sector": "医疗",
+      "tv_symbol": "NYSE:LLY",
+      "analyst": {
+        "sell_pct": 6.2,
+        "sell_count": 2,
+        "rating_total": 32,
+        "rating_breakdown": {
+          "strong_buy": 5,
+          "buy": 21,
+          "hold": 4,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 32
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 15,
+          "total": 15
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-03",
+        "days_to_earnings": 33,
+        "earnings_is_estimate": true,
+        "target_mean": 1531.4257,
+        "target_high": 1795.0,
+        "target_low": 960.0,
+        "upside_pct": 15.4
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 1326.73,
+      "chg_pct": -0.93,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 78.9,
+        "total": 19,
+        "wins": 15,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 62.2,
+        "total": 37,
+        "wins": 23,
+        "early_stops": 14
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 1326.73,
+        "stop_price": 1361.86
+      }
+    },
+    {
+      "ticker": "LNG",
+      "name": "切尼尔能源",
+      "category": "stock",
+      "market": "US",
+      "sector": "能源",
+      "tv_symbol": "NYSE:LNG",
+      "analyst": {
+        "sell_pct": 4.5,
+        "sell_count": 1,
+        "rating_total": 22,
+        "rating_breakdown": {
+          "strong_buy": 4,
+          "buy": 14,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 22
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 10,
+          "total": 10
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-25",
+        "days_to_earnings": 55,
+        "earnings_is_estimate": true,
+        "target_mean": 343.9,
+        "target_high": 375.0,
+        "target_low": 275.0,
+        "upside_pct": 10.3
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 311.78,
+      "chg_pct": -1.91,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 73.3,
+        "total": 30,
+        "wins": 22,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 67.9,
+        "total": 28,
+        "wins": 19,
+        "early_stops": 9
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 311.78,
+        "stop_price": 321.0
+      }
+    },
+    {
+      "ticker": "LYV",
+      "name": "Live Nation 娱乐",
+      "category": "stock",
+      "market": "US",
+      "sector": "通信传媒",
+      "tv_symbol": "NYSE:LYV",
+      "analyst": {
+        "sell_pct": 8.0,
+        "sell_count": 2,
+        "rating_total": 25,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 17,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 25
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 7,
+          "total": 7
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-18",
+        "days_to_earnings": 48,
+        "earnings_is_estimate": true,
+        "target_mean": 204.3333,
+        "target_high": 221.0,
+        "target_low": 145.0,
+        "upside_pct": 9.4
+      },
+      "weekly": {
+        "long": null,
+        "short": {
+          "offset": 0,
+          "week_date": "2026-12-28",
+          "last_date": "2026-12-31",
+          "is_live": true,
+          "label": "本周",
+          "tags": [
+            "breakout"
+          ],
+          "count": 1,
+          "win_pct": 53.8,
+          "win_total": 26,
+          "win_wins": 14
+        }
+      },
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 186.73,
+      "chg_pct": -3.34,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 85.7,
+        "total": 21,
+        "wins": 18,
+        "early_stops": 3
+      },
+      "short_win": {
+        "win_pct": 64.9,
+        "total": 37,
+        "wins": 24,
+        "early_stops": 13
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "breakout"
+        ],
+        "count": 1,
+        "signal_close": 186.73,
+        "stop_price": 196.85
+      }
+    },
+    {
+      "ticker": "NLST",
+      "name": "Netlist",
+      "category": "stock",
+      "market": "US",
+      "sector": "科技硬件",
+      "tv_symbol": "OTC:NLST",
       "analyst": {
         "sell_pct": 0.0,
         "sell_count": 0,
@@ -1942,181 +1604,377 @@
         "downgrade_90d_pct": null,
         "actions_90d": null,
         "recent_downgrades": [],
-        "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 35,
+        "next_earnings_date": "2027-03-02",
+        "days_to_earnings": 60,
         "earnings_is_estimate": true,
-        "target_mean": 167.8785,
-        "target_high": 167.8785,
-        "target_low": 167.8785,
-        "upside_pct": 57.5
+        "target_mean": 15.0,
+        "target_high": 15.0,
+        "target_low": 15.0,
+        "upside_pct": 131.5
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 106.56,
-      "chg_pct": -1.23,
-      "bull_stack": false,
+      "last_date": "2026-12-31",
+      "last_close": 6.48,
+      "chg_pct": -2.99,
+      "bull_stack": true,
       "long_win": {
-        "win_pct": 75.0,
-        "total": 12,
-        "wins": 9,
-        "early_stops": 3
+        "win_pct": 71.4,
+        "total": 21,
+        "wins": 15,
+        "early_stops": 6
       },
       "short_win": {
-        "win_pct": 59.5,
-        "total": 37,
-        "wins": 22,
-        "early_stops": 15
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "trend"
-        ],
-        "count": 1,
-        "signal_close": 106.56,
-        "stop_price": 108.78
-      }
-    },
-    {
-      "ticker": "LAND",
-      "name": "Gladstone Land",
-      "category": "stock",
-      "market": "US",
-      "sector": "地产",
-      "tv_symbol": "NASDAQ:LAND",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 5,
-        "rating_breakdown": {
-          "strong_buy": 0,
-          "buy": 1,
-          "hold": 4,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 5
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 55,
-        "earnings_is_estimate": true,
-        "target_mean": 8.1667,
-        "target_high": 9.0,
-        "target_low": 7.5,
-        "upside_pct": 35.0
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 6.05,
-      "chg_pct": -2.58,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 51.6,
-        "total": 31,
-        "wins": 16,
-        "early_stops": 15
-      },
-      "short_win": {
-        "win_pct": 64.0,
-        "total": 25,
-        "wins": 16,
+        "win_pct": 67.9,
+        "total": 28,
+        "wins": 19,
         "early_stops": 9
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "support",
-          "trend",
-          "pullback"
+          "early"
         ],
-        "count": 3,
-        "signal_close": 6.05,
-        "stop_price": 6.345
+        "count": 1,
+        "signal_close": 6.48,
+        "stop_price": 6.85
       }
     },
     {
-      "ticker": "LRCX",
-      "name": "泛林集团",
+      "ticker": "PENG",
+      "name": "Penguin Solutions",
       "category": "stock",
       "market": "US",
-      "sector": "半导体",
-      "tv_symbol": "NASDAQ:LRCX",
+      "sector": "软件",
+      "tv_symbol": "NASDAQ:PENG",
+      "analyst": {
+        "sell_pct": 12.5,
+        "sell_count": 1,
+        "rating_total": 8,
+        "rating_breakdown": {
+          "strong_buy": 2,
+          "buy": 5,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 8
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 5,
+          "total": 5
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-01-05",
+        "days_to_earnings": 4,
+        "earnings_is_estimate": false,
+        "target_mean": 85.625,
+        "target_high": 100.0,
+        "target_low": 60.0,
+        "upside_pct": 137.2
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 36.1,
+      "chg_pct": -2.8,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 63.6,
+        "total": 22,
+        "wins": 14,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 71.4,
+        "total": 35,
+        "wins": 25,
+        "early_stops": 10
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 36.1,
+        "stop_price": 39.43
+      }
+    },
+    {
+      "ticker": "ROK",
+      "name": "罗克韦尔自动化",
+      "category": "stock",
+      "market": "US",
+      "sector": "工业",
+      "tv_symbol": "NYSE:ROK",
+      "analyst": {
+        "sell_pct": 7.1,
+        "sell_count": 2,
+        "rating_total": 28,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 9,
+          "hold": 14,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 28
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 4,
+          "total": 4
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-04",
+        "days_to_earnings": 34,
+        "earnings_is_estimate": true,
+        "target_mean": 441.4,
+        "target_high": 510.0,
+        "target_low": 295.0,
+        "upside_pct": 13.0
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 390.72,
+      "chg_pct": -1.83,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 85.4,
+        "total": 41,
+        "wins": 35,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 65.5,
+        "total": 29,
+        "wins": 19,
+        "early_stops": 10
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "trend"
+        ],
+        "count": 1,
+        "signal_close": 390.72,
+        "stop_price": 405.04
+      }
+    },
+    {
+      "ticker": "RYCEY",
+      "name": "罗尔斯罗伊斯ADR",
+      "category": "stock",
+      "market": "US",
+      "sector": "工业",
+      "tv_symbol": "OTC:RYCEY",
       "analyst": {
         "sell_pct": 0.0,
         "sell_count": 0,
-        "rating_total": 34,
+        "rating_total": 3,
         "rating_breakdown": {
-          "strong_buy": 5,
-          "buy": 25,
-          "hold": 4,
+          "strong_buy": 1,
+          "buy": 1,
+          "hold": 1,
           "sell": 0,
           "strong_sell": 0,
+          "total": 3
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-25",
+        "days_to_earnings": 55,
+        "earnings_is_estimate": false,
+        "target_mean": 22.28,
+        "target_high": 23.4,
+        "target_low": 21.64,
+        "upside_pct": 20.8
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 18.45,
+      "chg_pct": -2.48,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 73.3,
+        "total": 15,
+        "wins": 11,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 46.2,
+        "total": 39,
+        "wins": 18,
+        "early_stops": 21
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "breakout"
+        ],
+        "count": 1,
+        "signal_close": 18.45,
+        "stop_price": 19.13
+      }
+    },
+    {
+      "ticker": "S",
+      "name": "SentinelOne",
+      "category": "stock",
+      "market": "US",
+      "sector": "软件",
+      "tv_symbol": "NYSE:S",
+      "analyst": {
+        "sell_pct": 2.9,
+        "sell_count": 1,
+        "rating_total": 34,
+        "rating_breakdown": {
+          "strong_buy": 3,
+          "buy": 15,
+          "hold": 15,
+          "sell": 0,
+          "strong_sell": 1,
           "total": 34
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 8,
-          "total": 8
+          "other": 4,
+          "total": 4
         },
         "recent_downgrades": [],
-        "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 27,
+        "next_earnings_date": "2027-03-11",
+        "days_to_earnings": 69,
         "earnings_is_estimate": true,
-        "target_mean": 327.2333,
-        "target_high": 435.0,
-        "target_low": 204.0,
-        "upside_pct": 86.1
+        "target_mean": 32.8,
+        "target_high": 40.0,
+        "target_low": 20.0,
+        "upside_pct": -16.5
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 175.84,
-      "chg_pct": -2.97,
-      "bull_stack": false,
+      "last_date": "2026-12-31",
+      "last_close": 39.29,
+      "chg_pct": -0.3,
+      "bull_stack": true,
       "long_win": {
-        "win_pct": 50.0,
-        "total": 14,
-        "wins": 7,
-        "early_stops": 7
+        "win_pct": 63.3,
+        "total": 30,
+        "wins": 19,
+        "early_stops": 11
       },
       "short_win": {
-        "win_pct": 69.2,
-        "total": 39,
-        "wins": 27,
+        "win_pct": 68.4,
+        "total": 38,
+        "wins": 26,
         "early_stops": 12
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "support"
+          "early"
         ],
         "count": 1,
-        "signal_close": 175.84,
-        "stop_price": 186.75
+        "signal_close": 39.29,
+        "stop_price": 41.23
       }
     },
     {
-      "ticker": "MFG",
-      "name": "瑞穗金融",
+      "ticker": "SCCO",
+      "name": "南方铜业",
       "category": "stock",
       "market": "US",
-      "sector": "金融",
-      "tv_symbol": "NYSE:MFG",
+      "sector": "材料",
+      "tv_symbol": "NYSE:SCCO",
+      "analyst": {
+        "sell_pct": 50.0,
+        "sell_count": 9,
+        "rating_total": 18,
+        "rating_breakdown": {
+          "strong_buy": 0,
+          "buy": 1,
+          "hold": 8,
+          "sell": 4,
+          "strong_sell": 5,
+          "total": 18
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 1,
+          "down": 0,
+          "other": 5,
+          "total": 6
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-02",
+        "days_to_earnings": 32,
+        "earnings_is_estimate": true,
+        "target_mean": 168.9134,
+        "target_high": 235.0,
+        "target_low": 143.4791,
+        "upside_pct": 15.8
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 145.92,
+      "chg_pct": 4.53,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 62.5,
+        "total": 24,
+        "wins": 15,
+        "early_stops": 9
+      },
+      "short_win": {
+        "win_pct": 76.6,
+        "total": 47,
+        "wins": 36,
+        "early_stops": 11
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "early"
+        ],
+        "count": 1,
+        "signal_close": 145.92,
+        "stop_price": 151.41
+      }
+    },
+    {
+      "ticker": "SMERY",
+      "name": "西门子能源ADR",
+      "category": "stock",
+      "market": "US",
+      "sector": "能源",
+      "tv_symbol": "OTC:SMERY",
       "analyst": {
         "sell_pct": 0.0,
         "sell_count": 0,
@@ -2132,136 +1990,130 @@
         "downgrade_90d_pct": null,
         "actions_90d": null,
         "recent_downgrades": [],
-        "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 33,
+        "next_earnings_date": null,
+        "days_to_earnings": null,
         "earnings_is_estimate": false,
-        "target_mean": 11.6362,
-        "target_high": 13.0725,
-        "target_low": 10.2,
-        "upside_pct": 25.0
+        "target_mean": 48.25,
+        "target_high": 56.0,
+        "target_low": 40.5,
+        "upside_pct": 66.1
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 9.31,
-      "chg_pct": -0.64,
-      "bull_stack": false,
+      "last_date": "2026-12-31",
+      "last_close": 29.05,
+      "chg_pct": -1.22,
+      "bull_stack": true,
       "long_win": {
-        "win_pct": 76.9,
-        "total": 13,
-        "wins": 10,
-        "early_stops": 3
+        "win_pct": 77.8,
+        "total": 9,
+        "wins": 7,
+        "early_stops": 2
       },
       "short_win": {
-        "win_pct": 52.6,
-        "total": 38,
-        "wins": 20,
-        "early_stops": 18
+        "win_pct": 55.2,
+        "total": 29,
+        "wins": 16,
+        "early_stops": 13
       },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
-          "support"
+          "support",
+          "early"
         ],
-        "count": 1,
-        "signal_close": 9.31,
-        "stop_price": 9.42
+        "count": 2,
+        "signal_close": 29.05,
+        "stop_price": 30.6
       }
     },
     {
-      "ticker": "NEM",
-      "name": "纽蒙特",
+      "ticker": "TSLA",
+      "name": "特斯拉",
       "category": "stock",
       "market": "US",
-      "sector": "材料",
-      "tv_symbol": "NYSE:NEM",
+      "sector": "消费",
+      "tv_symbol": "NASDAQ:TSLA",
       "analyst": {
-        "sell_pct": 6.7,
-        "sell_count": 1,
-        "rating_total": 15,
+        "sell_pct": 6.4,
+        "sell_count": 3,
+        "rating_total": 47,
         "rating_breakdown": {
-          "strong_buy": 4,
-          "buy": 9,
-          "hold": 1,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 15
+          "strong_buy": 6,
+          "buy": 15,
+          "hold": 23,
+          "sell": 1,
+          "strong_sell": 2,
+          "total": 47
         },
-        "downgrade_90d_pct": 25.0,
+        "downgrade_90d_pct": 0.0,
         "actions_90d": {
-          "up": 0,
-          "down": 1,
-          "other": 3,
-          "total": 4
+          "up": 3,
+          "down": 0,
+          "other": 18,
+          "total": 21
         },
-        "recent_downgrades": [
-          {
-            "date": "2026-10-22",
-            "firm": "Freedom Broker",
-            "from": "Buy",
-            "to": "Hold"
-          }
-        ],
-        "next_earnings_date": "2027-02-18",
-        "days_to_earnings": 49,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-01-27",
+        "days_to_earnings": 26,
         "earnings_is_estimate": true,
-        "target_mean": 131.9857,
-        "target_high": 165.0,
-        "target_low": 70.0,
-        "upside_pct": 26.0
+        "target_mean": 407.3733,
+        "target_high": 600.0,
+        "target_low": 128.11,
+        "upside_pct": 4.5
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 104.77,
-      "chg_pct": -1.5,
+      "last_date": "2026-12-31",
+      "last_close": 389.99,
+      "chg_pct": 0.63,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 58.3,
-        "total": 24,
-        "wins": 14,
-        "early_stops": 10
+        "win_pct": 73.9,
+        "total": 23,
+        "wins": 17,
+        "early_stops": 6
       },
       "short_win": {
-        "win_pct": 60.0,
-        "total": 40,
-        "wins": 24,
-        "early_stops": 16
+        "win_pct": 76.5,
+        "total": 34,
+        "wins": 26,
+        "early_stops": 8
       },
-      "long_recent": null,
-      "short_recent": {
+      "long_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
           "support"
         ],
         "count": 1,
-        "signal_close": 104.77,
-        "stop_price": 108.28
-      }
+        "signal_close": 389.99,
+        "stop_price": 382.33
+      },
+      "short_recent": null
     },
     {
-      "ticker": "NU",
-      "name": "Nu Holdings",
+      "ticker": "UAA",
+      "name": "安德玛 -A",
       "category": "stock",
       "market": "US",
-      "sector": "金融",
-      "tv_symbol": "NYSE:NU",
+      "sector": "消费",
+      "tv_symbol": "NYSE:UAA",
       "analyst": {
-        "sell_pct": 4.3,
-        "sell_count": 1,
-        "rating_total": 23,
+        "sell_pct": 15.4,
+        "sell_count": 4,
+        "rating_total": 26,
         "rating_breakdown": {
-          "strong_buy": 5,
-          "buy": 14,
-          "hold": 3,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 23
+          "strong_buy": 0,
+          "buy": 4,
+          "hold": 18,
+          "sell": 2,
+          "strong_sell": 2,
+          "total": 26
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
@@ -2271,924 +2123,220 @@
           "total": 2
         },
         "recent_downgrades": [],
-        "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 55,
+        "next_earnings_date": "2027-02-04",
+        "days_to_earnings": 34,
         "earnings_is_estimate": true,
-        "target_mean": 17.1913,
-        "target_high": 23.0,
-        "target_low": 11.0,
-        "upside_pct": 34.2
+        "target_mean": 6.1333,
+        "target_high": 12.0,
+        "target_low": 4.0,
+        "upside_pct": 46.0
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 12.81,
-      "chg_pct": -1.61,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 73.9,
-        "total": 23,
-        "wins": 17,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 65.9,
-        "total": 44,
-        "wins": 29,
-        "early_stops": 15
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "trend"
-        ],
-        "count": 1,
-        "signal_close": 12.81,
-        "stop_price": 13.335
-      }
-    },
-    {
-      "ticker": "NUE",
-      "name": "纽柯钢铁",
-      "category": "stock",
-      "market": "US",
-      "sector": "材料",
-      "tv_symbol": "NYSE:NUE",
-      "analyst": {
-        "sell_pct": 5.9,
-        "sell_count": 1,
-        "rating_total": 17,
-        "rating_breakdown": {
-          "strong_buy": 4,
-          "buy": 12,
-          "hold": 0,
-          "sell": 1,
-          "strong_sell": 0,
-          "total": 17
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 1,
-          "down": 0,
-          "other": 8,
-          "total": 9
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 27,
-        "earnings_is_estimate": false,
-        "target_mean": 306.1875,
-        "target_high": 345.0,
-        "target_low": 226.0,
-        "upside_pct": 10.1
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 278.15,
-      "chg_pct": -2.01,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 76.0,
-        "total": 25,
-        "wins": 19,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 68.4,
-        "total": 38,
-        "wins": 26,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 278.15,
-        "stop_price": 284.23
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "name": "英伟达",
-      "category": "stock",
-      "market": "US",
-      "sector": "半导体",
-      "tv_symbol": "NASDAQ:NVDA",
-      "analyst": {
-        "sell_pct": 3.1,
-        "sell_count": 2,
-        "rating_total": 65,
-        "rating_breakdown": {
-          "strong_buy": 11,
-          "buy": 40,
-          "hold": 12,
-          "sell": 2,
-          "strong_sell": 0,
-          "total": 65
-        },
-        "downgrade_90d_pct": 34.6,
-        "actions_90d": {
-          "up": 0,
-          "down": 9,
-          "other": 17,
-          "total": 26
-        },
-        "recent_downgrades": [
-          {
-            "date": "2026-11-12",
-            "firm": "Melius Research",
-            "from": "Buy",
-            "to": "Hold"
-          },
-          {
-            "date": "2026-11-12",
-            "firm": "Craig-Hallum",
-            "from": "Buy",
-            "to": "Hold"
-          },
-          {
-            "date": "2026-11-12",
-            "firm": "StoneX",
-            "from": "Buy",
-            "to": "Hold"
-          },
-          {
-            "date": "2026-11-12",
-            "firm": "William Blair",
-            "from": "Outperform",
-            "to": "Market Perform"
-          }
-        ],
-        "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 55,
-        "earnings_is_estimate": true,
-        "target_mean": 231.9024,
-        "target_high": 360.0,
-        "target_low": 135.0,
-        "upside_pct": 69.7
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 136.67,
-      "chg_pct": -2.46,
+      "last_date": "2026-12-31",
+      "last_close": 4.2,
+      "chg_pct": -5.41,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 100.0,
-        "total": 25,
-        "wins": 25,
-        "early_stops": 0
-      },
-      "short_win": {
         "win_pct": 71.0,
         "total": 31,
         "wins": 22,
         "early_stops": 9
       },
+      "short_win": {
+        "win_pct": 76.9,
+        "total": 39,
+        "wins": 30,
+        "early_stops": 9
+      },
       "long_recent": null,
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
           "support",
           "trend",
-          "pullback"
-        ],
-        "count": 3,
-        "signal_close": 136.67,
-        "stop_price": 143.15
-      }
-    },
-    {
-      "ticker": "OKTA",
-      "name": "Okta",
-      "category": "stock",
-      "market": "US",
-      "sector": "软件",
-      "tv_symbol": "NASDAQ:OKTA",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 43,
-        "rating_breakdown": {
-          "strong_buy": 9,
-          "buy": 25,
-          "hold": 9,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 43
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 3,
-          "total": 3
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-03",
-        "days_to_earnings": 62,
-        "earnings_is_estimate": true,
-        "target_mean": 227.5669,
-        "target_high": 260.0,
-        "target_low": 177.0,
-        "upside_pct": -10.4
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 254.05,
-      "chg_pct": 4.76,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 79.2,
-        "total": 24,
-        "wins": 19,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 75.0,
-        "total": 36,
-        "wins": 27,
-        "early_stops": 9
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 254.05,
-        "stop_price": 264.0
-      }
-    },
-    {
-      "ticker": "PSX",
-      "name": "菲利普斯 66",
-      "category": "stock",
-      "market": "US",
-      "sector": "能源",
-      "tv_symbol": "NYSE:PSX",
-      "analyst": {
-        "sell_pct": 4.5,
-        "sell_count": 1,
-        "rating_total": 22,
-        "rating_breakdown": {
-          "strong_buy": 4,
-          "buy": 10,
-          "hold": 7,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 22
-        },
-        "downgrade_90d_pct": 9.1,
-        "actions_90d": {
-          "up": 1,
-          "down": 1,
-          "other": 9,
-          "total": 11
-        },
-        "recent_downgrades": [
-          {
-            "date": "2026-10-08",
-            "firm": "Mizuho",
-            "from": "Outperform",
-            "to": "Neutral"
-          }
-        ],
-        "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 33,
-        "earnings_is_estimate": false,
-        "target_mean": 282.2169,
-        "target_high": 346.0,
-        "target_low": 188.0,
-        "upside_pct": 8.5
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 260.14,
-      "chg_pct": -0.65,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 77.3,
-        "total": 22,
-        "wins": 17,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 72.2,
-        "total": 36,
-        "wins": 26,
-        "early_stops": 10
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 260.14,
-        "stop_price": 262.47
-      }
-    },
-    {
-      "ticker": "RIG",
-      "name": "越洋钻探",
-      "category": "stock",
-      "market": "US",
-      "sector": "能源",
-      "tv_symbol": "NYSE:RIG",
-      "analyst": {
-        "sell_pct": 13.3,
-        "sell_count": 2,
-        "rating_total": 15,
-        "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 5,
-          "hold": 7,
-          "sell": 0,
-          "strong_sell": 2,
-          "total": 15
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 1,
-          "total": 1
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-18",
-        "days_to_earnings": 49,
-        "earnings_is_estimate": true,
-        "target_mean": 6.5143,
-        "target_high": 10.0,
-        "target_low": 4.5,
-        "upside_pct": 40.4
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 4.64,
-      "chg_pct": -3.13,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 72.7,
-        "total": 22,
-        "wins": 16,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 67.6,
-        "total": 37,
-        "wins": 25,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 4.64,
-        "stop_price": 4.93
-      }
-    },
-    {
-      "ticker": "RNMBY",
-      "name": "莱茵金属ADR",
-      "category": "stock",
-      "market": "US",
-      "sector": "工业",
-      "tv_symbol": "OTC:RNMBY",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 1,
-        "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 0,
-          "hold": 0,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 1
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": null,
-        "days_to_earnings": null,
-        "earnings_is_estimate": false,
-        "target_mean": 252.069,
-        "target_high": 252.069,
-        "target_low": 252.069,
-        "upside_pct": 37.7
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 183.11,
-      "chg_pct": -0.01,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 60.0,
-        "total": 15,
-        "wins": 9,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 70.0,
-        "total": 30,
-        "wins": 21,
-        "early_stops": 9
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 183.11,
-        "stop_price": 186.9
-      }
-    },
-    {
-      "ticker": "RVTY",
-      "name": "Revvity",
-      "category": "stock",
-      "market": "US",
-      "sector": "医疗",
-      "tv_symbol": "NYSE:RVTY",
-      "analyst": {
-        "sell_pct": 5.3,
-        "sell_count": 1,
-        "rating_total": 19,
-        "rating_breakdown": {
-          "strong_buy": 0,
-          "buy": 6,
-          "hold": 12,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 19
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 8,
-          "total": 8
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-01",
-        "days_to_earnings": 32,
-        "earnings_is_estimate": true,
-        "target_mean": 168.4375,
-        "target_high": 200.0,
-        "target_low": 122.0,
-        "upside_pct": 7.9
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 156.12,
-      "chg_pct": -1.24,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 80.8,
-        "total": 26,
-        "wins": 21,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 77.8,
-        "total": 36,
-        "wins": 28,
-        "early_stops": 8
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support",
-          "trend"
-        ],
-        "count": 2,
-        "signal_close": 156.12,
-        "stop_price": 160.0
-      }
-    },
-    {
-      "ticker": "SMFG",
-      "name": "三井住友金融",
-      "category": "stock",
-      "market": "US",
-      "sector": "金融",
-      "tv_symbol": "NYSE:SMFG",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 1,
-        "rating_breakdown": {
-          "strong_buy": 0,
-          "buy": 1,
-          "hold": 0,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 1
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 28,
-        "earnings_is_estimate": true,
-        "target_mean": null,
-        "target_high": null,
-        "target_low": null,
-        "upside_pct": null
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 21.92,
-      "chg_pct": -0.63,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 64.3,
-        "total": 14,
-        "wins": 9,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 64.7,
-        "total": 34,
-        "wins": 22,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 21.92,
-        "stop_price": 22.16
-      }
-    },
-    {
-      "ticker": "SNOW",
-      "name": "Snowflake",
-      "category": "stock",
-      "market": "US",
-      "sector": "软件",
-      "tv_symbol": "NYSE:SNOW",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 50,
-        "rating_breakdown": {
-          "strong_buy": 9,
-          "buy": 36,
-          "hold": 5,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 50
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 1,
-          "total": 1
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 55,
-        "earnings_is_estimate": true,
-        "target_mean": 430.0428,
-        "target_high": 540.0,
-        "target_low": 300.0,
-        "upside_pct": 40.1
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 306.89,
-      "chg_pct": 1.08,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 63.6,
-        "total": 22,
-        "wins": 14,
-        "early_stops": 8
-      },
-      "short_win": {
-        "win_pct": 60.0,
-        "total": 35,
-        "wins": 21,
-        "early_stops": 14
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 306.89,
-        "stop_price": 317.99
-      }
-    },
-    {
-      "ticker": "STLD",
-      "name": "Steel Dynamics",
-      "category": "stock",
-      "market": "US",
-      "sector": "材料",
-      "tv_symbol": "NASDAQ:STLD",
-      "analyst": {
-        "sell_pct": 7.1,
-        "sell_count": 1,
-        "rating_total": 14,
-        "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 7,
-          "hold": 4,
-          "sell": 1,
-          "strong_sell": 0,
-          "total": 14
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 6,
-          "total": 6
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 27,
-        "earnings_is_estimate": false,
-        "target_mean": 266.8179,
-        "target_high": 305.0,
-        "target_low": 205.45,
-        "upside_pct": 19.4
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 223.48,
-      "chg_pct": -2.74,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 74.2,
-        "total": 31,
-        "wins": 23,
-        "early_stops": 8
-      },
-      "short_win": {
-        "win_pct": 69.8,
-        "total": 43,
-        "wins": 30,
-        "early_stops": 13
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
           "breakout"
         ],
-        "count": 1,
-        "signal_close": 223.48,
-        "stop_price": 230.06
+        "count": 3,
+        "signal_close": 4.2,
+        "stop_price": 4.52
       }
     },
     {
-      "ticker": "TLN",
-      "name": "Talen Energy",
-      "category": "stock",
-      "market": "US",
-      "sector": "公用事业",
-      "tv_symbol": "NASDAQ:TLN",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 20,
-        "rating_breakdown": {
-          "strong_buy": 6,
-          "buy": 12,
-          "hold": 2,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 20
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 8,
-          "total": 8
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 56,
-        "earnings_is_estimate": true,
-        "target_mean": 464.4,
-        "target_high": 560.0,
-        "target_low": 307.0,
-        "upside_pct": 6.3
-      },
-      "weekly": {
-        "long": null,
-        "short": {
-          "offset": 0,
-          "week_date": "2026-12-28",
-          "last_date": "2026-12-30",
-          "is_live": true,
-          "label": "本周",
-          "tags": [
-            "early"
-          ],
-          "count": 1,
-          "win_pct": 50.0,
-          "win_total": 6,
-          "win_wins": 3
-        }
-      },
-      "bars": 898,
-      "last_date": "2026-12-30",
-      "last_close": 437.03,
-      "chg_pct": -1.8,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 89.5,
-        "total": 19,
-        "wins": 17,
-        "early_stops": 2
-      },
-      "short_win": {
-        "win_pct": 62.2,
-        "total": 37,
-        "wins": 23,
-        "early_stops": 14
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 437.03,
-        "stop_price": 450.0
-      }
-    },
-    {
-      "ticker": "TWST",
-      "name": "Twist 生物科学",
-      "category": "stock",
-      "market": "US",
-      "sector": "医疗",
-      "tv_symbol": "NASDAQ:TWST",
-      "analyst": {
-        "sell_pct": 7.1,
-        "sell_count": 1,
-        "rating_total": 14,
-        "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 7,
-          "hold": 4,
-          "sell": 1,
-          "strong_sell": 0,
-          "total": 14
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 4,
-          "total": 4
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-01",
-        "days_to_earnings": 32,
-        "earnings_is_estimate": true,
-        "target_mean": 128.5923,
-        "target_high": 175.0,
-        "target_low": 45.0,
-        "upside_pct": 7.0
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 120.2,
-      "chg_pct": -2.32,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 78.3,
-        "total": 23,
-        "wins": 18,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 69.7,
-        "total": 33,
-        "wins": 23,
-        "early_stops": 10
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 120.2,
-        "stop_price": 129.31
-      }
-    },
-    {
-      "ticker": "TXN",
-      "name": "德州仪器",
+      "ticker": "UMC",
+      "name": "联华电子",
       "category": "stock",
       "market": "US",
       "sector": "半导体",
-      "tv_symbol": "NASDAQ:TXN",
+      "tv_symbol": "NYSE:UMC",
       "analyst": {
-        "sell_pct": 2.9,
-        "sell_count": 1,
-        "rating_total": 35,
+        "sell_pct": 60.0,
+        "sell_count": 3,
+        "rating_total": 5,
         "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 19,
-          "hold": 13,
-          "sell": 1,
-          "strong_sell": 0,
-          "total": 35
+          "strong_buy": 0,
+          "buy": 1,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 3,
+          "total": 5
         },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 1,
-          "down": 0,
-          "other": 10,
-          "total": 11
-        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
         "recent_downgrades": [],
-        "next_earnings_date": "2027-01-26",
+        "next_earnings_date": "2027-01-27",
         "days_to_earnings": 26,
         "earnings_is_estimate": true,
-        "target_mean": 341.5517,
-        "target_high": 422.0,
-        "target_low": 278.0,
-        "upside_pct": 19.0
+        "target_mean": 16.867,
+        "target_high": 23.9062,
+        "target_low": 13.0,
+        "upside_pct": 37.0
       },
       "weekly": null,
       "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 287.08,
-      "chg_pct": -1.69,
+      "last_date": "2026-12-31",
+      "last_close": 12.31,
+      "chg_pct": -0.57,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 76.9,
-        "total": 26,
+        "win_pct": 77.8,
+        "total": 18,
+        "wins": 14,
+        "early_stops": 4
+      },
+      "short_win": {
+        "win_pct": 55.6,
+        "total": 36,
         "wins": 20,
-        "early_stops": 6
+        "early_stops": 16
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 12.31,
+        "stop_price": 12.79
+      }
+    },
+    {
+      "ticker": "UNH",
+      "name": "联合健康",
+      "category": "stock",
+      "market": "US",
+      "sector": "医疗",
+      "tv_symbol": "NYSE:UNH",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 27,
+        "rating_breakdown": {
+          "strong_buy": 6,
+          "buy": 17,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 27
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 11,
+          "total": 11
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-01-15",
+        "days_to_earnings": 14,
+        "earnings_is_estimate": false,
+        "target_mean": 464.6934,
+        "target_high": 531.0,
+        "target_low": 354.03,
+        "upside_pct": 32.7
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 350.1,
+      "chg_pct": 0.17,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 72.4,
+        "total": 29,
+        "wins": 21,
+        "early_stops": 8
+      },
+      "short_win": {
+        "win_pct": 64.1,
+        "total": 39,
+        "wins": 25,
+        "early_stops": 14
+      },
+      "long_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 350.1,
+        "stop_price": 348.05
+      },
+      "short_recent": null
+    },
+    {
+      "ticker": "WMB",
+      "name": "威廉姆斯",
+      "category": "stock",
+      "market": "US",
+      "sector": "能源",
+      "tv_symbol": "NYSE:WMB",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 25,
+        "rating_breakdown": {
+          "strong_buy": 6,
+          "buy": 17,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 25
+        },
+        "downgrade_90d_pct": 0.0,
+        "actions_90d": {
+          "up": 0,
+          "down": 0,
+          "other": 2,
+          "total": 2
+        },
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-09",
+        "days_to_earnings": 39,
+        "earnings_is_estimate": true,
+        "target_mean": 87.3333,
+        "target_high": 104.0,
+        "target_low": 75.0,
+        "upside_pct": 20.2
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 72.65,
+      "chg_pct": -1.88,
+      "bull_stack": true,
+      "long_win": {
+        "win_pct": 85.7,
+        "total": 28,
+        "wins": 24,
+        "early_stops": 4
       },
       "short_win": {
         "win_pct": 71.1,
@@ -3200,350 +2348,13 @@
       "short_recent": {
         "offset": 0,
         "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 287.08,
-        "stop_price": 296.57
-      }
-    },
-    {
-      "ticker": "USAR",
-      "name": "美国稀土",
-      "category": "stock",
-      "market": "US",
-      "sector": "材料",
-      "tv_symbol": "NASDAQ:USAR",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 8,
-        "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 5,
-          "hold": 2,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 8
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 1,
-          "total": 1
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-29",
-        "days_to_earnings": 88,
-        "earnings_is_estimate": true,
-        "target_mean": 17.9,
-        "target_high": 33.0,
-        "target_low": 9.5,
-        "upside_pct": 170.0
-      },
-      "weekly": null,
-      "bars": 869,
-      "last_date": "2026-12-30",
-      "last_close": 6.63,
-      "chg_pct": -8.43,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 61.1,
-        "total": 18,
-        "wins": 11,
-        "early_stops": 7
-      },
-      "short_win": {
-        "win_pct": 66.7,
-        "total": 33,
-        "wins": 22,
-        "early_stops": 11
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "tags": [
           "breakout"
         ],
         "count": 1,
-        "signal_close": 6.63,
-        "stop_price": 7.86
-      }
-    },
-    {
-      "ticker": "VSH",
-      "name": "威世科技",
-      "category": "stock",
-      "market": "US",
-      "sector": "科技硬件",
-      "tv_symbol": "NYSE:VSH",
-      "analyst": {
-        "sell_pct": 14.3,
-        "sell_count": 1,
-        "rating_total": 7,
-        "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 3,
-          "hold": 1,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 7
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 2,
-          "total": 2
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 34,
-        "earnings_is_estimate": true,
-        "target_mean": 38.6667,
-        "target_high": 45.0,
-        "target_low": 27.0,
-        "upside_pct": 51.6
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 25.51,
-      "chg_pct": -1.73,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 72.4,
-        "total": 29,
-        "wins": 21,
-        "early_stops": 8
-      },
-      "short_win": {
-        "win_pct": 58.6,
-        "total": 29,
-        "wins": 17,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 25.51,
-        "stop_price": 26.24
-      }
-    },
-    {
-      "ticker": "VST",
-      "name": "瑞致达能源",
-      "category": "stock",
-      "market": "US",
-      "sector": "能源",
-      "tv_symbol": "NYSE:VST",
-      "analyst": {
-        "sell_pct": 4.0,
-        "sell_count": 1,
-        "rating_total": 25,
-        "rating_breakdown": {
-          "strong_buy": 4,
-          "buy": 19,
-          "hold": 1,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 25
-        },
-        "downgrade_90d_pct": 9.1,
-        "actions_90d": {
-          "up": 0,
-          "down": 1,
-          "other": 10,
-          "total": 11
-        },
-        "recent_downgrades": [
-          {
-            "date": "2026-11-04",
-            "firm": "Keybanc",
-            "from": "Overweight",
-            "to": "Sector Weight"
-          }
-        ],
-        "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 56,
-        "earnings_is_estimate": true,
-        "target_mean": 198.9217,
-        "target_high": 270.0,
-        "target_low": 109.0,
-        "upside_pct": 39.6
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 142.48,
-      "chg_pct": -2.95,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 62.5,
-        "total": 24,
-        "wins": 15,
-        "early_stops": 9
-      },
-      "short_win": {
-        "win_pct": 71.4,
-        "total": 35,
-        "wins": 25,
-        "early_stops": 10
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 142.48,
-        "stop_price": 149.1
-      }
-    },
-    {
-      "ticker": "ZETA",
-      "name": "Zeta Global",
-      "category": "stock",
-      "market": "US",
-      "sector": "软件",
-      "tv_symbol": "NYSE:ZETA",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 15,
-        "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 11,
-          "hold": 2,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 15
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 1,
-          "down": 0,
-          "other": 13,
-          "total": 14
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-23",
-        "days_to_earnings": 54,
-        "earnings_is_estimate": true,
-        "target_mean": 43.2857,
-        "target_high": 55.0,
-        "target_low": 33.0,
-        "upside_pct": 18.9
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 36.41,
-      "chg_pct": -0.95,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 61.9,
-        "total": 21,
-        "wins": 13,
-        "early_stops": 8
-      },
-      "short_win": {
-        "win_pct": 51.2,
-        "total": 41,
-        "wins": 21,
-        "early_stops": 20
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 36.41,
-        "stop_price": 37.74
-      }
-    },
-    {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "category": "stock",
-      "market": "US",
-      "sector": "软件",
-      "tv_symbol": "NASDAQ:ZS",
-      "analyst": {
-        "sell_pct": 2.3,
-        "sell_count": 1,
-        "rating_total": 43,
-        "rating_breakdown": {
-          "strong_buy": 3,
-          "buy": 16,
-          "hold": 23,
-          "sell": 0,
-          "strong_sell": 1,
-          "total": 43
-        },
-        "downgrade_90d_pct": 0.0,
-        "actions_90d": {
-          "up": 0,
-          "down": 0,
-          "other": 29,
-          "total": 29
-        },
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 56,
-        "earnings_is_estimate": true,
-        "target_mean": 260.4959,
-        "target_high": 340.0,
-        "target_low": 170.0,
-        "upside_pct": -14.4
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-30",
-      "last_close": 304.39,
-      "chg_pct": 3.64,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 78.6,
-        "total": 28,
-        "wins": 22,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 65.9,
-        "total": 44,
-        "wins": 29,
-        "early_stops": 15
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-30",
-        "tags": [
-          "early"
-        ],
-        "count": 1,
-        "signal_close": 304.39,
-        "stop_price": 313.54
+        "signal_close": 72.65,
+        "stop_price": 74.55
       }
     },
     {
@@ -3967,9 +2778,9 @@
       "chg_pct": 5.43,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 68.2,
-        "total": 22,
-        "wins": 15,
+        "win_pct": 69.6,
+        "total": 23,
+        "wins": 16,
         "early_stops": 7
       },
       "short_win": {
@@ -4028,16 +2839,16 @@
       "chg_pct": 1.59,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 73.9,
-        "total": 23,
-        "wins": 17,
+        "win_pct": 76.0,
+        "total": 25,
+        "wins": 19,
         "early_stops": 6
       },
       "short_win": {
-        "win_pct": 78.4,
-        "total": 37,
-        "wins": 29,
-        "early_stops": 8
+        "win_pct": 78.8,
+        "total": 33,
+        "wins": 26,
+        "early_stops": 7
       },
       "long_recent": {
         "offset": 0,
@@ -4089,15 +2900,15 @@
       "chg_pct": 0.56,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 56.5,
-        "total": 23,
-        "wins": 13,
+        "win_pct": 54.5,
+        "total": 22,
+        "wins": 12,
         "early_stops": 10
       },
       "short_win": {
-        "win_pct": 60.0,
-        "total": 30,
-        "wins": 18,
+        "win_pct": 61.3,
+        "total": 31,
+        "wins": 19,
         "early_stops": 12
       },
       "long_recent": {
@@ -4236,115 +3047,55 @@
       "short_recent": null
     },
     {
-      "ticker": "1024.HK",
-      "name": "快手-W",
+      "ticker": "0625.HK",
+      "name": "希音-W",
       "category": "stock",
       "market": "HK",
-      "sector": "通信传媒",
-      "tv_symbol": "HKEX:1024",
+      "sector": "消费",
+      "tv_symbol": "HKEX:625",
       "analyst": {
-        "sell_pct": 10.0,
-        "sell_count": 3,
-        "rating_total": 30,
-        "rating_breakdown": {
-          "strong_buy": 2,
-          "buy": 10,
-          "hold": 15,
-          "sell": 3,
-          "strong_sell": 0,
-          "total": 30
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-24",
-        "days_to_earnings": 83,
-        "earnings_is_estimate": true,
-        "target_mean": 31.7638,
-        "target_high": 61.1342,
-        "target_low": 9.9834,
-        "upside_pct": 43.2
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-31",
-      "last_close": 22.18,
-      "chg_pct": 0.27,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 77.3,
-        "total": 22,
-        "wins": 17,
-        "early_stops": 5
-      },
-      "short_win": {
-        "win_pct": 71.9,
-        "total": 32,
-        "wins": 23,
-        "early_stops": 9
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 22.18,
-        "stop_price": 21.46
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "1810.HK",
-      "name": "小米集团-W",
-      "category": "stock",
-      "market": "HK",
-      "sector": "科技硬件",
-      "tv_symbol": "HKEX:1810",
-      "analyst": {
-        "sell_pct": 6.9,
+        "sell_pct": 16.7,
         "sell_count": 2,
-        "rating_total": 29,
+        "rating_total": 12,
         "rating_breakdown": {
-          "strong_buy": 5,
-          "buy": 15,
-          "hold": 7,
+          "strong_buy": 3,
+          "buy": 5,
+          "hold": 2,
           "sell": 1,
           "strong_sell": 1,
-          "total": 29
+          "total": 12
         },
         "downgrade_90d_pct": null,
         "actions_90d": null,
         "recent_downgrades": [],
-        "next_earnings_date": "2027-03-23",
-        "days_to_earnings": 82,
+        "next_earnings_date": "2027-03-25",
+        "days_to_earnings": 83,
         "earnings_is_estimate": true,
-        "target_mean": 33.3592,
-        "target_high": 48.8267,
-        "target_low": 22.554,
-        "upside_pct": 36.0
+        "target_mean": 46.1161,
+        "target_high": 62.0468,
+        "target_low": 23.0195,
+        "upside_pct": 34.2
       },
       "weekly": null,
-      "bars": 1000,
+      "bars": 85,
       "last_date": "2026-12-31",
-      "last_close": 24.52,
-      "chg_pct": 1.66,
+      "last_close": 34.36,
+      "chg_pct": -1.15,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 70.0,
-        "total": 20,
-        "wins": 14,
-        "early_stops": 6
+        "win_pct": 100.0,
+        "total": 3,
+        "wins": 3,
+        "early_stops": 0
       },
       "short_win": {
-        "win_pct": 76.9,
-        "total": 26,
-        "wins": 20,
-        "early_stops": 6
+        "win_pct": 0.0,
+        "total": 2,
+        "wins": 0,
+        "early_stops": 2
       },
-      "long_recent": {
+      "long_recent": null,
+      "short_recent": {
         "offset": 0,
         "freshness": "T0",
         "date": "2026-12-31",
@@ -4352,194 +3103,9 @@
           "trend"
         ],
         "count": 1,
-        "signal_close": 24.52,
-        "stop_price": 23.84
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "1818.HK",
-      "name": "招金矿业",
-      "category": "stock",
-      "market": "HK",
-      "sector": "材料",
-      "tv_symbol": "HKEX:1818",
-      "analyst": {
-        "sell_pct": 10.0,
-        "sell_count": 1,
-        "rating_total": 10,
-        "rating_breakdown": {
-          "strong_buy": 0,
-          "buy": 6,
-          "hold": 3,
-          "sell": 1,
-          "strong_sell": 0,
-          "total": 10
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-22",
-        "days_to_earnings": 81,
-        "earnings_is_estimate": true,
-        "target_mean": 26.6516,
-        "target_high": 46.3084,
-        "target_low": 13.6993,
-        "upside_pct": 69.5
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-31",
-      "last_close": 15.72,
-      "chg_pct": 3.29,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 78.6,
-        "total": 28,
-        "wins": 22,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 60.6,
-        "total": 33,
-        "wins": 20,
-        "early_stops": 13
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 15.72,
-        "stop_price": 14.87
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "2142.HK",
-      "name": "和铂医药-B",
-      "category": "stock",
-      "market": "HK",
-      "sector": "医疗",
-      "tv_symbol": "HKEX:2142",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 4,
-        "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 3,
-          "hold": 0,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 4
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": null,
-        "days_to_earnings": null,
-        "earnings_is_estimate": true,
-        "target_mean": 24.011,
-        "target_high": 28.018,
-        "target_low": 20.0039,
-        "upside_pct": 149.2
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-31",
-      "last_close": 9.635,
-      "chg_pct": 7.06,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 74.1,
-        "total": 27,
-        "wins": 20,
-        "early_stops": 7
-      },
-      "short_win": {
-        "win_pct": 67.6,
-        "total": 34,
-        "wins": 23,
-        "early_stops": 11
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "support",
-          "breakout"
-        ],
-        "count": 2,
-        "signal_close": 9.635,
-        "stop_price": 8.85
-      },
-      "short_recent": null
-    },
-    {
-      "ticker": "3696.HK",
-      "name": "英矽智能",
-      "category": "stock",
-      "market": "HK",
-      "sector": "医疗",
-      "tv_symbol": "HKEX:3696",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 13,
-        "rating_breakdown": {
-          "strong_buy": 3,
-          "buy": 10,
-          "hold": 0,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 13
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-03-24",
-        "days_to_earnings": 83,
-        "earnings_is_estimate": true,
-        "target_mean": 74.8202,
-        "target_high": 99.9726,
-        "target_low": 49.9824,
-        "upside_pct": 156.8
-      },
-      "weekly": null,
-      "bars": 249,
-      "last_date": "2026-12-31",
-      "last_close": 29.14,
-      "chg_pct": 10.97,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 100.0,
-        "total": 7,
-        "wins": 7,
-        "early_stops": 0
-      },
-      "short_win": {
-        "win_pct": 84.6,
-        "total": 13,
-        "wins": 11,
-        "early_stops": 2
-      },
-      "long_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 29.14,
-        "stop_price": 25.58
-      },
-      "short_recent": null
+        "signal_close": 34.36,
+        "stop_price": 35.74
+      }
     },
     {
       "ticker": "285A.T",
@@ -4564,7 +3130,7 @@
         "actions_90d": null,
         "recent_downgrades": [],
         "next_earnings_date": "2027-01-29",
-        "days_to_earnings": 29,
+        "days_to_earnings": 28,
         "earnings_is_estimate": false,
         "target_mean": 24913.334,
         "target_high": 52000.0,
