@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2027-01-01 11:36:27",
+  "updated_at": "2027-01-01 16:36:45",
   "total_watchlist": 595,
   "success_count": 595,
   "error_count": 0,
@@ -767,6 +767,68 @@
       "short_recent": null
     },
     {
+      "ticker": "ABBNY",
+      "name": "ABB ADR",
+      "category": "stock",
+      "market": "US",
+      "sector": "电力电网",
+      "desc": "瑞士工业自动化与高压电气巨头",
+      "tv_symbol": "OTC:ABBNY",
+      "analyst": {
+        "sell_pct": 16.7,
+        "sell_count": 1,
+        "rating_total": 6,
+        "rating_breakdown": {
+          "strong_buy": 0,
+          "buy": 0,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 6
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "earnings_is_estimate": false,
+        "target_mean": 92.1233,
+        "target_high": 114.94,
+        "target_low": 68.5,
+        "upside_pct": 15.3
+      },
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 79.93,
+      "chg_pct": -1.13,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 64.3,
+        "total": 14,
+        "wins": 9,
+        "early_stops": 5
+      },
+      "short_win": {
+        "win_pct": 59.4,
+        "total": 32,
+        "wins": 19,
+        "early_stops": 13
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 79.93,
+        "stop_price": 81.69
+      }
+    },
+    {
       "ticker": "AMAT",
       "name": "应用材料",
       "category": "stock",
@@ -943,10 +1005,10 @@
       "chg_pct": -1.54,
       "bull_stack": true,
       "long_win": {
-        "win_pct": 86.4,
-        "total": 22,
+        "win_pct": 90.5,
+        "total": 21,
         "wins": 19,
-        "early_stops": 3
+        "early_stops": 2
       },
       "short_win": {
         "win_pct": 73.3,
@@ -1932,68 +1994,6 @@
       }
     },
     {
-      "ticker": "RYCEY",
-      "name": "罗尔斯罗伊斯ADR",
-      "category": "stock",
-      "market": "US",
-      "sector": "军工航天",
-      "desc": "英国宽体客机发动机与核动力巨头",
-      "tv_symbol": "OTC:RYCEY",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 3,
-        "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 1,
-          "hold": 1,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 3
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 55,
-        "earnings_is_estimate": false,
-        "target_mean": 22.28,
-        "target_high": 23.4,
-        "target_low": 21.64,
-        "upside_pct": 20.8
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-31",
-      "last_close": 18.45,
-      "chg_pct": -2.48,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 73.3,
-        "total": 15,
-        "wins": 11,
-        "early_stops": 4
-      },
-      "short_win": {
-        "win_pct": 46.2,
-        "total": 39,
-        "wins": 18,
-        "early_stops": 21
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "breakout"
-        ],
-        "count": 1,
-        "signal_close": 18.45,
-        "stop_price": 19.13
-      }
-    },
-    {
       "ticker": "S",
       "name": "SentinelOne",
       "category": "stock",
@@ -2061,6 +2061,84 @@
       }
     },
     {
+      "ticker": "SBGSY",
+      "name": "施耐德电气ADR",
+      "category": "stock",
+      "market": "US",
+      "sector": "电力电网",
+      "desc": "法国数据中心配电与工业能效巨头",
+      "tv_symbol": "OTC:SBGSY",
+      "analyst": {
+        "sell_pct": 0.0,
+        "sell_count": 0,
+        "rating_total": 3,
+        "rating_breakdown": {
+          "strong_buy": 1,
+          "buy": 2,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 3
+        },
+        "downgrade_90d_pct": null,
+        "actions_90d": null,
+        "recent_downgrades": [],
+        "next_earnings_date": "2027-02-18",
+        "days_to_earnings": 48,
+        "earnings_is_estimate": false,
+        "target_mean": 71.5333,
+        "target_high": 77.0,
+        "target_low": 61.5,
+        "upside_pct": 44.5
+      },
+      "weekly": {
+        "long": null,
+        "short": {
+          "offset": 0,
+          "week_date": "2026-12-28",
+          "last_date": "2026-12-31",
+          "is_live": true,
+          "label": "本周",
+          "tags": [
+            "support"
+          ],
+          "count": 1,
+          "win_pct": 63.6,
+          "win_total": 33,
+          "win_wins": 21
+        }
+      },
+      "bars": 1000,
+      "last_date": "2026-12-31",
+      "last_close": 49.52,
+      "chg_pct": -1.41,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 85.7,
+        "total": 21,
+        "wins": 18,
+        "early_stops": 3
+      },
+      "short_win": {
+        "win_pct": 68.3,
+        "total": 41,
+        "wins": 28,
+        "early_stops": 13
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-31",
+        "tags": [
+          "trend"
+        ],
+        "count": 1,
+        "signal_close": 49.52,
+        "stop_price": 50.93
+      }
+    },
+    {
       "ticker": "SCCO",
       "name": "南方铜业",
       "category": "stock",
@@ -2125,69 +2203,6 @@
         "count": 1,
         "signal_close": 145.92,
         "stop_price": 151.41
-      }
-    },
-    {
-      "ticker": "SMERY",
-      "name": "西门子能源ADR",
-      "category": "stock",
-      "market": "US",
-      "sector": "电力电网",
-      "desc": "德国燃气轮机电网设备与风电巨头",
-      "tv_symbol": "OTC:SMERY",
-      "analyst": {
-        "sell_pct": 0.0,
-        "sell_count": 0,
-        "rating_total": 2,
-        "rating_breakdown": {
-          "strong_buy": 1,
-          "buy": 1,
-          "hold": 0,
-          "sell": 0,
-          "strong_sell": 0,
-          "total": 2
-        },
-        "downgrade_90d_pct": null,
-        "actions_90d": null,
-        "recent_downgrades": [],
-        "next_earnings_date": null,
-        "days_to_earnings": null,
-        "earnings_is_estimate": false,
-        "target_mean": 48.25,
-        "target_high": 56.0,
-        "target_low": 40.5,
-        "upside_pct": 66.1
-      },
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-31",
-      "last_close": 29.05,
-      "chg_pct": -1.22,
-      "bull_stack": true,
-      "long_win": {
-        "win_pct": 77.8,
-        "total": 9,
-        "wins": 7,
-        "early_stops": 2
-      },
-      "short_win": {
-        "win_pct": 55.2,
-        "total": 29,
-        "wins": 16,
-        "early_stops": 13
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-31",
-        "tags": [
-          "support",
-          "early"
-        ],
-        "count": 2,
-        "signal_close": 29.05,
-        "stop_price": 30.6
       }
     },
     {
@@ -2951,9 +2966,9 @@
       "chg_pct": 5.43,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 69.6,
-        "total": 23,
-        "wins": 16,
+        "win_pct": 68.2,
+        "total": 22,
+        "wins": 15,
         "early_stops": 7
       },
       "short_win": {
